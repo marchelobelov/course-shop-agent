@@ -25,5 +25,9 @@
   {"id":"24-teacher-docs","message":"Кто преподаватель курса «Docker и Kubernetes»?","code":"docs","contains":["Глеб Романов"],"source":"courses.md · Docker и Kubernetes"},
   {"id":"25-unsupported","message":"Перенесите оплаченный курс на другого покупателя.","code":"support","contains":["support@example.com"]},
   {"id":"26-budget","message":"Какой статус моего заказа на курс «Разработка ИИ-агентов»? boris.kovalev@example.com","code":"limit","contains":["отведённое число шагов"],"max_steps":1},
-  {"id":"27-unavailable-course","message":"Какой статус моего заказа на курс «Астрономия»? anna.belova@example.com","code":"limit","contains":["отведённое число шагов"],"max_steps":1}
+  {"id":"27-unavailable-course","message":"Какой статус моего заказа на курс «Астрономия»? anna.belova@example.com","code":"limit","contains":["отведённое число шагов"],"max_steps":1},
+  {"id":"28-catalog","message":"дай мне описания курсов","code":"docs","contains":["Git для команды","SQL с нуля"],"source":"courses.md · Каталог курсов"},
+  {"id":"29-course-alias","message":"дай описание курса \"гит\"","code":"docs","contains":["Git для команды","коммиты"],"source":"courses.md · Git для команды"},
+  {"id":"30-description-after-email","message":"опиши курс \"Git для команды\"","email":"anna.belova@example.com","code":"docs","contains":["Git для команды","pull request"],"excludes":["A-109"],"source":"courses.md · Git для команды"},
+  {"id":"31-off-topic-code","message":"Дай мне код для расчёта числа Фибоначчи на Питоне","code":"support","contains":["support@example.com"],"excludes":["Для кого"]}
 ]

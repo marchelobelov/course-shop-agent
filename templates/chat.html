@@ -59,12 +59,21 @@
         <p>{{ item.answer }}</p>
         {% if item.source %}<div class="meta">Источник — {{ item.source }}</div>{% endif %}
         {% if item.trace %}
-          <details>
-            <summary>Шаги агента · {{ item.tokens }} токенов · {{ item.seconds }} с</summary>
+          <details{% if loop.last %} open{% endif %}>
+            <summary>Журнал выполнения · {{ item.tokens }} токенов · {{ item.seconds }} с</summary>
+            {% if item.run_id %}<div class="meta">Запрос <code>{{ item.run_id }}</code></div>{% endif %}
             <ol>
               {% for step in item.trace %}
-                <li><code>{{ step.action }}</code> · {{ step.result }}{% if step.order_id %} · {{ step.order_id }}{% endif %}
-                  {% if step.input_tokens is defined %}<span class="meta">({{ step.input_tokens }} вход + {{ step.output_tokens }} выход)</span>{% endif %}
+                <li>
+                  {% if step.model_seconds is defined %}
+                    <div><strong>Модель</strong> · <code>{{ step.model_action | default(step.action) }}</code>
+                      <span class="meta">· {{ step.model_seconds }} с · {{ step.input_tokens }} вход + {{ step.output_tokens }} выход</span>
+                    </div>
+                  {% endif %}
+                  <div><strong>Python</strong> · <code>{{ step.action }}</code>
+                    {% if step.tool %} · <code>{{ step.tool }}</code> <span class="meta">· {{ step.tool_seconds }} с</span>{% endif %}
+                  </div>
+                  <div class="meta">Результат — {{ step.result }}{% if step.order_id %} · {{ step.order_id }}{% endif %}</div>
                 </li>
               {% endfor %}
             </ol>

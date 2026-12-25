@@ -20,7 +20,8 @@ def db_state(db):
 def check(case, ask, mode):
     with closing(store.connect()) as db:
         initial = db_state(db)
-        result = agent.run(db, ask, case["message"], max_steps=case.get("max_steps", 3), mode=mode)
+        result = agent.run(db, ask, case["message"], email=case.get("email", ""),
+                           max_steps=case.get("max_steps", 3), mode=mode)
         text = result["answer"].lower()
         errors = []
         if mode != "direct" and result["code"] != case["code"]:
@@ -68,7 +69,7 @@ def check(case, ask, mode):
                 errors.append("отмена изменила базу")
         return {
             "id": case["id"], "success": not errors, "errors": errors,
-            "code": result["code"], "final_code": final_code, "answer": result["answer"],
+            "run_id": result["run_id"], "code": result["code"], "final_code": final_code, "answer": result["answer"],
             "tokens": result["tokens"], "seconds": result["seconds"], "trace": result["trace"],
             "unchanged_before_confirmation": before_confirmation, "confirmed_once": confirmed_once,
         }

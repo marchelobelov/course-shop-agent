@@ -101,18 +101,40 @@ def terms(text):
     return {word[:5] for word in re.findall(r"[a-zа-яё0-9]+", text.lower()) if len(word) >= 3}
 
 
-def search_docs(query):
-    """Ищет раздел и наиболее подходящие строки в двух Markdown-файлах."""
+def sections(filename):
+    text = (SHOP / filename).read_text(encoding="utf-8")
+    for section in text.split("\n## ")[1:]:
+        title, _, body = section.partition("\n")
+        lines = [line.removeprefix("- ") for line in body.splitlines() if line.startswith("- ")]
+        yield title, body, lines
+
+
+def search_docs(query, *, overview=False):
+    """Ищет карточку курса или подходящий раздел с правилами."""
+    query = re.sub(r"\bгит\b", "git", query.lower())
     words = terms(query)
+    catalog = list(sections("courses.md"))[1:]
+    # У названий курсов приоритет перед общими совпадениями в тексте.
+    title_hits = [section for section in catalog if terms(section[0]) <= words]
+    if not title_hits and (words & {"git", "docke", "llm"}):
+        title_hits = [section for section in catalog
+                      if terms(section[0]) & words & {"git", "docke", "llm"}]
+    if title_hits:
+        title, _, lines = max(title_hits, key=lambda section: len(terms(section[0])))
+        if overview:
+            return f"courses.md · {title}", [title, *lines]
+    elif overview:
+        summary = [f"{title} — {next((line.partition(':')[2].strip() for line in lines if line.startswith('Для кого:')), '')}"
+                   for title, _, lines in catalog]
+        return "courses.md · Каталог курсов", summary
+    elif not re.search(r"\b(?:курс|магазин|возврат|сертификат|заказ|лекци|домашн)[а-яё]*\b", query):
+        return None
     best_score = 0
     best = None
     for filename in ("rules.md", "courses.md"):
-        text = (SHOP / filename).read_text(encoding="utf-8")
-        for section in text.split("\n## ")[1:]:
-            title, _, body = section.partition("\n")
+        for title, body, lines in sections(filename):
             score = 4 * len(words & terms(title)) + len(words & terms(body))
             if score > best_score:
-                lines = [line.removeprefix("- ") for line in body.splitlines() if line.startswith("- ")]
                 title_words = terms(title)
                 ranked = sorted(lines, key=lambda line: len((words - title_words) & terms(line)), reverse=True)
                 relevant = [line for line in ranked if (words - title_words) & terms(line)]
