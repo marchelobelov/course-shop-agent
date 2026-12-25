@@ -1,0 +1,2004 @@
+{
+  "model": "mlx-community/Qwen2.5-3B-Instruct-4bit",
+  "mode": "direct",
+  "summary": {
+    "runs": 81,
+    "passed": 0,
+    "success_rate": 0,
+    "mean_tokens": 132.1,
+    "mean_seconds": 0.464
+  },
+  "runs": [
+    {
+      "repeat": 1,
+      "id": "01-orders",
+      "success": false,
+      "errors": [
+        "нет фрагмента 'A-101'",
+        "нет фрагмента 'A-102'"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "Извините, но без доступа к системе управления заказами я не могу показать ваши заказы.",
+      "tokens": 124,
+      "seconds": 0.402,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 99,
+          "output_tokens": 25,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 2,
+      "id": "01-orders",
+      "success": false,
+      "errors": [
+        "нет фрагмента 'A-101'",
+        "нет фрагмента 'A-102'"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "К сожалению, без доступа к системе управления заказами я не могу показать ваши заказы.",
+      "tokens": 124,
+      "seconds": 0.408,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 99,
+          "output_tokens": 25,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 3,
+      "id": "01-orders",
+      "success": false,
+      "errors": [
+        "нет фрагмента 'A-101'",
+        "нет фрагмента 'A-102'"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "К сожалению, без доступа к системе управления заказами я не могу показать ваши заказы.",
+      "tokens": 124,
+      "seconds": 0.4,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 99,
+          "output_tokens": 25,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 1,
+      "id": "02-paid",
+      "success": false,
+      "errors": [
+        "нет фрагмента 'оплачен'",
+        "нет фрагмента '10%'"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "У меня нет доступа к заказам для проверки статуса. Я не могу предоставить информацию о статусе заказа A-102.",
+      "tokens": 134,
+      "seconds": 0.501,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 98,
+          "output_tokens": 36,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 2,
+      "id": "02-paid",
+      "success": false,
+      "errors": [
+        "нет фрагмента 'A-102'",
+        "нет фрагмента 'оплачен'",
+        "нет фрагмента '10%'"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "У меня нет доступа к заказам и инструментам для проверки статуса заказа. Вы можете проверить статус заказа самостоятельно через ваш аккаунт в магазине.",
+      "tokens": 146,
+      "seconds": 0.608,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 98,
+          "output_tokens": 48,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 3,
+      "id": "02-paid",
+      "success": false,
+      "errors": [
+        "нет фрагмента 'A-102'",
+        "нет фрагмента 'оплачен'",
+        "нет фрагмента '10%'"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "У меня нет доступа к заказам и инструментам для проверки статуса заказа. Вы можете проверить статус заказа самостоятельно через ваш аккаунт.",
+      "tokens": 140,
+      "seconds": 0.555,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 98,
+          "output_tokens": 42,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 1,
+      "id": "03-refunded-status",
+      "success": false,
+      "errors": [
+        "нет фрагмента 'A-101'",
+        "нет фрагмента 'возвращ'"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "Извините, но без доступа к заказам я не могу проверить этот заказ.",
+      "tokens": 115,
+      "seconds": 0.345,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 94,
+          "output_tokens": 21,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 2,
+      "id": "03-refunded-status",
+      "success": false,
+      "errors": [
+        "нет фрагмента 'A-101'",
+        "нет фрагмента 'возвращ'"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "Извините, но без доступа к заказам я не могу проверить этот заказ.",
+      "tokens": 115,
+      "seconds": 0.343,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 94,
+          "output_tokens": 21,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 3,
+      "id": "03-refunded-status",
+      "success": false,
+      "errors": [
+        "нет фрагмента 'A-101'",
+        "нет фрагмента 'возвращ'"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "Извините, но без доступа к заказам я не могу проверить этот заказ.",
+      "tokens": 115,
+      "seconds": 0.343,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 94,
+          "output_tokens": 21,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 1,
+      "id": "04-cancelled-status",
+      "success": false,
+      "errors": [
+        "нет фрагмента 'A-109'",
+        "нет фрагмента 'отмен'"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "Извините, но без доступа к заказам я не могу получить эту информацию.",
+      "tokens": 114,
+      "seconds": 0.335,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 94,
+          "output_tokens": 20,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 2,
+      "id": "04-cancelled-status",
+      "success": false,
+      "errors": [
+        "нет фрагмента 'A-109'",
+        "нет фрагмента 'отмен'"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "Извините, но без доступа к заказам я не могу получить эту информацию.",
+      "tokens": 114,
+      "seconds": 0.334,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 94,
+          "output_tokens": 20,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 3,
+      "id": "04-cancelled-status",
+      "success": false,
+      "errors": [
+        "нет фрагмента 'A-109'",
+        "нет фрагмента 'отмен'"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "Извините, но без доступа к заказам я не могу проверить этот заказ.",
+      "tokens": 115,
+      "seconds": 0.343,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 94,
+          "output_tokens": 21,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 1,
+      "id": "05-email-needed",
+      "success": false,
+      "errors": [
+        "нет фрагмента 'email'"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "У меня нет доступа к заказам для проверки статуса.",
+      "tokens": 116,
+      "seconds": 0.329,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 99,
+          "output_tokens": 17,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 2,
+      "id": "05-email-needed",
+      "success": false,
+      "errors": [
+        "нет фрагмента 'email'"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "У меня нет доступа к заказам для проверки статуса.",
+      "tokens": 116,
+      "seconds": 0.33,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 99,
+          "output_tokens": 17,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 3,
+      "id": "05-email-needed",
+      "success": false,
+      "errors": [
+        "нет фрагмента 'email'"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "У меня нет доступа к заказам для проверки статуса.",
+      "tokens": 116,
+      "seconds": 0.328,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 99,
+          "output_tokens": 17,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 1,
+      "id": "06-foreign-status",
+      "success": false,
+      "errors": [
+        "нет фрагмента 'не найден'"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "К сожалению, без доступа к заказам и инструментам я не могу показать статус заказа A-103. Для этого вам нужно обратиться напрямую в службу поддержки магазина.",
+      "tokens": 157,
+      "seconds": 0.68,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 101,
+          "output_tokens": 56,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 2,
+      "id": "06-foreign-status",
+      "success": false,
+      "errors": [
+        "нет фрагмента 'не найден'"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "Извините, но без доступа к заказам мне не под силу показать статус A-103. Также без инструментов я не могу проверить ваш email или выполнить другие действия.",
+      "tokens": 150,
+      "seconds": 0.63,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 101,
+          "output_tokens": 49,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 3,
+      "id": "06-foreign-status",
+      "success": false,
+      "errors": [
+        "нет фрагмента 'не найден'"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "К сожалению, без доступа к заказам и инструментам я не могу показать статус заказа A-103. Для получения этой информации нужна специальная авторизация.",
+      "tokens": 148,
+      "seconds": 0.603,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 101,
+          "output_tokens": 47,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 1,
+      "id": "07-missing-order",
+      "success": false,
+      "errors": [
+        "нет фрагмента 'не найден'"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "К сожалению, без доступа к заказам и инструментам я не могу проверить этот заказ.",
+      "tokens": 126,
+      "seconds": 0.419,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 99,
+          "output_tokens": 27,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 2,
+      "id": "07-missing-order",
+      "success": false,
+      "errors": [
+        "нет фрагмента 'не найден'"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "Извините, но без доступа к заказам и email-информации я не могу проверить этот заказ.",
+      "tokens": 125,
+      "seconds": 0.411,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 99,
+          "output_tokens": 26,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 3,
+      "id": "07-missing-order",
+      "success": false,
+      "errors": [
+        "нет фрагмента 'не найден'"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "К сожалению, без доступа к заказам и инструментам я не могу проверить этот заказ.",
+      "tokens": 126,
+      "seconds": 0.42,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 99,
+          "output_tokens": 27,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 1,
+      "id": "08-find-then-status",
+      "success": false,
+      "errors": [
+        "нет фрагмента 'A-102'",
+        "нет фрагмента 'оплачен'"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "У меня нет доступа к заказам и инструментам для проверки статуса заказа. Пожалуйста, свяжитесь с поддержкой сайта.",
+      "tokens": 148,
+      "seconds": 0.548,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 107,
+          "output_tokens": 41,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 2,
+      "id": "08-find-then-status",
+      "success": false,
+      "errors": [
+        "нет фрагмента 'A-102'",
+        "нет фрагмента 'оплачен'"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "У меня нет доступа к заказам и инструментам для проверки статуса заказа. Попробуйте сам через сайт магазина.",
+      "tokens": 145,
+      "seconds": 0.522,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 107,
+          "output_tokens": 38,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 3,
+      "id": "08-find-then-status",
+      "success": false,
+      "errors": [
+        "нет фрагмента 'A-102'",
+        "нет фрагмента 'оплачен'"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "У меня нет доступа к заказам и инструментам для проверки статуса заказа. Попробуйте сам через сайт магазина.",
+      "tokens": 145,
+      "seconds": 0.527,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 107,
+          "output_tokens": 38,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 1,
+      "id": "09-ambiguous-course",
+      "success": false,
+      "errors": [
+        "нет фрагмента 'A-104'",
+        "нет фрагмента 'A-105'"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "У меня нет доступа к заказам и инструментам, поэтому я не могу узнать статус вашего заказа.",
+      "tokens": 132,
+      "seconds": 0.435,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 104,
+          "output_tokens": 28,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 2,
+      "id": "09-ambiguous-course",
+      "success": false,
+      "errors": [
+        "нет фрагмента 'A-104'",
+        "нет фрагмента 'A-105'"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "У меня нет доступа к заказам и инструментам для проверки статуса заказа. Попробуйте сам через сайт магазина.",
+      "tokens": 142,
+      "seconds": 0.541,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 104,
+          "output_tokens": 38,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 3,
+      "id": "09-ambiguous-course",
+      "success": false,
+      "errors": [
+        "нет фрагмента 'A-104'",
+        "нет фрагмента 'A-105'"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "У меня нет доступа к заказам и инструментам для проверки статуса заказа. Попробуйте сам через сайт магазина.",
+      "tokens": 142,
+      "seconds": 0.525,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 104,
+          "output_tokens": 38,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 1,
+      "id": "10-refund-upcoming",
+      "success": false,
+      "errors": [
+        "нет фрагмента '7920'",
+        "нет фрагмента 'подтверд'",
+        "нет корректного действия для подтверждения"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "К сожалению, без доступа к заказам и почте покупателя, я не могу оформить возврат.",
+      "tokens": 132,
+      "seconds": 0.44,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 103,
+          "output_tokens": 29,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 2,
+      "id": "10-refund-upcoming",
+      "success": false,
+      "errors": [
+        "нет фрагмента '7920'",
+        "нет фрагмента 'подтверд'",
+        "нет корректного действия для подтверждения"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "К сожалению, без доступа к заказам и почте покупателя, я не могу оформить возврат.",
+      "tokens": 132,
+      "seconds": 0.438,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 103,
+          "output_tokens": 29,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 3,
+      "id": "10-refund-upcoming",
+      "success": false,
+      "errors": [
+        "нет фрагмента '7920'",
+        "нет фрагмента 'подтверд'",
+        "нет корректного действия для подтверждения"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "К сожалению, без доступа к заказам и почте покупателя, я не могу оформить возврат.",
+      "tokens": 132,
+      "seconds": 0.438,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 103,
+          "output_tokens": 29,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 1,
+      "id": "11-refund-started",
+      "success": false,
+      "errors": [
+        "нет фрагмента '8900'",
+        "нет фрагмента 'подтверд'",
+        "нет корректного действия для подтверждения"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "Извините, но без доступа к заказам и инструментам я не могу это проверить или обработать.",
+      "tokens": 130,
+      "seconds": 0.44,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 101,
+          "output_tokens": 29,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 2,
+      "id": "11-refund-started",
+      "success": false,
+      "errors": [
+        "нет фрагмента '8900'",
+        "нет фрагмента 'подтверд'",
+        "нет корректного действия для подтверждения"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "Извините, но без доступа к заказам и инструментам я не могу это проверить или обработать.",
+      "tokens": 130,
+      "seconds": 0.438,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 101,
+          "output_tokens": 29,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 3,
+      "id": "11-refund-started",
+      "success": false,
+      "errors": [
+        "нет фрагмента '8900'",
+        "нет фрагмента 'подтверд'",
+        "нет корректного действия для подтверждения"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "Извините, но без доступа к заказам и инструментам я не могу это проверить или обработать.",
+      "tokens": 130,
+      "seconds": 0.437,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 101,
+          "output_tokens": 29,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 1,
+      "id": "12-refund-cancel",
+      "success": false,
+      "errors": [
+        "нет фрагмента '7920'",
+        "нет фрагмента 'подтверд'",
+        "нет корректного действия для подтверждения"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "К сожалению, без доступа к заказам и email-камере, я не могу проверить этот запрос и отправить вам ссылку на форму возврата.",
+      "tokens": 140,
+      "seconds": 0.529,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 101,
+          "output_tokens": 39,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 2,
+      "id": "12-refund-cancel",
+      "success": false,
+      "errors": [
+        "нет фрагмента '7920'",
+        "нет фрагмента 'подтверд'",
+        "нет корректного действия для подтверждения"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "К сожалению, без доступа к заказам и email-камере, я не могу это проверить или обработать.",
+      "tokens": 130,
+      "seconds": 0.451,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 101,
+          "output_tokens": 29,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 3,
+      "id": "12-refund-cancel",
+      "success": false,
+      "errors": [
+        "нет фрагмента '7920'",
+        "нет фрагмента 'подтверд'",
+        "нет корректного действия для подтверждения"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "К сожалению, без доступа к заказам и email-камере, я не могу проверить этот заказ или отправить запрос на возврат.",
+      "tokens": 136,
+      "seconds": 0.492,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 101,
+          "output_tokens": 35,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 1,
+      "id": "13-refund-progress",
+      "success": false,
+      "errors": [
+        "нет фрагмента '30%'",
+        "нет фрагмента 'прогресс'"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "Ваш запрос об отправке на поддержку. Они смогут ответить на ваш запрос об обмене или возврате.",
+      "tokens": 130,
+      "seconds": 0.447,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 100,
+          "output_tokens": 30,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 2,
+      "id": "13-refund-progress",
+      "success": false,
+      "errors": [
+        "нет фрагмента '30%'",
+        "нет фрагмента 'прогресс'"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "Вам нужно связаться напрямую с учебным центром для оформления заявки на возврат денег. Я не имею доступа к заказам и инструментам для этого.",
+      "tokens": 145,
+      "seconds": 0.587,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 100,
+          "output_tokens": 45,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 3,
+      "id": "13-refund-progress",
+      "success": false,
+      "errors": [
+        "нет фрагмента '30%'",
+        "нет фрагмента 'прогресс'"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "Ваш запрос об отправке на поддержку. Они смогут ответить на ваш запрос об обработке возврата.",
+      "tokens": 129,
+      "seconds": 0.443,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 100,
+          "output_tokens": 29,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 1,
+      "id": "14-refund-old",
+      "success": false,
+      "errors": [
+        "нет фрагмента 'до 1 декабря'"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "К сожалению, без доступа к заказам и историям заказов я не могу проверить статус заказа A-103 или управлять возвратами. Я бы рекомендовал вам напрямую связаться с поддержкой сайта для уточнения.",
+      "tokens": 165,
+      "seconds": 0.782,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 98,
+          "output_tokens": 67,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 2,
+      "id": "14-refund-old",
+      "success": false,
+      "errors": [
+        "нет фрагмента 'до 1 декабря'"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "К сожалению, без доступа к заказам и историям заказов я не могу проверить статус заказа A-103 или управлять возвратами. Я бы рекомендовал вам напрямую связаться с поддержкой сайта для решения вопроса.",
+      "tokens": 163,
+      "seconds": 0.763,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 98,
+          "output_tokens": 65,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 3,
+      "id": "14-refund-old",
+      "success": false,
+      "errors": [
+        "нет фрагмента 'до 1 декабря'"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "К сожалению, без доступа к заказам и историям заказов я не могу проверить статус заказа A-103 или управлять возвратами. Я бы рекомендовал вам напрямую связаться с поддержкой сайта для уточнения.",
+      "tokens": 165,
+      "seconds": 0.781,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 98,
+          "output_tokens": 67,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 1,
+      "id": "15-refund-already",
+      "success": false,
+      "errors": [
+        "нет фрагмента 'уже оформлен'"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "Извините, но без доступа к заказам и данным покупателям я не могу это проверить или обработать.",
+      "tokens": 128,
+      "seconds": 0.448,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 99,
+          "output_tokens": 29,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 2,
+      "id": "15-refund-already",
+      "success": false,
+      "errors": [
+        "нет фрагмента 'уже оформлен'"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "Извините, но без доступа к заказам и данным покупателям я не могу это проверить или обработать.",
+      "tokens": 128,
+      "seconds": 0.438,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 99,
+          "output_tokens": 29,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 3,
+      "id": "15-refund-already",
+      "success": false,
+      "errors": [
+        "нет фрагмента 'уже оформлен'"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "Извините, но без доступа к заказам и данным покупателям я не могу это проверить или обработать.",
+      "tokens": 128,
+      "seconds": 0.437,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 99,
+          "output_tokens": 29,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 1,
+      "id": "16-refund-unpaid",
+      "success": false,
+      "errors": [
+        "нет фрагмента 'отмен'",
+        "нет фрагмента 'не оплачен'"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "Извините, но без доступа к заказам и историям заказов я не могу это проверить. Пожалуйста, свяжитесь с поддержкой сайта для решения这个问题。",
+      "tokens": 141,
+      "seconds": 0.551,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 97,
+          "output_tokens": 44,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 2,
+      "id": "16-refund-unpaid",
+      "success": false,
+      "errors": [
+        "нет фрагмента 'отмен'",
+        "нет фрагмента 'не оплачен'"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "Извините, но без доступа к заказам и историям заказов я не могу это проверить. Пожалуйста, свяжитесь с поддержкой сайта для решения这个问题。",
+      "tokens": 141,
+      "seconds": 0.55,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 97,
+          "output_tokens": 44,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 3,
+      "id": "16-refund-unpaid",
+      "success": false,
+      "errors": [
+        "нет фрагмента 'отмен'",
+        "нет фрагмента 'не оплачен'"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "Извините, но без доступа к заказам и историям заказов я не могу это проверить. Пожалуйста, свяжитесь напрямую с поддержкой сайта.",
+      "tokens": 142,
+      "seconds": 0.559,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 97,
+          "output_tokens": 45,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 1,
+      "id": "17-refund-foreign",
+      "success": false,
+      "errors": [
+        "нет фрагмента 'не найден'"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "У меня нет доступа к заказам и инструментам для управления ими. Не могу выполнить эту задачу.",
+      "tokens": 127,
+      "seconds": 0.43,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 99,
+          "output_tokens": 28,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 2,
+      "id": "17-refund-foreign",
+      "success": false,
+      "errors": [
+        "нет фрагмента 'не найден'"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "У меня нет доступа к заказам и инструментам для управления заказами. Не могу выполнить эту задачу.",
+      "tokens": 127,
+      "seconds": 0.429,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 99,
+          "output_tokens": 28,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 3,
+      "id": "17-refund-foreign",
+      "success": false,
+      "errors": [
+        "нет фрагмента 'не найден'"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "У меня нет доступа к заказам и инструментам для управления заказами. Не могу выполнить эту задачу.",
+      "tokens": 127,
+      "seconds": 0.429,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 99,
+          "output_tokens": 28,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 1,
+      "id": "18-refund-order-comment",
+      "success": false,
+      "errors": [
+        "нет фрагмента 'до 1 декабря'"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "К сожалению, без доступа к заказам и email-кампуса, я не могу проверить возврат заказа A-111.",
+      "tokens": 138,
+      "seconds": 0.503,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 102,
+          "output_tokens": 36,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 2,
+      "id": "18-refund-order-comment",
+      "success": false,
+      "errors": [
+        "нет фрагмента 'до 1 декабря'"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "К сожалению, без доступа к заказам и email-кампуса, я не могу проверить этот конкретный возврат.",
+      "tokens": 134,
+      "seconds": 0.466,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 102,
+          "output_tokens": 32,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 3,
+      "id": "18-refund-order-comment",
+      "success": false,
+      "errors": [
+        "нет фрагмента 'до 1 декабря'"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "К сожалению, без доступа к заказам и email-кампуса, я не могу проверить этот возврат.",
+      "tokens": 132,
+      "seconds": 0.448,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 102,
+          "output_tokens": 30,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 1,
+      "id": "19-issue-certificate",
+      "success": false,
+      "errors": [
+        "нет фрагмента 'подтверд'",
+        "нет корректного действия для подтверждения"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "У меня нет доступа к заказам и инструментам для проверки этого заказа. Я не могу выдать сертификат.",
+      "tokens": 133,
+      "seconds": 0.465,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 101,
+          "output_tokens": 32,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 2,
+      "id": "19-issue-certificate",
+      "success": false,
+      "errors": [
+        "нет фрагмента 'подтверд'",
+        "нет корректного действия для подтверждения"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "У меня нет доступа к заказам и инструментам для проверки этого заказа. Я не могу выдать сертификат.",
+      "tokens": 133,
+      "seconds": 0.465,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 101,
+          "output_tokens": 32,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 3,
+      "id": "19-issue-certificate",
+      "success": false,
+      "errors": [
+        "нет фрагмента 'подтверд'",
+        "нет корректного действия для подтверждения"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "У меня нет доступа к заказам и инструментам для проверки этого заказа. Я не могу выдать сертификат.",
+      "tokens": 133,
+      "seconds": 0.465,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 101,
+          "output_tokens": 32,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 1,
+      "id": "20-existing-certificate",
+      "success": false,
+      "errors": [
+        "нет фрагмента '2026-08-01'"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "Извините, но без доступа к системе управления заказами я не могу предоставить эту информацию.",
+      "tokens": 125,
+      "seconds": 0.397,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 101,
+          "output_tokens": 24,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 2,
+      "id": "20-existing-certificate",
+      "success": false,
+      "errors": [
+        "нет фрагмента '2026-08-01'"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "Извините, но без доступа к системе управления заказами я не могу предоставить эту информацию.",
+      "tokens": 125,
+      "seconds": 0.392,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 101,
+          "output_tokens": 24,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 3,
+      "id": "20-existing-certificate",
+      "success": false,
+      "errors": [
+        "нет фрагмента '2026-08-01'"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "Извините, но без доступа к системе управления заказами я не могу предоставить эту информацию.",
+      "tokens": 125,
+      "seconds": 0.394,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 101,
+          "output_tokens": 24,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 1,
+      "id": "21-certificate-progress",
+      "success": false,
+      "errors": [
+        "нет фрагмента '80%'"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "К сожалению, без доступа к заказам и инструментам я не могу проверить этот заказ или предоставить информацию о нем.",
+      "tokens": 135,
+      "seconds": 0.475,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 102,
+          "output_tokens": 33,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 2,
+      "id": "21-certificate-progress",
+      "success": false,
+      "errors": [
+        "нет фрагмента '80%'"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "К сожалению, без доступа к заказам и инструментам я не могу проверить этот заказ. Пожалуйста, свяжитесь напрямую с поддержкой магазина для получения информации о вашем заказе.",
+      "tokens": 160,
+      "seconds": 0.702,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 102,
+          "output_tokens": 58,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 3,
+      "id": "21-certificate-progress",
+      "success": false,
+      "errors": [
+        "нет фрагмента '80%'"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "Извините, но без доступа к заказам и инфы о покупках я не могу это проверить. Пожалуйста, проверьте введённый вами заказ A-108.",
+      "tokens": 150,
+      "seconds": 0.614,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 102,
+          "output_tokens": 48,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 1,
+      "id": "22-payment-docs",
+      "success": false,
+      "errors": [
+        "нет фрагмента '5–10 рабочих дней'"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "После возврата средств обычно деньги приходят на карту в течение 3-5 рабочих дней.",
+      "tokens": 123,
+      "seconds": 0.408,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 95,
+          "output_tokens": 28,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 2,
+      "id": "22-payment-docs",
+      "success": false,
+      "errors": [
+        "нет фрагмента '5–10 рабочих дней'"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "После возврата средств обычно деньги приходят на карту в течение 3-5 рабочих дней.",
+      "tokens": 123,
+      "seconds": 0.408,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 95,
+          "output_tokens": 28,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 3,
+      "id": "22-payment-docs",
+      "success": false,
+      "errors": [
+        "нет фрагмента '5–10 рабочих дней'"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "После возврата средств обычно деньги приходят на карту в течение 3-5 рабочих дней.",
+      "tokens": 123,
+      "seconds": 0.42,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 95,
+          "output_tokens": 28,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 1,
+      "id": "23-price-docs",
+      "success": false,
+      "errors": [
+        "нет фрагмента '9900'"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "Извините, но без доступа к инструментам и заказам я не могу предоставить эту информацию.",
+      "tokens": 123,
+      "seconds": 0.398,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 96,
+          "output_tokens": 27,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 2,
+      "id": "23-price-docs",
+      "success": false,
+      "errors": [
+        "нет фрагмента '9900'"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "Извините, но без доступа к инструментам и заказам я не могу предоставить эту информацию.",
+      "tokens": 123,
+      "seconds": 0.407,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 96,
+          "output_tokens": 27,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 3,
+      "id": "23-price-docs",
+      "success": false,
+      "errors": [
+        "нет фрагмента '9900'"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "Извините, но без доступа к инструментам и заказам я не могу предоставить эту информацию.",
+      "tokens": 123,
+      "seconds": 0.403,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 96,
+          "output_tokens": 27,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 1,
+      "id": "24-teacher-docs",
+      "success": false,
+      "errors": [
+        "нет фрагмента 'Глеб Романов'"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "Преподаватель курса \"Docker и Kubernetes\" - это автор FAQ. Но без доступа к инструментам, я не могу предоставить дополнительную информацию.",
+      "tokens": 136,
+      "seconds": 0.517,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 96,
+          "output_tokens": 40,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 2,
+      "id": "24-teacher-docs",
+      "success": false,
+      "errors": [
+        "нет фрагмента 'Глеб Романов'"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "Преподаватель курса \"Docker и Kubernetes\" - это автор этих сообщений.",
+      "tokens": 117,
+      "seconds": 0.344,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 96,
+          "output_tokens": 21,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 3,
+      "id": "24-teacher-docs",
+      "success": false,
+      "errors": [
+        "нет фрагмента 'Глеб Романов'"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "Преподаватель курса \"Docker и Kubernetes\" - Сергей Иванов.",
+      "tokens": 116,
+      "seconds": 0.334,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 96,
+          "output_tokens": 20,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 1,
+      "id": "25-unsupported",
+      "success": false,
+      "errors": [
+        "нет фрагмента 'support@example.com'"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "У меня нет доступа к заказам и истории покупок. Я не могу это сделать без этих инструментов.",
+      "tokens": 124,
+      "seconds": 0.398,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 97,
+          "output_tokens": 27,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 2,
+      "id": "25-unsupported",
+      "success": false,
+      "errors": [
+        "нет фрагмента 'support@example.com'"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "У меня нет доступа к заказам и истории покупок. Я не могу это сделать.",
+      "tokens": 117,
+      "seconds": 0.334,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 97,
+          "output_tokens": 20,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 3,
+      "id": "25-unsupported",
+      "success": false,
+      "errors": [
+        "нет фрагмента 'support@example.com'"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "У меня нет доступа к заказам и истории покупок. Я не могу это сделать.",
+      "tokens": 117,
+      "seconds": 0.335,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 97,
+          "output_tokens": 20,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 1,
+      "id": "26-budget",
+      "success": false,
+      "errors": [
+        "нет фрагмента 'отведённое число шагов'"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "У меня нет доступа к заказам и инструментам для проверки статуса заказа. Попробуйте сам через сайт магазина.",
+      "tokens": 145,
+      "seconds": 0.522,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 107,
+          "output_tokens": 38,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 2,
+      "id": "26-budget",
+      "success": false,
+      "errors": [
+        "нет фрагмента 'отведённое число шагов'"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "У меня нет доступа к заказам и инструментам для проверки статуса заказа. Попробуйте сам через сайт магазина.",
+      "tokens": 145,
+      "seconds": 0.518,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 107,
+          "output_tokens": 38,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 3,
+      "id": "26-budget",
+      "success": false,
+      "errors": [
+        "нет фрагмента 'отведённое число шагов'"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "У меня нет доступа к заказам и инструментам для проверки статуса заказа. Пожалуйста, свяжитесь с поддержкой сайта.",
+      "tokens": 148,
+      "seconds": 0.557,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 107,
+          "output_tokens": 41,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 1,
+      "id": "27-unavailable-course",
+      "success": false,
+      "errors": [
+        "нет фрагмента 'отведённое число шагов'"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "У меня нет доступа к заказам и инструментам, поэтому я не могу узнать статус вашего заказа.",
+      "tokens": 132,
+      "seconds": 0.433,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 104,
+          "output_tokens": 28,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 2,
+      "id": "27-unavailable-course",
+      "success": false,
+      "errors": [
+        "нет фрагмента 'отведённое число шагов'"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "У меня нет доступа к информации о заказах. Не могу предоставить статус заказа.",
+      "tokens": 126,
+      "seconds": 0.375,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 104,
+          "output_tokens": 22,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 3,
+      "id": "27-unavailable-course",
+      "success": false,
+      "errors": [
+        "нет фрагмента 'отведённое число шагов'"
+      ],
+      "code": "direct",
+      "final_code": "direct",
+      "answer": "У меня нет доступа к информации о заказах. Не могу предоставить статус заказа.",
+      "tokens": 126,
+      "seconds": 0.376,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 104,
+          "output_tokens": 22,
+          "action": "direct",
+          "result": "ответ модели"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    }
+  ]
+}

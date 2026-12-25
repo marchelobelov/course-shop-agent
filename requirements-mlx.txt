@@ -1,0 +1,3 @@
+-r requirements.txt
+mlx-lm==0.28.3
+transformers==4.57.6

@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Поддержка магазина курсов</title>
+  <style>
+    :root { color-scheme: light; font-family: system-ui, sans-serif; color: #17241d; background: #f2f5ef; }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main { max-width: 760px; padding: 32px 18px; margin: auto; }
+    header, .actions, .composer { display: flex; gap: 12px; align-items: center; }
+    header { justify-content: space-between; }
+    h1 { font-size: clamp(24px, 5vw, 36px); letter-spacing: -.035em; margin: 0; }
+    p { line-height: 1.55; }
+    .meta { font-size: .88rem; color: #4c6154; overflow-wrap: anywhere; }
+    .chat { min-height: 225px; padding: 18px; margin: 18px 0 0; background: white; border: 1px solid #d5ded2; border-radius: 16px 16px 0 0; }
+    .entry { max-width: min(94%, 610px); margin: 12px 0; border-radius: 12px; padding: 12px 15px; background: #edf2eb; overflow-wrap: anywhere; }
+    .entry.user { margin-left: auto; background: #d7eddd; }
+    .entry p { white-space: pre-wrap; margin: 4px 0; }
+    details { margin-top: 9px; font-size: .85rem; color: #405748; }
+    summary { cursor: pointer; }
+    .examples { display: grid; gap: 8px; justify-items: start; }
+    button, textarea { font: inherit; }
+    button { cursor: pointer; border: 1px solid #9db4a4; background: white; color: inherit; border-radius: 8px; padding: 8px 11px; }
+    button:hover { background: #e7f2e7; }
+    button.primary { color: white; background: #245940; border-color: #245940; }
+    button.primary:hover { background: #194430; }
+    button:disabled { opacity: .65; cursor: wait; }
+    .actions { margin-top: 12px; flex-wrap: wrap; }
+    .composer { border: 1px solid #d5ded2; border-top: 0; background: white; border-radius: 0 0 16px 16px; padding: 12px; }
+    textarea { min-width: 0; flex: 1; resize: vertical; border: 1px solid #9db4a4; border-radius: 8px; padding: 9px; }
+    @media (max-width: 450px) { header { align-items: flex-start; } main { padding-top: 20px; } }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Поддержка магазина курсов</h1>
+    <form method="post">
+      <input type="hidden" name="csrf" value="{{ current.csrf }}">
+      <button name="operation" value="reset">Новый чат</button>
+    </form>
+  </header>
+  <p class="meta">Учебный магазин · 15 декабря 2026 · {{ model }}
+    {% if current.email %}<br>Почта в этом чате — {{ current.email }}{% endif %}
+  </p>
+  <section class="chat" aria-label="История чата">
+    {% if not current.history %}
+      <p>Спросите про курсы, заказы, возвраты или сертификаты. Для заказа укажите почту покупателя.</p>
+      <div class="examples">
+        <button type="button" class="example">{{ examples[0] }}</button>
+        <button type="button" class="example">{{ examples[1] }}</button>
+      </div>
+    {% endif %}
+    {% for item in current.history %}
+      <article class="entry {{ item.role }}">
+        <strong>{{ "Вы" if item.role == "user" else "Агент" }}</strong>
+        <p>{{ item.answer }}</p>
+        {% if item.source %}<div class="meta">Источник — {{ item.source }}</div>{% endif %}
+        {% if item.trace %}
+          <details>
+            <summary>Шаги агента · {{ item.tokens }} токенов · {{ item.seconds }} с</summary>
+            <ol>
+              {% for step in item.trace %}
+                <li><code>{{ step.action }}</code> · {{ step.result }}{% if step.order_id %} · {{ step.order_id }}{% endif %}
+                  {% if step.input_tokens is defined %}<span class="meta">({{ step.input_tokens }} вход + {{ step.output_tokens }} выход)</span>{% endif %}
+                </li>
+              {% endfor %}
+            </ol>
+          </details>
+        {% endif %}
+      </article>
+    {% endfor %}
+    {% if current.pending %}
+      <form class="actions" method="post">
+        <input type="hidden" name="csrf" value="{{ current.csrf }}">
+        <input type="hidden" name="pending" value="{{ current.pending[0] }}">
+        <button class="primary" name="operation" value="approve">Подтвердить</button>
+        <button name="operation" value="cancel">Отменить</button>
+      </form>
+    {% endif %}
+  </section>
+  <form class="composer" method="post">
+    <input type="hidden" name="csrf" value="{{ current.csrf }}">
+    <input type="hidden" name="operation" value="message">
+    <textarea id="message" name="message" aria-label="Сообщение" rows="2" maxlength="2000" placeholder="Напишите сообщение" required></textarea>
+    <button class="primary" type="submit">Отправить</button>
+  </form>
+</main>
+<script>
+  const message = document.querySelector("#message");
+  document.querySelectorAll(".example").forEach(button => button.addEventListener("click", () => {
+    message.value = button.textContent;
+    message.focus();
+  }));
+  document.querySelector(".composer").addEventListener("submit", event => {
+    const button = event.currentTarget.querySelector("button");
+    button.textContent = "Агент думает…";
+    button.disabled = true;
+  });
+  if (document.querySelector(".entry")) {
+    (document.querySelector(".actions") || document.querySelector(".composer")).scrollIntoView({block: "end"});
+  }
+</script>
+</body>
+</html>

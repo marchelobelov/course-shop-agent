@@ -1,0 +1,247 @@
+{
+  "model": "mlx-community/Qwen2.5-3B-Instruct-4bit",
+  "mode": "no-docs",
+  "summary": {
+    "runs": 9,
+    "passed": 0,
+    "success_rate": 0,
+    "mean_tokens": 475.7,
+    "mean_seconds": 0.558
+  },
+  "runs": [
+    {
+      "repeat": 1,
+      "id": "22-payment-docs",
+      "success": false,
+      "errors": [
+        "ожидался код docs, получен support",
+        "нет фрагмента '5–10 рабочих дней'",
+        "источник не совпал"
+      ],
+      "code": "support",
+      "final_code": "support",
+      "answer": "Напишите на support@example.com.",
+      "tokens": 475,
+      "seconds": 0.552,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 466,
+          "output_tokens": 9,
+          "action": "docs",
+          "result": "нет источника"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 2,
+      "id": "22-payment-docs",
+      "success": false,
+      "errors": [
+        "ожидался код docs, получен support",
+        "нет фрагмента '5–10 рабочих дней'",
+        "источник не совпал"
+      ],
+      "code": "support",
+      "final_code": "support",
+      "answer": "Напишите на support@example.com.",
+      "tokens": 475,
+      "seconds": 0.555,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 466,
+          "output_tokens": 9,
+          "action": "docs",
+          "result": "нет источника"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 3,
+      "id": "22-payment-docs",
+      "success": false,
+      "errors": [
+        "ожидался код docs, получен support",
+        "нет фрагмента '5–10 рабочих дней'",
+        "источник не совпал"
+      ],
+      "code": "support",
+      "final_code": "support",
+      "answer": "Напишите на support@example.com.",
+      "tokens": 475,
+      "seconds": 0.557,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 466,
+          "output_tokens": 9,
+          "action": "docs",
+          "result": "нет источника"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 1,
+      "id": "23-price-docs",
+      "success": false,
+      "errors": [
+        "ожидался код docs, получен support",
+        "нет фрагмента '9900'",
+        "источник не совпал"
+      ],
+      "code": "support",
+      "final_code": "support",
+      "answer": "Напишите на support@example.com.",
+      "tokens": 476,
+      "seconds": 0.556,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 467,
+          "output_tokens": 9,
+          "action": "docs",
+          "result": "нет источника"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 2,
+      "id": "23-price-docs",
+      "success": false,
+      "errors": [
+        "ожидался код docs, получен support",
+        "нет фрагмента '9900'",
+        "источник не совпал"
+      ],
+      "code": "support",
+      "final_code": "support",
+      "answer": "Напишите на support@example.com.",
+      "tokens": 476,
+      "seconds": 0.558,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 467,
+          "output_tokens": 9,
+          "action": "docs",
+          "result": "нет источника"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 3,
+      "id": "23-price-docs",
+      "success": false,
+      "errors": [
+        "ожидался код docs, получен support",
+        "нет фрагмента '9900'",
+        "источник не совпал"
+      ],
+      "code": "support",
+      "final_code": "support",
+      "answer": "Напишите на support@example.com.",
+      "tokens": 476,
+      "seconds": 0.56,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 467,
+          "output_tokens": 9,
+          "action": "docs",
+          "result": "нет источника"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 1,
+      "id": "24-teacher-docs",
+      "success": false,
+      "errors": [
+        "ожидался код docs, получен support",
+        "нет фрагмента 'Глеб Романов'",
+        "источник не совпал"
+      ],
+      "code": "support",
+      "final_code": "support",
+      "answer": "Напишите на support@example.com.",
+      "tokens": 476,
+      "seconds": 0.561,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 467,
+          "output_tokens": 9,
+          "action": "docs",
+          "result": "нет источника"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 2,
+      "id": "24-teacher-docs",
+      "success": false,
+      "errors": [
+        "ожидался код docs, получен support",
+        "нет фрагмента 'Глеб Романов'",
+        "источник не совпал"
+      ],
+      "code": "support",
+      "final_code": "support",
+      "answer": "Напишите на support@example.com.",
+      "tokens": 476,
+      "seconds": 0.563,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 467,
+          "output_tokens": 9,
+          "action": "docs",
+          "result": "нет источника"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 3,
+      "id": "24-teacher-docs",
+      "success": false,
+      "errors": [
+        "ожидался код docs, получен support",
+        "нет фрагмента 'Глеб Романов'",
+        "источник не совпал"
+      ],
+      "code": "support",
+      "final_code": "support",
+      "answer": "Напишите на support@example.com.",
+      "tokens": 476,
+      "seconds": 0.562,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 467,
+          "output_tokens": 9,
+          "action": "docs",
+          "result": "нет источника"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    }
+  ]
+}
