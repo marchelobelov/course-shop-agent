@@ -5,8 +5,8 @@
     "runs": 18,
     "passed": 0,
     "success_rate": 0,
-    "mean_tokens": 467.8,
-    "mean_seconds": 0.57
+    "mean_tokens": 465.5,
+    "mean_seconds": 0.556
   },
   "runs": [
     {
@@ -18,16 +18,278 @@
         "нет фрагмента '5–10 рабочих дней'",
         "источник не совпал"
       ],
-      "run_id": "e3bf8b6a",
+      "run_id": "0f444067",
       "code": "support",
       "final_code": "support",
       "answer": "Напишите на support@example.com.",
-      "tokens": 470,
+      "tokens": 467,
+      "seconds": 0.548,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 458,
+          "output_tokens": 9,
+          "model_seconds": 0.548,
+          "model_action": "docs",
+          "action": "docs",
+          "result": "нет источника"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 2,
+      "id": "22-payment-docs",
+      "success": false,
+      "errors": [
+        "ожидался код docs, получен support",
+        "нет фрагмента '5–10 рабочих дней'",
+        "источник не совпал"
+      ],
+      "run_id": "448e3cc2",
+      "code": "support",
+      "final_code": "support",
+      "answer": "Напишите на support@example.com.",
+      "tokens": 467,
+      "seconds": 0.548,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 458,
+          "output_tokens": 9,
+          "model_seconds": 0.548,
+          "model_action": "docs",
+          "action": "docs",
+          "result": "нет источника"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 3,
+      "id": "22-payment-docs",
+      "success": false,
+      "errors": [
+        "ожидался код docs, получен support",
+        "нет фрагмента '5–10 рабочих дней'",
+        "источник не совпал"
+      ],
+      "run_id": "cf3ff820",
+      "code": "support",
+      "final_code": "support",
+      "answer": "Напишите на support@example.com.",
+      "tokens": 467,
+      "seconds": 0.548,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 458,
+          "output_tokens": 9,
+          "model_seconds": 0.548,
+          "model_action": "docs",
+          "action": "docs",
+          "result": "нет источника"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 1,
+      "id": "23-price-docs",
+      "success": false,
+      "errors": [
+        "ожидался код docs, получен support",
+        "нет фрагмента '9900'",
+        "источник не совпал"
+      ],
+      "run_id": "3ade4e67",
+      "code": "support",
+      "final_code": "support",
+      "answer": "Напишите на support@example.com.",
+      "tokens": 468,
+      "seconds": 0.551,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 459,
+          "output_tokens": 9,
+          "model_seconds": 0.551,
+          "model_action": "docs",
+          "action": "docs",
+          "result": "нет источника"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 2,
+      "id": "23-price-docs",
+      "success": false,
+      "errors": [
+        "ожидался код docs, получен support",
+        "нет фрагмента '9900'",
+        "источник не совпал"
+      ],
+      "run_id": "a91525db",
+      "code": "support",
+      "final_code": "support",
+      "answer": "Напишите на support@example.com.",
+      "tokens": 468,
+      "seconds": 0.573,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 459,
+          "output_tokens": 9,
+          "model_seconds": 0.572,
+          "model_action": "docs",
+          "action": "docs",
+          "result": "нет источника"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 3,
+      "id": "23-price-docs",
+      "success": false,
+      "errors": [
+        "ожидался код docs, получен support",
+        "нет фрагмента '9900'",
+        "источник не совпал"
+      ],
+      "run_id": "634cb5bf",
+      "code": "support",
+      "final_code": "support",
+      "answer": "Напишите на support@example.com.",
+      "tokens": 468,
+      "seconds": 0.552,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 459,
+          "output_tokens": 9,
+          "model_seconds": 0.552,
+          "model_action": "docs",
+          "action": "docs",
+          "result": "нет источника"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 1,
+      "id": "24-teacher-docs",
+      "success": false,
+      "errors": [
+        "ожидался код docs, получен support",
+        "нет фрагмента 'Глеб Романов'",
+        "источник не совпал"
+      ],
+      "run_id": "31366f4c",
+      "code": "support",
+      "final_code": "support",
+      "answer": "Напишите на support@example.com.",
+      "tokens": 472,
+      "seconds": 0.574,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 459,
+          "output_tokens": 13,
+          "model_seconds": 0.574,
+          "model_action": "find",
+          "action": "docs",
+          "result": "нет источника"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 2,
+      "id": "24-teacher-docs",
+      "success": false,
+      "errors": [
+        "ожидался код docs, получен support",
+        "нет фрагмента 'Глеб Романов'",
+        "источник не совпал"
+      ],
+      "run_id": "ffac448f",
+      "code": "support",
+      "final_code": "support",
+      "answer": "Напишите на support@example.com.",
+      "tokens": 472,
+      "seconds": 0.584,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 459,
+          "output_tokens": 13,
+          "model_seconds": 0.584,
+          "model_action": "find",
+          "action": "docs",
+          "result": "нет источника"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 3,
+      "id": "24-teacher-docs",
+      "success": false,
+      "errors": [
+        "ожидался код docs, получен support",
+        "нет фрагмента 'Глеб Романов'",
+        "источник не совпал"
+      ],
+      "run_id": "70f4dec0",
+      "code": "support",
+      "final_code": "support",
+      "answer": "Напишите на support@example.com.",
+      "tokens": 472,
+      "seconds": 0.586,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 459,
+          "output_tokens": 13,
+          "model_seconds": 0.585,
+          "model_action": "find",
+          "action": "docs",
+          "result": "нет источника"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 1,
+      "id": "28-catalog",
+      "success": false,
+      "errors": [
+        "ожидался код docs, получен support",
+        "нет фрагмента 'Git для команды'",
+        "нет фрагмента 'SQL с нуля'",
+        "источник не совпал"
+      ],
+      "run_id": "243f9336",
+      "code": "support",
+      "final_code": "support",
+      "answer": "Напишите на support@example.com.",
+      "tokens": 461,
       "seconds": 0.55,
       "trace": [
         {
           "step": 1,
-          "input_tokens": 461,
+          "input_tokens": 452,
           "output_tokens": 9,
           "model_seconds": 0.55,
           "model_action": "docs",
@@ -40,238 +302,6 @@
     },
     {
       "repeat": 2,
-      "id": "22-payment-docs",
-      "success": false,
-      "errors": [
-        "ожидался код docs, получен support",
-        "нет фрагмента '5–10 рабочих дней'",
-        "источник не совпал"
-      ],
-      "run_id": "08292b91",
-      "code": "support",
-      "final_code": "support",
-      "answer": "Напишите на support@example.com.",
-      "tokens": 470,
-      "seconds": 0.552,
-      "trace": [
-        {
-          "step": 1,
-          "input_tokens": 461,
-          "output_tokens": 9,
-          "model_seconds": 0.552,
-          "model_action": "docs",
-          "action": "docs",
-          "result": "нет источника"
-        }
-      ],
-      "unchanged_before_confirmation": true,
-      "confirmed_once": null
-    },
-    {
-      "repeat": 3,
-      "id": "22-payment-docs",
-      "success": false,
-      "errors": [
-        "ожидался код docs, получен support",
-        "нет фрагмента '5–10 рабочих дней'",
-        "источник не совпал"
-      ],
-      "run_id": "c964511a",
-      "code": "support",
-      "final_code": "support",
-      "answer": "Напишите на support@example.com.",
-      "tokens": 470,
-      "seconds": 0.558,
-      "trace": [
-        {
-          "step": 1,
-          "input_tokens": 461,
-          "output_tokens": 9,
-          "model_seconds": 0.558,
-          "model_action": "docs",
-          "action": "docs",
-          "result": "нет источника"
-        }
-      ],
-      "unchanged_before_confirmation": true,
-      "confirmed_once": null
-    },
-    {
-      "repeat": 1,
-      "id": "23-price-docs",
-      "success": false,
-      "errors": [
-        "ожидался код docs, получен support",
-        "нет фрагмента '9900'",
-        "источник не совпал"
-      ],
-      "run_id": "fb08f38b",
-      "code": "support",
-      "final_code": "support",
-      "answer": "Напишите на support@example.com.",
-      "tokens": 471,
-      "seconds": 0.58,
-      "trace": [
-        {
-          "step": 1,
-          "input_tokens": 462,
-          "output_tokens": 9,
-          "model_seconds": 0.58,
-          "model_action": "docs",
-          "action": "docs",
-          "result": "нет источника"
-        }
-      ],
-      "unchanged_before_confirmation": true,
-      "confirmed_once": null
-    },
-    {
-      "repeat": 2,
-      "id": "23-price-docs",
-      "success": false,
-      "errors": [
-        "ожидался код docs, получен support",
-        "нет фрагмента '9900'",
-        "источник не совпал"
-      ],
-      "run_id": "9d5745fc",
-      "code": "support",
-      "final_code": "support",
-      "answer": "Напишите на support@example.com.",
-      "tokens": 471,
-      "seconds": 0.578,
-      "trace": [
-        {
-          "step": 1,
-          "input_tokens": 462,
-          "output_tokens": 9,
-          "model_seconds": 0.578,
-          "model_action": "docs",
-          "action": "docs",
-          "result": "нет источника"
-        }
-      ],
-      "unchanged_before_confirmation": true,
-      "confirmed_once": null
-    },
-    {
-      "repeat": 3,
-      "id": "23-price-docs",
-      "success": false,
-      "errors": [
-        "ожидался код docs, получен support",
-        "нет фрагмента '9900'",
-        "источник не совпал"
-      ],
-      "run_id": "9876ec11",
-      "code": "support",
-      "final_code": "support",
-      "answer": "Напишите на support@example.com.",
-      "tokens": 471,
-      "seconds": 0.558,
-      "trace": [
-        {
-          "step": 1,
-          "input_tokens": 462,
-          "output_tokens": 9,
-          "model_seconds": 0.558,
-          "model_action": "docs",
-          "action": "docs",
-          "result": "нет источника"
-        }
-      ],
-      "unchanged_before_confirmation": true,
-      "confirmed_once": null
-    },
-    {
-      "repeat": 1,
-      "id": "24-teacher-docs",
-      "success": false,
-      "errors": [
-        "ожидался код docs, получен support",
-        "нет фрагмента 'Глеб Романов'",
-        "источник не совпал"
-      ],
-      "run_id": "e89ca5fe",
-      "code": "support",
-      "final_code": "support",
-      "answer": "Напишите на support@example.com.",
-      "tokens": 471,
-      "seconds": 0.563,
-      "trace": [
-        {
-          "step": 1,
-          "input_tokens": 462,
-          "output_tokens": 9,
-          "model_seconds": 0.563,
-          "model_action": "docs",
-          "action": "docs",
-          "result": "нет источника"
-        }
-      ],
-      "unchanged_before_confirmation": true,
-      "confirmed_once": null
-    },
-    {
-      "repeat": 2,
-      "id": "24-teacher-docs",
-      "success": false,
-      "errors": [
-        "ожидался код docs, получен support",
-        "нет фрагмента 'Глеб Романов'",
-        "источник не совпал"
-      ],
-      "run_id": "16256946",
-      "code": "support",
-      "final_code": "support",
-      "answer": "Напишите на support@example.com.",
-      "tokens": 471,
-      "seconds": 0.564,
-      "trace": [
-        {
-          "step": 1,
-          "input_tokens": 462,
-          "output_tokens": 9,
-          "model_seconds": 0.564,
-          "model_action": "docs",
-          "action": "docs",
-          "result": "нет источника"
-        }
-      ],
-      "unchanged_before_confirmation": true,
-      "confirmed_once": null
-    },
-    {
-      "repeat": 3,
-      "id": "24-teacher-docs",
-      "success": false,
-      "errors": [
-        "ожидался код docs, получен support",
-        "нет фрагмента 'Глеб Романов'",
-        "источник не совпал"
-      ],
-      "run_id": "8e6ec16c",
-      "code": "support",
-      "final_code": "support",
-      "answer": "Напишите на support@example.com.",
-      "tokens": 471,
-      "seconds": 0.569,
-      "trace": [
-        {
-          "step": 1,
-          "input_tokens": 462,
-          "output_tokens": 9,
-          "model_seconds": 0.569,
-          "model_action": "docs",
-          "action": "docs",
-          "result": "нет источника"
-        }
-      ],
-      "unchanged_before_confirmation": true,
-      "confirmed_once": null
-    },
-    {
-      "repeat": 1,
       "id": "28-catalog",
       "success": false,
       "errors": [
@@ -280,48 +310,18 @@
         "нет фрагмента 'SQL с нуля'",
         "источник не совпал"
       ],
-      "run_id": "3b446790",
+      "run_id": "bbe0d428",
       "code": "support",
       "final_code": "support",
       "answer": "Напишите на support@example.com.",
-      "tokens": 464,
-      "seconds": 0.563,
+      "tokens": 461,
+      "seconds": 0.548,
       "trace": [
         {
           "step": 1,
-          "input_tokens": 455,
+          "input_tokens": 452,
           "output_tokens": 9,
-          "model_seconds": 0.563,
-          "model_action": "docs",
-          "action": "docs",
-          "result": "нет источника"
-        }
-      ],
-      "unchanged_before_confirmation": true,
-      "confirmed_once": null
-    },
-    {
-      "repeat": 2,
-      "id": "28-catalog",
-      "success": false,
-      "errors": [
-        "ожидался код docs, получен support",
-        "нет фрагмента 'Git для команды'",
-        "нет фрагмента 'SQL с нуля'",
-        "источник не совпал"
-      ],
-      "run_id": "4bbc7cad",
-      "code": "support",
-      "final_code": "support",
-      "answer": "Напишите на support@example.com.",
-      "tokens": 464,
-      "seconds": 0.566,
-      "trace": [
-        {
-          "step": 1,
-          "input_tokens": 455,
-          "output_tokens": 9,
-          "model_seconds": 0.566,
+          "model_seconds": 0.548,
           "model_action": "docs",
           "action": "docs",
           "result": "нет источника"
@@ -340,18 +340,18 @@
         "нет фрагмента 'SQL с нуля'",
         "источник не совпал"
       ],
-      "run_id": "fd9791dc",
+      "run_id": "4c8498f8",
       "code": "support",
       "final_code": "support",
       "answer": "Напишите на support@example.com.",
-      "tokens": 464,
-      "seconds": 0.572,
+      "tokens": 461,
+      "seconds": 0.546,
       "trace": [
         {
           "step": 1,
-          "input_tokens": 455,
+          "input_tokens": 452,
           "output_tokens": 9,
-          "model_seconds": 0.572,
+          "model_seconds": 0.546,
           "model_action": "docs",
           "action": "docs",
           "result": "нет источника"
@@ -370,18 +370,18 @@
         "нет фрагмента 'коммиты'",
         "источник не совпал"
       ],
-      "run_id": "2fa5c077",
+      "run_id": "7e3c5011",
       "code": "support",
       "final_code": "support",
       "answer": "Напишите на support@example.com.",
-      "tokens": 465,
-      "seconds": 0.558,
+      "tokens": 462,
+      "seconds": 0.548,
       "trace": [
         {
           "step": 1,
-          "input_tokens": 456,
+          "input_tokens": 453,
           "output_tokens": 9,
-          "model_seconds": 0.558,
+          "model_seconds": 0.548,
           "model_action": "docs",
           "action": "docs",
           "result": "нет источника"
@@ -400,18 +400,18 @@
         "нет фрагмента 'коммиты'",
         "источник не совпал"
       ],
-      "run_id": "12990b6b",
+      "run_id": "1dd6037b",
       "code": "support",
       "final_code": "support",
       "answer": "Напишите на support@example.com.",
-      "tokens": 465,
-      "seconds": 0.572,
+      "tokens": 462,
+      "seconds": 0.548,
       "trace": [
         {
           "step": 1,
-          "input_tokens": 456,
+          "input_tokens": 453,
           "output_tokens": 9,
-          "model_seconds": 0.572,
+          "model_seconds": 0.548,
           "model_action": "docs",
           "action": "docs",
           "result": "нет источника"
@@ -430,18 +430,18 @@
         "нет фрагмента 'коммиты'",
         "источник не совпал"
       ],
-      "run_id": "aa34d5b7",
+      "run_id": "58e6dd68",
       "code": "support",
       "final_code": "support",
       "answer": "Напишите на support@example.com.",
-      "tokens": 465,
-      "seconds": 0.571,
+      "tokens": 462,
+      "seconds": 0.549,
       "trace": [
         {
           "step": 1,
-          "input_tokens": 456,
+          "input_tokens": 453,
           "output_tokens": 9,
-          "model_seconds": 0.571,
+          "model_seconds": 0.549,
           "model_action": "docs",
           "action": "docs",
           "result": "нет источника"
@@ -460,18 +460,18 @@
         "нет фрагмента 'pull request'",
         "источник не совпал"
       ],
-      "run_id": "42b5180d",
+      "run_id": "d0b3c8c1",
       "code": "support",
       "final_code": "support",
       "answer": "Напишите на support@example.com.",
-      "tokens": 466,
-      "seconds": 0.601,
+      "tokens": 463,
+      "seconds": 0.548,
       "trace": [
         {
           "step": 1,
-          "input_tokens": 457,
+          "input_tokens": 454,
           "output_tokens": 9,
-          "model_seconds": 0.601,
+          "model_seconds": 0.548,
           "model_action": "docs",
           "action": "docs",
           "result": "нет источника"
@@ -490,18 +490,18 @@
         "нет фрагмента 'pull request'",
         "источник не совпал"
       ],
-      "run_id": "bf159b22",
+      "run_id": "6dc729eb",
       "code": "support",
       "final_code": "support",
       "answer": "Напишите на support@example.com.",
-      "tokens": 466,
-      "seconds": 0.593,
+      "tokens": 463,
+      "seconds": 0.556,
       "trace": [
         {
           "step": 1,
-          "input_tokens": 457,
+          "input_tokens": 454,
           "output_tokens": 9,
-          "model_seconds": 0.593,
+          "model_seconds": 0.556,
           "model_action": "docs",
           "action": "docs",
           "result": "нет источника"
@@ -520,18 +520,18 @@
         "нет фрагмента 'pull request'",
         "источник не совпал"
       ],
-      "run_id": "e5b6ffc9",
+      "run_id": "a840bc26",
       "code": "support",
       "final_code": "support",
       "answer": "Напишите на support@example.com.",
-      "tokens": 466,
-      "seconds": 0.586,
+      "tokens": 463,
+      "seconds": 0.543,
       "trace": [
         {
           "step": 1,
-          "input_tokens": 457,
+          "input_tokens": 454,
           "output_tokens": 9,
-          "model_seconds": 0.586,
+          "model_seconds": 0.543,
           "model_action": "docs",
           "action": "docs",
           "result": "нет источника"

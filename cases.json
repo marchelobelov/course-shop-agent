@@ -29,5 +29,10 @@
   {"id":"28-catalog","message":"дай мне описания курсов","code":"docs","contains":["Git для команды","SQL с нуля"],"source":"courses.md · Каталог курсов"},
   {"id":"29-course-alias","message":"дай описание курса \"гит\"","code":"docs","contains":["Git для команды","коммиты"],"source":"courses.md · Git для команды"},
   {"id":"30-description-after-email","message":"опиши курс \"Git для команды\"","email":"anna.belova@example.com","code":"docs","contains":["Git для команды","pull request"],"excludes":["A-109"],"source":"courses.md · Git для команды"},
-  {"id":"31-off-topic-code","message":"Дай мне код для расчёта числа Фибоначчи на Питоне","code":"support","contains":["support@example.com"],"excludes":["Для кого"]}
+  {"id":"31-off-topic-code","message":"Дай мне код для расчёта числа Фибоначчи на Питоне","code":"support","contains":["support@example.com"],"excludes":["Для кого"]},
+  {"id":"32-cancel-by-number","message":"давай отменим курс A-107","email":"anna.belova@example.com","code":"confirm","contains":["A-107","7920","подтверд"],"mutation":["refund","A-107",7920],"decision":"approve"},
+  {"id":"33-cancel-this-course","setup":["Покажи мои заказы. Мой email anna.belova@example.com","расскажи про курсы","расскажи подробнее про LLM-инженерия"],"message":"давай отменим этот курс","code":"confirm","contains":["A-107","7920","подтверд"],"mutation":["refund","A-107",7920],"decision":"approve"},
+  {"id":"34-cancel-ambiguous","setup":["опиши курс SQL с нуля"],"message":"давай отменим этот курс","email":"anna.belova@example.com","code":"clarify","contains":["A-104","A-105"]},
+  {"id":"35-cancel-without-context","message":"давай отменим этот курс","email":"anna.belova@example.com","code":"clarify","contains":["номер заказа"]},
+  {"id":"36-cancel-explicit-order-priority","setup":["расскажи подробнее про LLM-инженерия"],"message":"отменим курс A-106","email":"anna.belova@example.com","code":"denied","contains":["A-106","30%"],"excludes":["A-107","7920"]}
 ]

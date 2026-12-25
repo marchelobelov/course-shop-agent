@@ -13,6 +13,12 @@ COURSE_IN_QUOTES = re.compile(r'[«„"]([^»“"]+)[»“"]')
 ORDER_ACTIONS = {"status", "refund", "certificate"}
 ACTIONS = ORDER_ACTIONS | {"list", "find", "docs", "clarify", "support"}
 COURSE_DESCRIPTION = re.compile(r"описани[еяй]|опиши|расскажи (?:о|про)", re.IGNORECASE)
+COURSE_FACT = re.compile(r"\b(?:преподавател[ьяю]|препода[её]т|цен[ауеы]|стоит|нагрузк[аиу])\b", re.IGNORECASE)
+CANCEL_ORDER = re.compile(
+    r"^\s*(?:(?:давай(?:те)?|пожалуйста|прошу)[,\s]+)*отмен(?:и|им|ить|ите)\b",
+    re.IGNORECASE,
+)
+THIS_COURSE = re.compile(r"\b(?:этот курс|эту покупку|этот заказ)\b", re.IGNORECASE)
 log = logging.getLogger("shop.agent")
 
 PROMPT = """Ты диспетчер поддержки магазина онлайн-курсов.
@@ -20,7 +26,7 @@ PROMPT = """Ты диспетчер поддержки магазина онла
 Допустимые действия:
 - list: покупатель просит показать свои заказы, value пустое.
 - status: статус, прогресс или сумма заказа; value = номер, например A-101.
-- refund: оформить или проверить возможность возврата по своему заказу; value = номер.
+- refund: возврат или отмена покупки своего курса; value = номер.
 - certificate: выдать или проверить сертификат по своему заказу; value = номер.
 - find: покупатель просит действие по своему заказу и называет курс вместо номера; value = название курса.
 - docs: описание одного или нескольких курсов, общие правила и цены; value пустое.
@@ -43,7 +49,7 @@ SUPPORT = "Напишите на support@example.com."
 LIMIT = "Не удалось выполнить запрос за отведённое число шагов. Уточните номер заказа или напишите на support@example.com."
 
 
-def run(db, ask, text, email="", max_steps=3, mode="agent"):
+def run(db, ask, text, email="", max_steps=3, mode="agent", *, course=None):
     started = perf_counter()
     trace = []
     run_id = uuid4().hex[:8]
@@ -57,12 +63,15 @@ def run(db, ask, text, email="", max_steps=3, mode="agent"):
     found_ids = set()
     stated_ids = {"A" + match[1:] for match in ORDER_ID.findall(text.upper())}
     quoted_course = COURSE_IN_QUOTES.search(text)
-    overview = bool(
-        COURSE_DESCRIPTION.search(clean_text)
-        and re.search(r"\bкурс[а-яё]*\b", clean_text, re.IGNORECASE)
+    cancel_order = CANCEL_ORDER.search(clean_text)
+    cancel_previous = cancel_order and not stated_ids and not quoted_course and THIS_COURSE.search(clean_text)
+    about_catalog = bool(
+        re.search(r"\bкурс[а-яё]*\b", clean_text, re.IGNORECASE)
         and not re.search(r"\b(?:заказ|возврат)[а-яё]*\b", clean_text, re.IGNORECASE)
         and not stated_ids
     )
+    overview = about_catalog and bool(COURSE_DESCRIPTION.search(clean_text))
+    course_fact = about_catalog and bool(COURSE_FACT.search(clean_text))
 
     def call(messages, max_tokens):
         number = len(trace) + 1
@@ -91,7 +100,7 @@ def run(db, ask, text, email="", max_steps=3, mode="agent"):
         log.info("[%s] итог · %s · %.3f с", run_id, code, perf_counter() - started)
         return {
             "run_id": run_id, "code": code, "answer": answer, "email": email, "ticket": ticket,
-            "order_id": order_id, "source": source, "trace": trace,
+            "order_id": order_id, "source": source, "course": course, "trace": trace,
             "tokens": sum(step["input_tokens"] + step["output_tokens"] for step in trace),
             "seconds": round(perf_counter() - started, 3),
         }
@@ -121,8 +130,19 @@ def run(db, ask, text, email="", max_steps=3, mode="agent"):
                  run_id, step["step"], step["model_action"], step["input_tokens"],
                  step["output_tokens"], step["model_seconds"])
         action = step["model_action"]
-        if overview:
+        if overview or course_fact:
             action = "docs"
+        elif cancel_order and stated_ids:
+            action = "refund" if len(stated_ids) == 1 else "clarify"
+            if action == "refund":
+                value = next(iter(stated_ids))
+        elif cancel_previous:
+            if len(found_ids) == 1:
+                action, value = "refund", next(iter(found_ids))
+            elif course and len(trace) == 1:
+                action, value = "find", course
+            else:
+                action = "clarify"
 
         # Маленькая модель иногда ставит название в аргумент вместо номера.
         # Если номера в запросе нет, сначала ищем заказ по названию.
@@ -142,12 +162,15 @@ def run(db, ask, text, email="", max_steps=3, mode="agent"):
             if value not in stated_ids | found_ids:
                 step.update(result="номер заказа нужно уточнить")
                 return finish("clarify", "Уточните номер заказа в формате A-123.")
+            if stated_ids:
+                course = None
             code, answer = tool("store.read_order", store.read_order, db, email, value, action)
             if code == "confirm":
                 ticket = (email, value, action)
             step.update(result=code, order_id=value)
             return finish(code, answer, order_id=value)
         if action == "list":
+            course = None
             rows = tool("store.orders", store.orders, db, email)
             step.update(result=f"найдено заказов: {len(rows)}")
             answer = "\n".join(map(store.describe, rows)) or "Для указанного email заказов нет."
@@ -174,9 +197,10 @@ def run(db, ask, text, email="", max_steps=3, mode="agent"):
             found = tool("store.search_docs", store.search_docs, clean_text,
                          overview=overview) if mode != "no-docs" else None
             if found:
-                source, lines = found
+                source, lines, course = found
                 step.update(result=source)
                 return finish("docs", "\n".join(lines), source=source)
+            course = None
             step.update(result="нет источника")
             return finish("support", SUPPORT)
         if action == "clarify":

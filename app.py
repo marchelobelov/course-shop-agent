@@ -35,7 +35,7 @@ def create_app(ask, model_name, data_dir="runtime"):
             if chat_id not in chats:
                 chat_id = secrets.token_hex(16)
                 session["chat_id"] = chat_id
-                chats[chat_id] = {"email": "", "history": [], "pending": None,
+                chats[chat_id] = {"email": "", "course": None, "history": [], "pending": None,
                                   "csrf": secrets.token_hex(16)}
             current = chats[chat_id]
             history = current["history"]
@@ -57,12 +57,13 @@ def create_app(ask, model_name, data_dir="runtime"):
                         current["pending"] = None
                         history.append({"role": "user", "answer": text})
                         try:
-                            result = agent.run(db, ask, text, current["email"])
+                            result = agent.run(db, ask, text, current["email"], course=current["course"])
                         except (OSError, ValueError, RuntimeError) as error:
                             app.logger.warning("Agent error: %s", type(error).__name__)
                             history.append({"role": "assistant", "answer": "Модель недоступна. Проверьте запуск модели и повторите запрос."})
                         else:
                             current["email"] = result["email"]
+                            current["course"] = result["course"]
                             if result["ticket"]:
                                 current["pending"] = (secrets.token_hex(16), result["ticket"], result["run_id"])
                             history.append({"role": "assistant", **result})

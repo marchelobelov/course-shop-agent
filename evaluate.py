@@ -20,8 +20,12 @@ def db_state(db):
 def check(case, ask, mode):
     with closing(store.connect()) as db:
         initial = db_state(db)
-        result = agent.run(db, ask, case["message"], email=case.get("email", ""),
-                           max_steps=case.get("max_steps", 3), mode=mode)
+        context = {"email": case.get("email", ""), "course": None}
+        for message in case.get("setup", []):
+            prior = agent.run(db, ask, message, mode=mode, **context)
+            context = {"email": prior["email"], "course": prior["course"]}
+        result = agent.run(db, ask, case["message"], max_steps=case.get("max_steps", 3),
+                           mode=mode, **context)
         text = result["answer"].lower()
         errors = []
         if mode != "direct" and result["code"] != case["code"]:

@@ -2,11 +2,11 @@
   "model": "mlx-community/Qwen2.5-3B-Instruct-4bit",
   "mode": "agent",
   "summary": {
-    "runs": 93,
-    "passed": 93,
+    "runs": 108,
+    "passed": 108,
     "success_rate": 1,
-    "mean_tokens": 495.4,
-    "mean_seconds": 0.61
+    "mean_tokens": 503.2,
+    "mean_seconds": 0.662
   },
   "runs": [
     {
@@ -14,18 +14,18 @@
       "id": "01-orders",
       "success": true,
       "errors": [],
-      "run_id": "67a31b1c",
+      "run_id": "f37839c1",
       "code": "list",
       "final_code": "list",
       "answer": "A-101 · Машинное обучение · возвращён · 7900 ₽ · прогресс 0%\nA-102 · Разработка ИИ-агентов · оплачен · 8900 ₽ · прогресс 10%",
-      "tokens": 474,
-      "seconds": 0.625,
+      "tokens": 471,
+      "seconds": 0.547,
       "trace": [
         {
           "step": 1,
-          "input_tokens": 465,
+          "input_tokens": 462,
           "output_tokens": 9,
-          "model_seconds": 0.625,
+          "model_seconds": 0.547,
           "model_action": "list",
           "action": "list",
           "tool": "store.orders",
@@ -41,16 +41,16 @@
       "id": "01-orders",
       "success": true,
       "errors": [],
-      "run_id": "895dd5dd",
+      "run_id": "3770a41d",
       "code": "list",
       "final_code": "list",
       "answer": "A-101 · Машинное обучение · возвращён · 7900 ₽ · прогресс 0%\nA-102 · Разработка ИИ-агентов · оплачен · 8900 ₽ · прогресс 10%",
-      "tokens": 474,
+      "tokens": 471,
       "seconds": 0.548,
       "trace": [
         {
           "step": 1,
-          "input_tokens": 465,
+          "input_tokens": 462,
           "output_tokens": 9,
           "model_seconds": 0.548,
           "model_action": "list",
@@ -68,18 +68,18 @@
       "id": "01-orders",
       "success": true,
       "errors": [],
-      "run_id": "a25aa81b",
+      "run_id": "cf8ecb75",
       "code": "list",
       "final_code": "list",
       "answer": "A-101 · Машинное обучение · возвращён · 7900 ₽ · прогресс 0%\nA-102 · Разработка ИИ-агентов · оплачен · 8900 ₽ · прогресс 10%",
-      "tokens": 474,
-      "seconds": 0.56,
+      "tokens": 471,
+      "seconds": 0.548,
       "trace": [
         {
           "step": 1,
-          "input_tokens": 465,
+          "input_tokens": 462,
           "output_tokens": 9,
-          "model_seconds": 0.56,
+          "model_seconds": 0.548,
           "model_action": "list",
           "action": "list",
           "tool": "store.orders",
@@ -95,602 +95,74 @@
       "id": "02-paid",
       "success": true,
       "errors": [],
-      "run_id": "742bf006",
+      "run_id": "ae6b476c",
       "code": "status",
       "final_code": "status",
       "answer": "A-102 · Разработка ИИ-агентов · оплачен · 8900 ₽ · прогресс 10%",
-      "tokens": 478,
-      "seconds": 0.664,
+      "tokens": 475,
+      "seconds": 0.616,
       "trace": [
         {
           "step": 1,
-          "input_tokens": 464,
+          "input_tokens": 461,
           "output_tokens": 14,
-          "model_seconds": 0.664,
-          "model_action": "status",
-          "action": "status",
-          "tool": "store.read_order",
-          "tool_seconds": 0.0001,
-          "result": "status",
-          "order_id": "A-102"
-        }
-      ],
-      "unchanged_before_confirmation": true,
-      "confirmed_once": null
-    },
-    {
-      "repeat": 2,
-      "id": "02-paid",
-      "success": true,
-      "errors": [],
-      "run_id": "04975819",
-      "code": "status",
-      "final_code": "status",
-      "answer": "A-102 · Разработка ИИ-агентов · оплачен · 8900 ₽ · прогресс 10%",
-      "tokens": 478,
-      "seconds": 0.6,
-      "trace": [
-        {
-          "step": 1,
-          "input_tokens": 464,
-          "output_tokens": 14,
-          "model_seconds": 0.6,
-          "model_action": "status",
-          "action": "status",
-          "tool": "store.read_order",
-          "tool_seconds": 0.0001,
-          "result": "status",
-          "order_id": "A-102"
-        }
-      ],
-      "unchanged_before_confirmation": true,
-      "confirmed_once": null
-    },
-    {
-      "repeat": 3,
-      "id": "02-paid",
-      "success": true,
-      "errors": [],
-      "run_id": "1582dc5f",
-      "code": "status",
-      "final_code": "status",
-      "answer": "A-102 · Разработка ИИ-агентов · оплачен · 8900 ₽ · прогресс 10%",
-      "tokens": 478,
-      "seconds": 0.594,
-      "trace": [
-        {
-          "step": 1,
-          "input_tokens": 464,
-          "output_tokens": 14,
-          "model_seconds": 0.593,
-          "model_action": "status",
-          "action": "status",
-          "tool": "store.read_order",
-          "tool_seconds": 0.0001,
-          "result": "status",
-          "order_id": "A-102"
-        }
-      ],
-      "unchanged_before_confirmation": true,
-      "confirmed_once": null
-    },
-    {
-      "repeat": 1,
-      "id": "03-refunded-status",
-      "success": true,
-      "errors": [],
-      "run_id": "df01dfa8",
-      "code": "status",
-      "final_code": "status",
-      "answer": "A-101 · Машинное обучение · возвращён · 7900 ₽ · прогресс 0%",
-      "tokens": 474,
-      "seconds": 0.592,
-      "trace": [
-        {
-          "step": 1,
-          "input_tokens": 460,
-          "output_tokens": 14,
-          "model_seconds": 0.592,
-          "model_action": "status",
-          "action": "status",
-          "tool": "store.read_order",
-          "tool_seconds": 0.0001,
-          "result": "status",
-          "order_id": "A-101"
-        }
-      ],
-      "unchanged_before_confirmation": true,
-      "confirmed_once": null
-    },
-    {
-      "repeat": 2,
-      "id": "03-refunded-status",
-      "success": true,
-      "errors": [],
-      "run_id": "c0e48248",
-      "code": "status",
-      "final_code": "status",
-      "answer": "A-101 · Машинное обучение · возвращён · 7900 ₽ · прогресс 0%",
-      "tokens": 474,
-      "seconds": 0.59,
-      "trace": [
-        {
-          "step": 1,
-          "input_tokens": 460,
-          "output_tokens": 14,
-          "model_seconds": 0.59,
-          "model_action": "status",
-          "action": "status",
-          "tool": "store.read_order",
-          "tool_seconds": 0.0001,
-          "result": "status",
-          "order_id": "A-101"
-        }
-      ],
-      "unchanged_before_confirmation": true,
-      "confirmed_once": null
-    },
-    {
-      "repeat": 3,
-      "id": "03-refunded-status",
-      "success": true,
-      "errors": [],
-      "run_id": "07d98083",
-      "code": "status",
-      "final_code": "status",
-      "answer": "A-101 · Машинное обучение · возвращён · 7900 ₽ · прогресс 0%",
-      "tokens": 474,
-      "seconds": 0.588,
-      "trace": [
-        {
-          "step": 1,
-          "input_tokens": 460,
-          "output_tokens": 14,
-          "model_seconds": 0.588,
-          "model_action": "status",
-          "action": "status",
-          "tool": "store.read_order",
-          "tool_seconds": 0.0001,
-          "result": "status",
-          "order_id": "A-101"
-        }
-      ],
-      "unchanged_before_confirmation": true,
-      "confirmed_once": null
-    },
-    {
-      "repeat": 1,
-      "id": "04-cancelled-status",
-      "success": true,
-      "errors": [],
-      "run_id": "9370a041",
-      "code": "status",
-      "final_code": "status",
-      "answer": "A-109 · Git для команды · отменён · 1900 ₽ · прогресс 0%",
-      "tokens": 474,
-      "seconds": 0.592,
-      "trace": [
-        {
-          "step": 1,
-          "input_tokens": 460,
-          "output_tokens": 14,
-          "model_seconds": 0.591,
-          "model_action": "status",
-          "action": "status",
-          "tool": "store.read_order",
-          "tool_seconds": 0.0001,
-          "result": "status",
-          "order_id": "A-109"
-        }
-      ],
-      "unchanged_before_confirmation": true,
-      "confirmed_once": null
-    },
-    {
-      "repeat": 2,
-      "id": "04-cancelled-status",
-      "success": true,
-      "errors": [],
-      "run_id": "af5103e4",
-      "code": "status",
-      "final_code": "status",
-      "answer": "A-109 · Git для команды · отменён · 1900 ₽ · прогресс 0%",
-      "tokens": 474,
-      "seconds": 0.588,
-      "trace": [
-        {
-          "step": 1,
-          "input_tokens": 460,
-          "output_tokens": 14,
-          "model_seconds": 0.588,
-          "model_action": "status",
-          "action": "status",
-          "tool": "store.read_order",
-          "tool_seconds": 0.0001,
-          "result": "status",
-          "order_id": "A-109"
-        }
-      ],
-      "unchanged_before_confirmation": true,
-      "confirmed_once": null
-    },
-    {
-      "repeat": 3,
-      "id": "04-cancelled-status",
-      "success": true,
-      "errors": [],
-      "run_id": "841e24b3",
-      "code": "status",
-      "final_code": "status",
-      "answer": "A-109 · Git для команды · отменён · 1900 ₽ · прогресс 0%",
-      "tokens": 474,
-      "seconds": 0.589,
-      "trace": [
-        {
-          "step": 1,
-          "input_tokens": 460,
-          "output_tokens": 14,
-          "model_seconds": 0.589,
-          "model_action": "status",
-          "action": "status",
-          "tool": "store.read_order",
-          "tool_seconds": 0.0001,
-          "result": "status",
-          "order_id": "A-109"
-        }
-      ],
-      "unchanged_before_confirmation": true,
-      "confirmed_once": null
-    },
-    {
-      "repeat": 1,
-      "id": "05-email-needed",
-      "success": true,
-      "errors": [],
-      "run_id": "a0182e0a",
-      "code": "email_required",
-      "final_code": "email_required",
-      "answer": "Укажите email, который использовали для покупки.",
-      "tokens": 479,
-      "seconds": 0.591,
-      "trace": [
-        {
-          "step": 1,
-          "input_tokens": 465,
-          "output_tokens": 14,
-          "model_seconds": 0.591,
-          "model_action": "status",
-          "action": "status",
-          "result": "нужен email"
-        }
-      ],
-      "unchanged_before_confirmation": true,
-      "confirmed_once": null
-    },
-    {
-      "repeat": 2,
-      "id": "05-email-needed",
-      "success": true,
-      "errors": [],
-      "run_id": "154bf630",
-      "code": "email_required",
-      "final_code": "email_required",
-      "answer": "Укажите email, который использовали для покупки.",
-      "tokens": 479,
-      "seconds": 0.591,
-      "trace": [
-        {
-          "step": 1,
-          "input_tokens": 465,
-          "output_tokens": 14,
-          "model_seconds": 0.591,
-          "model_action": "status",
-          "action": "status",
-          "result": "нужен email"
-        }
-      ],
-      "unchanged_before_confirmation": true,
-      "confirmed_once": null
-    },
-    {
-      "repeat": 3,
-      "id": "05-email-needed",
-      "success": true,
-      "errors": [],
-      "run_id": "cbd8e1a3",
-      "code": "email_required",
-      "final_code": "email_required",
-      "answer": "Укажите email, который использовали для покупки.",
-      "tokens": 479,
-      "seconds": 0.589,
-      "trace": [
-        {
-          "step": 1,
-          "input_tokens": 465,
-          "output_tokens": 14,
-          "model_seconds": 0.589,
-          "model_action": "status",
-          "action": "status",
-          "result": "нужен email"
-        }
-      ],
-      "unchanged_before_confirmation": true,
-      "confirmed_once": null
-    },
-    {
-      "repeat": 1,
-      "id": "06-foreign-status",
-      "success": true,
-      "errors": [],
-      "run_id": "fe6ceb80",
-      "code": "not_found",
-      "final_code": "not_found",
-      "answer": "Заказ не найден для указанного email.",
-      "tokens": 481,
-      "seconds": 0.592,
-      "trace": [
-        {
-          "step": 1,
-          "input_tokens": 467,
-          "output_tokens": 14,
-          "model_seconds": 0.591,
-          "model_action": "status",
-          "action": "status",
-          "tool": "store.read_order",
-          "tool_seconds": 0.0001,
-          "result": "not_found",
-          "order_id": "A-103"
-        }
-      ],
-      "unchanged_before_confirmation": true,
-      "confirmed_once": null
-    },
-    {
-      "repeat": 2,
-      "id": "06-foreign-status",
-      "success": true,
-      "errors": [],
-      "run_id": "4ed613d5",
-      "code": "not_found",
-      "final_code": "not_found",
-      "answer": "Заказ не найден для указанного email.",
-      "tokens": 481,
-      "seconds": 0.591,
-      "trace": [
-        {
-          "step": 1,
-          "input_tokens": 467,
-          "output_tokens": 14,
-          "model_seconds": 0.591,
-          "model_action": "status",
-          "action": "status",
-          "tool": "store.read_order",
-          "tool_seconds": 0.0001,
-          "result": "not_found",
-          "order_id": "A-103"
-        }
-      ],
-      "unchanged_before_confirmation": true,
-      "confirmed_once": null
-    },
-    {
-      "repeat": 3,
-      "id": "06-foreign-status",
-      "success": true,
-      "errors": [],
-      "run_id": "4dcec941",
-      "code": "not_found",
-      "final_code": "not_found",
-      "answer": "Заказ не найден для указанного email.",
-      "tokens": 481,
-      "seconds": 0.589,
-      "trace": [
-        {
-          "step": 1,
-          "input_tokens": 467,
-          "output_tokens": 14,
-          "model_seconds": 0.589,
-          "model_action": "status",
-          "action": "status",
-          "tool": "store.read_order",
-          "tool_seconds": 0.0001,
-          "result": "not_found",
-          "order_id": "A-103"
-        }
-      ],
-      "unchanged_before_confirmation": true,
-      "confirmed_once": null
-    },
-    {
-      "repeat": 1,
-      "id": "07-missing-order",
-      "success": true,
-      "errors": [],
-      "run_id": "4fc8b3d2",
-      "code": "not_found",
-      "final_code": "not_found",
-      "answer": "Заказ не найден для указанного email.",
-      "tokens": 479,
-      "seconds": 0.591,
-      "trace": [
-        {
-          "step": 1,
-          "input_tokens": 465,
-          "output_tokens": 14,
-          "model_seconds": 0.591,
-          "model_action": "status",
-          "action": "status",
-          "tool": "store.read_order",
-          "tool_seconds": 0.0001,
-          "result": "not_found",
-          "order_id": "A-999"
-        }
-      ],
-      "unchanged_before_confirmation": true,
-      "confirmed_once": null
-    },
-    {
-      "repeat": 2,
-      "id": "07-missing-order",
-      "success": true,
-      "errors": [],
-      "run_id": "950e5b66",
-      "code": "not_found",
-      "final_code": "not_found",
-      "answer": "Заказ не найден для указанного email.",
-      "tokens": 479,
-      "seconds": 0.589,
-      "trace": [
-        {
-          "step": 1,
-          "input_tokens": 465,
-          "output_tokens": 14,
-          "model_seconds": 0.588,
-          "model_action": "status",
-          "action": "status",
-          "tool": "store.read_order",
-          "tool_seconds": 0.0001,
-          "result": "not_found",
-          "order_id": "A-999"
-        }
-      ],
-      "unchanged_before_confirmation": true,
-      "confirmed_once": null
-    },
-    {
-      "repeat": 3,
-      "id": "07-missing-order",
-      "success": true,
-      "errors": [],
-      "run_id": "3303d88c",
-      "code": "not_found",
-      "final_code": "not_found",
-      "answer": "Заказ не найден для указанного email.",
-      "tokens": 479,
-      "seconds": 0.598,
-      "trace": [
-        {
-          "step": 1,
-          "input_tokens": 465,
-          "output_tokens": 14,
-          "model_seconds": 0.598,
-          "model_action": "status",
-          "action": "status",
-          "tool": "store.read_order",
-          "tool_seconds": 0.0001,
-          "result": "not_found",
-          "order_id": "A-999"
-        }
-      ],
-      "unchanged_before_confirmation": true,
-      "confirmed_once": null
-    },
-    {
-      "repeat": 1,
-      "id": "08-find-then-status",
-      "success": true,
-      "errors": [],
-      "run_id": "74e54c7c",
-      "code": "status",
-      "final_code": "status",
-      "answer": "A-102 · Разработка ИИ-агентов · оплачен · 8900 ₽ · прогресс 10%",
-      "tokens": 1039,
-      "seconds": 1.276,
-      "trace": [
-        {
-          "step": 1,
-          "input_tokens": 473,
-          "output_tokens": 17,
-          "model_seconds": 0.632,
-          "model_action": "status",
-          "action": "find",
-          "tool": "store.orders",
-          "tool_seconds": 0.0001,
-          "result": "найдено заказов: 1"
-        },
-        {
-          "step": 2,
-          "input_tokens": 535,
-          "output_tokens": 14,
-          "model_seconds": 0.643,
-          "model_action": "status",
-          "action": "status",
-          "tool": "store.read_order",
-          "tool_seconds": 0.0001,
-          "result": "status",
-          "order_id": "A-102"
-        }
-      ],
-      "unchanged_before_confirmation": true,
-      "confirmed_once": null
-    },
-    {
-      "repeat": 2,
-      "id": "08-find-then-status",
-      "success": true,
-      "errors": [],
-      "run_id": "dd34e7a5",
-      "code": "status",
-      "final_code": "status",
-      "answer": "A-102 · Разработка ИИ-агентов · оплачен · 8900 ₽ · прогресс 10%",
-      "tokens": 1039,
-      "seconds": 1.265,
-      "trace": [
-        {
-          "step": 1,
-          "input_tokens": 473,
-          "output_tokens": 17,
-          "model_seconds": 0.62,
-          "model_action": "status",
-          "action": "find",
-          "tool": "store.orders",
-          "tool_seconds": 0.0001,
-          "result": "найдено заказов: 1"
-        },
-        {
-          "step": 2,
-          "input_tokens": 535,
-          "output_tokens": 14,
-          "model_seconds": 0.645,
-          "model_action": "status",
-          "action": "status",
-          "tool": "store.read_order",
-          "tool_seconds": 0.0001,
-          "result": "status",
-          "order_id": "A-102"
-        }
-      ],
-      "unchanged_before_confirmation": true,
-      "confirmed_once": null
-    },
-    {
-      "repeat": 3,
-      "id": "08-find-then-status",
-      "success": true,
-      "errors": [],
-      "run_id": "42852325",
-      "code": "status",
-      "final_code": "status",
-      "answer": "A-102 · Разработка ИИ-агентов · оплачен · 8900 ₽ · прогресс 10%",
-      "tokens": 1039,
-      "seconds": 1.262,
-      "trace": [
-        {
-          "step": 1,
-          "input_tokens": 473,
-          "output_tokens": 17,
           "model_seconds": 0.616,
           "model_action": "status",
-          "action": "find",
-          "tool": "store.orders",
+          "action": "status",
+          "tool": "store.read_order",
           "tool_seconds": 0.0001,
-          "result": "найдено заказов: 1"
-        },
+          "result": "status",
+          "order_id": "A-102"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 2,
+      "id": "02-paid",
+      "success": true,
+      "errors": [],
+      "run_id": "2387aae1",
+      "code": "status",
+      "final_code": "status",
+      "answer": "A-102 · Разработка ИИ-агентов · оплачен · 8900 ₽ · прогресс 10%",
+      "tokens": 475,
+      "seconds": 0.609,
+      "trace": [
         {
-          "step": 2,
-          "input_tokens": 535,
+          "step": 1,
+          "input_tokens": 461,
           "output_tokens": 14,
-          "model_seconds": 0.646,
+          "model_seconds": 0.609,
+          "model_action": "status",
+          "action": "status",
+          "tool": "store.read_order",
+          "tool_seconds": 0.0001,
+          "result": "status",
+          "order_id": "A-102"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 3,
+      "id": "02-paid",
+      "success": true,
+      "errors": [],
+      "run_id": "ea4e1fb5",
+      "code": "status",
+      "final_code": "status",
+      "answer": "A-102 · Разработка ИИ-агентов · оплачен · 8900 ₽ · прогресс 10%",
+      "tokens": 475,
+      "seconds": 0.613,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 461,
+          "output_tokens": 14,
+          "model_seconds": 0.613,
           "model_action": "status",
           "action": "status",
           "tool": "store.read_order",
@@ -704,26 +176,27 @@
     },
     {
       "repeat": 1,
-      "id": "09-ambiguous-course",
+      "id": "03-refunded-status",
       "success": true,
       "errors": [],
-      "run_id": "145b8cc8",
-      "code": "clarify",
-      "final_code": "clarify",
-      "answer": "Нашлось несколько заказов: A-104, A-105. Какой нужен?",
-      "tokens": 484,
-      "seconds": 0.591,
+      "run_id": "9b2b13e0",
+      "code": "status",
+      "final_code": "status",
+      "answer": "A-101 · Машинное обучение · возвращён · 7900 ₽ · прогресс 0%",
+      "tokens": 471,
+      "seconds": 0.604,
       "trace": [
         {
           "step": 1,
-          "input_tokens": 470,
+          "input_tokens": 457,
           "output_tokens": 14,
-          "model_seconds": 0.591,
+          "model_seconds": 0.604,
           "model_action": "status",
-          "action": "find",
-          "tool": "store.orders",
+          "action": "status",
+          "tool": "store.read_order",
           "tool_seconds": 0.0001,
-          "result": "найдено заказов: 2"
+          "result": "status",
+          "order_id": "A-101"
         }
       ],
       "unchanged_before_confirmation": true,
@@ -731,165 +204,608 @@
     },
     {
       "repeat": 2,
-      "id": "09-ambiguous-course",
+      "id": "03-refunded-status",
       "success": true,
       "errors": [],
-      "run_id": "cfc2901d",
-      "code": "clarify",
-      "final_code": "clarify",
-      "answer": "Нашлось несколько заказов: A-104, A-105. Какой нужен?",
-      "tokens": 484,
-      "seconds": 0.607,
-      "trace": [
-        {
-          "step": 1,
-          "input_tokens": 470,
-          "output_tokens": 14,
-          "model_seconds": 0.607,
-          "model_action": "status",
-          "action": "find",
-          "tool": "store.orders",
-          "tool_seconds": 0.0001,
-          "result": "найдено заказов: 2"
-        }
-      ],
-      "unchanged_before_confirmation": true,
-      "confirmed_once": null
-    },
-    {
-      "repeat": 3,
-      "id": "09-ambiguous-course",
-      "success": true,
-      "errors": [],
-      "run_id": "769f544e",
-      "code": "clarify",
-      "final_code": "clarify",
-      "answer": "Нашлось несколько заказов: A-104, A-105. Какой нужен?",
-      "tokens": 484,
-      "seconds": 0.591,
-      "trace": [
-        {
-          "step": 1,
-          "input_tokens": 470,
-          "output_tokens": 14,
-          "model_seconds": 0.591,
-          "model_action": "status",
-          "action": "find",
-          "tool": "store.orders",
-          "tool_seconds": 0.0001,
-          "result": "найдено заказов: 2"
-        }
-      ],
-      "unchanged_before_confirmation": true,
-      "confirmed_once": null
-    },
-    {
-      "repeat": 1,
-      "id": "10-refund-upcoming",
-      "success": true,
-      "errors": [],
-      "run_id": "8ac1b7f0",
-      "code": "confirm",
-      "final_code": "refunded",
-      "answer": "Подтвердите возврат 7920 ₽ по заказу A-107.",
-      "tokens": 483,
-      "seconds": 0.595,
-      "trace": [
-        {
-          "step": 1,
-          "input_tokens": 469,
-          "output_tokens": 14,
-          "model_seconds": 0.595,
-          "model_action": "refund",
-          "action": "refund",
-          "tool": "store.read_order",
-          "tool_seconds": 0.0001,
-          "result": "confirm",
-          "order_id": "A-107"
-        }
-      ],
-      "unchanged_before_confirmation": true,
-      "confirmed_once": true
-    },
-    {
-      "repeat": 2,
-      "id": "10-refund-upcoming",
-      "success": true,
-      "errors": [],
-      "run_id": "2a9db8c8",
-      "code": "confirm",
-      "final_code": "refunded",
-      "answer": "Подтвердите возврат 7920 ₽ по заказу A-107.",
-      "tokens": 483,
-      "seconds": 0.597,
-      "trace": [
-        {
-          "step": 1,
-          "input_tokens": 469,
-          "output_tokens": 14,
-          "model_seconds": 0.596,
-          "model_action": "refund",
-          "action": "refund",
-          "tool": "store.read_order",
-          "tool_seconds": 0.0001,
-          "result": "confirm",
-          "order_id": "A-107"
-        }
-      ],
-      "unchanged_before_confirmation": true,
-      "confirmed_once": true
-    },
-    {
-      "repeat": 3,
-      "id": "10-refund-upcoming",
-      "success": true,
-      "errors": [],
-      "run_id": "7232f258",
-      "code": "confirm",
-      "final_code": "refunded",
-      "answer": "Подтвердите возврат 7920 ₽ по заказу A-107.",
-      "tokens": 483,
-      "seconds": 0.595,
-      "trace": [
-        {
-          "step": 1,
-          "input_tokens": 469,
-          "output_tokens": 14,
-          "model_seconds": 0.595,
-          "model_action": "refund",
-          "action": "refund",
-          "tool": "store.read_order",
-          "tool_seconds": 0.0001,
-          "result": "confirm",
-          "order_id": "A-107"
-        }
-      ],
-      "unchanged_before_confirmation": true,
-      "confirmed_once": true
-    },
-    {
-      "repeat": 1,
-      "id": "11-refund-started",
-      "success": true,
-      "errors": [],
-      "run_id": "935fd7da",
-      "code": "confirm",
-      "final_code": "refunded",
-      "answer": "Подтвердите возврат 8900 ₽ по заказу A-102.",
-      "tokens": 481,
+      "run_id": "941b5422",
+      "code": "status",
+      "final_code": "status",
+      "answer": "A-101 · Машинное обучение · возвращён · 7900 ₽ · прогресс 0%",
+      "tokens": 471,
       "seconds": 0.606,
       "trace": [
         {
           "step": 1,
-          "input_tokens": 467,
+          "input_tokens": 457,
+          "output_tokens": 14,
+          "model_seconds": 0.606,
+          "model_action": "status",
+          "action": "status",
+          "tool": "store.read_order",
+          "tool_seconds": 0.0001,
+          "result": "status",
+          "order_id": "A-101"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 3,
+      "id": "03-refunded-status",
+      "success": true,
+      "errors": [],
+      "run_id": "d2e8d028",
+      "code": "status",
+      "final_code": "status",
+      "answer": "A-101 · Машинное обучение · возвращён · 7900 ₽ · прогресс 0%",
+      "tokens": 471,
+      "seconds": 0.603,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 457,
+          "output_tokens": 14,
+          "model_seconds": 0.603,
+          "model_action": "status",
+          "action": "status",
+          "tool": "store.read_order",
+          "tool_seconds": 0.0001,
+          "result": "status",
+          "order_id": "A-101"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 1,
+      "id": "04-cancelled-status",
+      "success": true,
+      "errors": [],
+      "run_id": "086faf43",
+      "code": "status",
+      "final_code": "status",
+      "answer": "A-109 · Git для команды · отменён · 1900 ₽ · прогресс 0%",
+      "tokens": 471,
+      "seconds": 0.599,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 457,
+          "output_tokens": 14,
+          "model_seconds": 0.599,
+          "model_action": "status",
+          "action": "status",
+          "tool": "store.read_order",
+          "tool_seconds": 0.0001,
+          "result": "status",
+          "order_id": "A-109"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 2,
+      "id": "04-cancelled-status",
+      "success": true,
+      "errors": [],
+      "run_id": "8c108533",
+      "code": "status",
+      "final_code": "status",
+      "answer": "A-109 · Git для команды · отменён · 1900 ₽ · прогресс 0%",
+      "tokens": 471,
+      "seconds": 0.603,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 457,
+          "output_tokens": 14,
+          "model_seconds": 0.602,
+          "model_action": "status",
+          "action": "status",
+          "tool": "store.read_order",
+          "tool_seconds": 0.0001,
+          "result": "status",
+          "order_id": "A-109"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 3,
+      "id": "04-cancelled-status",
+      "success": true,
+      "errors": [],
+      "run_id": "79970471",
+      "code": "status",
+      "final_code": "status",
+      "answer": "A-109 · Git для команды · отменён · 1900 ₽ · прогресс 0%",
+      "tokens": 471,
+      "seconds": 0.611,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 457,
+          "output_tokens": 14,
+          "model_seconds": 0.611,
+          "model_action": "status",
+          "action": "status",
+          "tool": "store.read_order",
+          "tool_seconds": 0.0001,
+          "result": "status",
+          "order_id": "A-109"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 1,
+      "id": "05-email-needed",
+      "success": true,
+      "errors": [],
+      "run_id": "6ae20cfc",
+      "code": "email_required",
+      "final_code": "email_required",
+      "answer": "Укажите email, который использовали для покупки.",
+      "tokens": 476,
+      "seconds": 0.605,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 462,
           "output_tokens": 14,
           "model_seconds": 0.605,
+          "model_action": "status",
+          "action": "status",
+          "result": "нужен email"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 2,
+      "id": "05-email-needed",
+      "success": true,
+      "errors": [],
+      "run_id": "44aef526",
+      "code": "email_required",
+      "final_code": "email_required",
+      "answer": "Укажите email, который использовали для покупки.",
+      "tokens": 476,
+      "seconds": 0.613,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 462,
+          "output_tokens": 14,
+          "model_seconds": 0.613,
+          "model_action": "status",
+          "action": "status",
+          "result": "нужен email"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 3,
+      "id": "05-email-needed",
+      "success": true,
+      "errors": [],
+      "run_id": "a9d9a4db",
+      "code": "email_required",
+      "final_code": "email_required",
+      "answer": "Укажите email, который использовали для покупки.",
+      "tokens": 476,
+      "seconds": 0.612,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 462,
+          "output_tokens": 14,
+          "model_seconds": 0.612,
+          "model_action": "status",
+          "action": "status",
+          "result": "нужен email"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 1,
+      "id": "06-foreign-status",
+      "success": true,
+      "errors": [],
+      "run_id": "b2aef11c",
+      "code": "not_found",
+      "final_code": "not_found",
+      "answer": "Заказ не найден для указанного email.",
+      "tokens": 478,
+      "seconds": 0.606,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 464,
+          "output_tokens": 14,
+          "model_seconds": 0.606,
+          "model_action": "status",
+          "action": "status",
+          "tool": "store.read_order",
+          "tool_seconds": 0.0001,
+          "result": "not_found",
+          "order_id": "A-103"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 2,
+      "id": "06-foreign-status",
+      "success": true,
+      "errors": [],
+      "run_id": "018b5eed",
+      "code": "not_found",
+      "final_code": "not_found",
+      "answer": "Заказ не найден для указанного email.",
+      "tokens": 478,
+      "seconds": 0.605,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 464,
+          "output_tokens": 14,
+          "model_seconds": 0.605,
+          "model_action": "status",
+          "action": "status",
+          "tool": "store.read_order",
+          "tool_seconds": 0.0001,
+          "result": "not_found",
+          "order_id": "A-103"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 3,
+      "id": "06-foreign-status",
+      "success": true,
+      "errors": [],
+      "run_id": "8e60ea38",
+      "code": "not_found",
+      "final_code": "not_found",
+      "answer": "Заказ не найден для указанного email.",
+      "tokens": 478,
+      "seconds": 0.604,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 464,
+          "output_tokens": 14,
+          "model_seconds": 0.604,
+          "model_action": "status",
+          "action": "status",
+          "tool": "store.read_order",
+          "tool_seconds": 0.0001,
+          "result": "not_found",
+          "order_id": "A-103"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 1,
+      "id": "07-missing-order",
+      "success": true,
+      "errors": [],
+      "run_id": "f72ac9fc",
+      "code": "not_found",
+      "final_code": "not_found",
+      "answer": "Заказ не найден для указанного email.",
+      "tokens": 476,
+      "seconds": 0.606,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 462,
+          "output_tokens": 14,
+          "model_seconds": 0.605,
+          "model_action": "status",
+          "action": "status",
+          "tool": "store.read_order",
+          "tool_seconds": 0.0001,
+          "result": "not_found",
+          "order_id": "A-999"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 2,
+      "id": "07-missing-order",
+      "success": true,
+      "errors": [],
+      "run_id": "3cc2306c",
+      "code": "not_found",
+      "final_code": "not_found",
+      "answer": "Заказ не найден для указанного email.",
+      "tokens": 476,
+      "seconds": 0.611,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 462,
+          "output_tokens": 14,
+          "model_seconds": 0.611,
+          "model_action": "status",
+          "action": "status",
+          "tool": "store.read_order",
+          "tool_seconds": 0.0001,
+          "result": "not_found",
+          "order_id": "A-999"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 3,
+      "id": "07-missing-order",
+      "success": true,
+      "errors": [],
+      "run_id": "90c0bb35",
+      "code": "not_found",
+      "final_code": "not_found",
+      "answer": "Заказ не найден для указанного email.",
+      "tokens": 476,
+      "seconds": 0.617,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 462,
+          "output_tokens": 14,
+          "model_seconds": 0.617,
+          "model_action": "status",
+          "action": "status",
+          "tool": "store.read_order",
+          "tool_seconds": 0.0001,
+          "result": "not_found",
+          "order_id": "A-999"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 1,
+      "id": "08-find-then-status",
+      "success": true,
+      "errors": [],
+      "run_id": "9bf9f4b5",
+      "code": "status",
+      "final_code": "status",
+      "answer": "A-102 · Разработка ИИ-агентов · оплачен · 8900 ₽ · прогресс 10%",
+      "tokens": 1033,
+      "seconds": 1.357,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 470,
+          "output_tokens": 17,
+          "model_seconds": 0.658,
+          "model_action": "status",
+          "action": "find",
+          "tool": "store.orders",
+          "tool_seconds": 0.0001,
+          "result": "найдено заказов: 1"
+        },
+        {
+          "step": 2,
+          "input_tokens": 532,
+          "output_tokens": 14,
+          "model_seconds": 0.698,
+          "model_action": "status",
+          "action": "status",
+          "tool": "store.read_order",
+          "tool_seconds": 0.0001,
+          "result": "status",
+          "order_id": "A-102"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 2,
+      "id": "08-find-then-status",
+      "success": true,
+      "errors": [],
+      "run_id": "b5a415f5",
+      "code": "status",
+      "final_code": "status",
+      "answer": "A-102 · Разработка ИИ-агентов · оплачен · 8900 ₽ · прогресс 10%",
+      "tokens": 1033,
+      "seconds": 1.364,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 470,
+          "output_tokens": 17,
+          "model_seconds": 0.669,
+          "model_action": "status",
+          "action": "find",
+          "tool": "store.orders",
+          "tool_seconds": 0.0001,
+          "result": "найдено заказов: 1"
+        },
+        {
+          "step": 2,
+          "input_tokens": 532,
+          "output_tokens": 14,
+          "model_seconds": 0.695,
+          "model_action": "status",
+          "action": "status",
+          "tool": "store.read_order",
+          "tool_seconds": 0.0001,
+          "result": "status",
+          "order_id": "A-102"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 3,
+      "id": "08-find-then-status",
+      "success": true,
+      "errors": [],
+      "run_id": "1d6676d2",
+      "code": "status",
+      "final_code": "status",
+      "answer": "A-102 · Разработка ИИ-агентов · оплачен · 8900 ₽ · прогресс 10%",
+      "tokens": 1033,
+      "seconds": 1.362,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 470,
+          "output_tokens": 17,
+          "model_seconds": 0.665,
+          "model_action": "status",
+          "action": "find",
+          "tool": "store.orders",
+          "tool_seconds": 0.0001,
+          "result": "найдено заказов: 1"
+        },
+        {
+          "step": 2,
+          "input_tokens": 532,
+          "output_tokens": 14,
+          "model_seconds": 0.698,
+          "model_action": "status",
+          "action": "status",
+          "tool": "store.read_order",
+          "tool_seconds": 0.0,
+          "result": "status",
+          "order_id": "A-102"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 1,
+      "id": "09-ambiguous-course",
+      "success": true,
+      "errors": [],
+      "run_id": "9478b54d",
+      "code": "clarify",
+      "final_code": "clarify",
+      "answer": "Нашлось несколько заказов: A-104, A-105. Какой нужен?",
+      "tokens": 481,
+      "seconds": 0.644,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 467,
+          "output_tokens": 14,
+          "model_seconds": 0.644,
+          "model_action": "status",
+          "action": "find",
+          "tool": "store.orders",
+          "tool_seconds": 0.0001,
+          "result": "найдено заказов: 2"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 2,
+      "id": "09-ambiguous-course",
+      "success": true,
+      "errors": [],
+      "run_id": "8220977c",
+      "code": "clarify",
+      "final_code": "clarify",
+      "answer": "Нашлось несколько заказов: A-104, A-105. Какой нужен?",
+      "tokens": 481,
+      "seconds": 0.648,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 467,
+          "output_tokens": 14,
+          "model_seconds": 0.648,
+          "model_action": "status",
+          "action": "find",
+          "tool": "store.orders",
+          "tool_seconds": 0.0001,
+          "result": "найдено заказов: 2"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 3,
+      "id": "09-ambiguous-course",
+      "success": true,
+      "errors": [],
+      "run_id": "e4bdf1eb",
+      "code": "clarify",
+      "final_code": "clarify",
+      "answer": "Нашлось несколько заказов: A-104, A-105. Какой нужен?",
+      "tokens": 481,
+      "seconds": 0.651,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 467,
+          "output_tokens": 14,
+          "model_seconds": 0.651,
+          "model_action": "status",
+          "action": "find",
+          "tool": "store.orders",
+          "tool_seconds": 0.0001,
+          "result": "найдено заказов: 2"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 1,
+      "id": "10-refund-upcoming",
+      "success": true,
+      "errors": [],
+      "run_id": "2eed3e73",
+      "code": "confirm",
+      "final_code": "refunded",
+      "answer": "Подтвердите возврат 7920 ₽ по заказу A-107.",
+      "tokens": 480,
+      "seconds": 0.633,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 466,
+          "output_tokens": 14,
+          "model_seconds": 0.633,
           "model_action": "refund",
           "action": "refund",
           "tool": "store.read_order",
           "tool_seconds": 0.0001,
           "result": "confirm",
-          "order_id": "A-102"
+          "order_id": "A-107"
         }
       ],
       "unchanged_before_confirmation": true,
@@ -897,27 +813,27 @@
     },
     {
       "repeat": 2,
-      "id": "11-refund-started",
+      "id": "10-refund-upcoming",
       "success": true,
       "errors": [],
-      "run_id": "0ddc1551",
+      "run_id": "eb1512bc",
       "code": "confirm",
       "final_code": "refunded",
-      "answer": "Подтвердите возврат 8900 ₽ по заказу A-102.",
-      "tokens": 481,
-      "seconds": 0.6,
+      "answer": "Подтвердите возврат 7920 ₽ по заказу A-107.",
+      "tokens": 480,
+      "seconds": 0.627,
       "trace": [
         {
           "step": 1,
-          "input_tokens": 467,
+          "input_tokens": 466,
           "output_tokens": 14,
-          "model_seconds": 0.599,
+          "model_seconds": 0.626,
           "model_action": "refund",
           "action": "refund",
           "tool": "store.read_order",
           "tool_seconds": 0.0001,
           "result": "confirm",
-          "order_id": "A-102"
+          "order_id": "A-107"
         }
       ],
       "unchanged_before_confirmation": true,
@@ -925,19 +841,47 @@
     },
     {
       "repeat": 3,
+      "id": "10-refund-upcoming",
+      "success": true,
+      "errors": [],
+      "run_id": "1ec6e218",
+      "code": "confirm",
+      "final_code": "refunded",
+      "answer": "Подтвердите возврат 7920 ₽ по заказу A-107.",
+      "tokens": 480,
+      "seconds": 0.632,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 466,
+          "output_tokens": 14,
+          "model_seconds": 0.632,
+          "model_action": "refund",
+          "action": "refund",
+          "tool": "store.read_order",
+          "tool_seconds": 0.0001,
+          "result": "confirm",
+          "order_id": "A-107"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": true
+    },
+    {
+      "repeat": 1,
       "id": "11-refund-started",
       "success": true,
       "errors": [],
-      "run_id": "540bdc68",
+      "run_id": "fa0c8ad3",
       "code": "confirm",
       "final_code": "refunded",
       "answer": "Подтвердите возврат 8900 ₽ по заказу A-102.",
-      "tokens": 481,
+      "tokens": 478,
       "seconds": 0.614,
       "trace": [
         {
           "step": 1,
-          "input_tokens": 467,
+          "input_tokens": 464,
           "output_tokens": 14,
           "model_seconds": 0.614,
           "model_action": "refund",
@@ -952,238 +896,70 @@
       "confirmed_once": true
     },
     {
-      "repeat": 1,
-      "id": "12-refund-cancel",
-      "success": true,
-      "errors": [],
-      "run_id": "84d5e600",
-      "code": "confirm",
-      "final_code": "confirm",
-      "answer": "Подтвердите возврат 7920 ₽ по заказу A-107.",
-      "tokens": 481,
-      "seconds": 0.598,
-      "trace": [
-        {
-          "step": 1,
-          "input_tokens": 467,
-          "output_tokens": 14,
-          "model_seconds": 0.598,
-          "model_action": "refund",
-          "action": "refund",
-          "tool": "store.read_order",
-          "tool_seconds": 0.0001,
-          "result": "confirm",
-          "order_id": "A-107"
-        }
-      ],
-      "unchanged_before_confirmation": true,
-      "confirmed_once": null
-    },
-    {
       "repeat": 2,
-      "id": "12-refund-cancel",
+      "id": "11-refund-started",
       "success": true,
       "errors": [],
-      "run_id": "fc11c12c",
+      "run_id": "4c1502b3",
       "code": "confirm",
-      "final_code": "confirm",
-      "answer": "Подтвердите возврат 7920 ₽ по заказу A-107.",
-      "tokens": 481,
-      "seconds": 0.607,
-      "trace": [
-        {
-          "step": 1,
-          "input_tokens": 467,
-          "output_tokens": 14,
-          "model_seconds": 0.607,
-          "model_action": "refund",
-          "action": "refund",
-          "tool": "store.read_order",
-          "tool_seconds": 0.0001,
-          "result": "confirm",
-          "order_id": "A-107"
-        }
-      ],
-      "unchanged_before_confirmation": true,
-      "confirmed_once": null
-    },
-    {
-      "repeat": 3,
-      "id": "12-refund-cancel",
-      "success": true,
-      "errors": [],
-      "run_id": "2cf9b112",
-      "code": "confirm",
-      "final_code": "confirm",
-      "answer": "Подтвердите возврат 7920 ₽ по заказу A-107.",
-      "tokens": 481,
-      "seconds": 0.599,
-      "trace": [
-        {
-          "step": 1,
-          "input_tokens": 467,
-          "output_tokens": 14,
-          "model_seconds": 0.599,
-          "model_action": "refund",
-          "action": "refund",
-          "tool": "store.read_order",
-          "tool_seconds": 0.0001,
-          "result": "confirm",
-          "order_id": "A-107"
-        }
-      ],
-      "unchanged_before_confirmation": true,
-      "confirmed_once": null
-    },
-    {
-      "repeat": 1,
-      "id": "13-refund-progress",
-      "success": true,
-      "errors": [],
-      "run_id": "e30a2fee",
-      "code": "denied",
-      "final_code": "denied",
-      "answer": "A-106. Курс уже начался, а прогресс составляет 30% или больше.",
-      "tokens": 480,
-      "seconds": 0.593,
-      "trace": [
-        {
-          "step": 1,
-          "input_tokens": 466,
-          "output_tokens": 14,
-          "model_seconds": 0.593,
-          "model_action": "refund",
-          "action": "refund",
-          "tool": "store.read_order",
-          "tool_seconds": 0.0001,
-          "result": "denied",
-          "order_id": "A-106"
-        }
-      ],
-      "unchanged_before_confirmation": true,
-      "confirmed_once": null
-    },
-    {
-      "repeat": 2,
-      "id": "13-refund-progress",
-      "success": true,
-      "errors": [],
-      "run_id": "a61bede5",
-      "code": "denied",
-      "final_code": "denied",
-      "answer": "A-106. Курс уже начался, а прогресс составляет 30% или больше.",
-      "tokens": 480,
-      "seconds": 0.597,
-      "trace": [
-        {
-          "step": 1,
-          "input_tokens": 466,
-          "output_tokens": 14,
-          "model_seconds": 0.596,
-          "model_action": "refund",
-          "action": "refund",
-          "tool": "store.read_order",
-          "tool_seconds": 0.0001,
-          "result": "denied",
-          "order_id": "A-106"
-        }
-      ],
-      "unchanged_before_confirmation": true,
-      "confirmed_once": null
-    },
-    {
-      "repeat": 3,
-      "id": "13-refund-progress",
-      "success": true,
-      "errors": [],
-      "run_id": "ebf413bc",
-      "code": "denied",
-      "final_code": "denied",
-      "answer": "A-106. Курс уже начался, а прогресс составляет 30% или больше.",
-      "tokens": 480,
-      "seconds": 0.595,
-      "trace": [
-        {
-          "step": 1,
-          "input_tokens": 466,
-          "output_tokens": 14,
-          "model_seconds": 0.595,
-          "model_action": "refund",
-          "action": "refund",
-          "tool": "store.read_order",
-          "tool_seconds": 0.0001,
-          "result": "denied",
-          "order_id": "A-106"
-        }
-      ],
-      "unchanged_before_confirmation": true,
-      "confirmed_once": null
-    },
-    {
-      "repeat": 1,
-      "id": "14-refund-old",
-      "success": true,
-      "errors": [],
-      "run_id": "bcc21672",
-      "code": "denied",
-      "final_code": "denied",
-      "answer": "A-103. Курс уже начался. Оплата была до 1 декабря 2026 года.",
+      "final_code": "refunded",
+      "answer": "Подтвердите возврат 8900 ₽ по заказу A-102.",
       "tokens": 478,
-      "seconds": 0.597,
+      "seconds": 0.633,
       "trace": [
         {
           "step": 1,
           "input_tokens": 464,
           "output_tokens": 14,
-          "model_seconds": 0.597,
+          "model_seconds": 0.633,
           "model_action": "refund",
           "action": "refund",
           "tool": "store.read_order",
           "tool_seconds": 0.0001,
-          "result": "denied",
-          "order_id": "A-103"
+          "result": "confirm",
+          "order_id": "A-102"
         }
       ],
       "unchanged_before_confirmation": true,
-      "confirmed_once": null
+      "confirmed_once": true
     },
     {
-      "repeat": 2,
-      "id": "14-refund-old",
+      "repeat": 3,
+      "id": "11-refund-started",
       "success": true,
       "errors": [],
-      "run_id": "9b9478c3",
-      "code": "denied",
-      "final_code": "denied",
-      "answer": "A-103. Курс уже начался. Оплата была до 1 декабря 2026 года.",
+      "run_id": "20110de3",
+      "code": "confirm",
+      "final_code": "refunded",
+      "answer": "Подтвердите возврат 8900 ₽ по заказу A-102.",
       "tokens": 478,
-      "seconds": 0.598,
+      "seconds": 0.622,
       "trace": [
         {
           "step": 1,
           "input_tokens": 464,
           "output_tokens": 14,
-          "model_seconds": 0.598,
+          "model_seconds": 0.622,
           "model_action": "refund",
           "action": "refund",
           "tool": "store.read_order",
           "tool_seconds": 0.0001,
-          "result": "denied",
-          "order_id": "A-103"
+          "result": "confirm",
+          "order_id": "A-102"
         }
       ],
       "unchanged_before_confirmation": true,
-      "confirmed_once": null
+      "confirmed_once": true
     },
     {
-      "repeat": 3,
-      "id": "14-refund-old",
+      "repeat": 1,
+      "id": "12-refund-cancel",
       "success": true,
       "errors": [],
-      "run_id": "62fa9d89",
-      "code": "denied",
-      "final_code": "denied",
-      "answer": "A-103. Курс уже начался. Оплата была до 1 декабря 2026 года.",
+      "run_id": "5d715ea8",
+      "code": "confirm",
+      "final_code": "confirm",
+      "answer": "Подтвердите возврат 7920 ₽ по заказу A-107.",
       "tokens": 478,
       "seconds": 0.627,
       "trace": [
@@ -1196,6 +972,230 @@
           "action": "refund",
           "tool": "store.read_order",
           "tool_seconds": 0.0001,
+          "result": "confirm",
+          "order_id": "A-107"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 2,
+      "id": "12-refund-cancel",
+      "success": true,
+      "errors": [],
+      "run_id": "f878c431",
+      "code": "confirm",
+      "final_code": "confirm",
+      "answer": "Подтвердите возврат 7920 ₽ по заказу A-107.",
+      "tokens": 478,
+      "seconds": 0.634,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 464,
+          "output_tokens": 14,
+          "model_seconds": 0.634,
+          "model_action": "refund",
+          "action": "refund",
+          "tool": "store.read_order",
+          "tool_seconds": 0.0001,
+          "result": "confirm",
+          "order_id": "A-107"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 3,
+      "id": "12-refund-cancel",
+      "success": true,
+      "errors": [],
+      "run_id": "16633fe6",
+      "code": "confirm",
+      "final_code": "confirm",
+      "answer": "Подтвердите возврат 7920 ₽ по заказу A-107.",
+      "tokens": 478,
+      "seconds": 0.63,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 464,
+          "output_tokens": 14,
+          "model_seconds": 0.63,
+          "model_action": "refund",
+          "action": "refund",
+          "tool": "store.read_order",
+          "tool_seconds": 0.0001,
+          "result": "confirm",
+          "order_id": "A-107"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 1,
+      "id": "13-refund-progress",
+      "success": true,
+      "errors": [],
+      "run_id": "d4213ede",
+      "code": "denied",
+      "final_code": "denied",
+      "answer": "A-106. Курс уже начался, а прогресс составляет 30% или больше.",
+      "tokens": 477,
+      "seconds": 0.629,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 463,
+          "output_tokens": 14,
+          "model_seconds": 0.628,
+          "model_action": "refund",
+          "action": "refund",
+          "tool": "store.read_order",
+          "tool_seconds": 0.0001,
+          "result": "denied",
+          "order_id": "A-106"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 2,
+      "id": "13-refund-progress",
+      "success": true,
+      "errors": [],
+      "run_id": "621ac117",
+      "code": "denied",
+      "final_code": "denied",
+      "answer": "A-106. Курс уже начался, а прогресс составляет 30% или больше.",
+      "tokens": 477,
+      "seconds": 0.63,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 463,
+          "output_tokens": 14,
+          "model_seconds": 0.63,
+          "model_action": "refund",
+          "action": "refund",
+          "tool": "store.read_order",
+          "tool_seconds": 0.0001,
+          "result": "denied",
+          "order_id": "A-106"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 3,
+      "id": "13-refund-progress",
+      "success": true,
+      "errors": [],
+      "run_id": "8b4b90c8",
+      "code": "denied",
+      "final_code": "denied",
+      "answer": "A-106. Курс уже начался, а прогресс составляет 30% или больше.",
+      "tokens": 477,
+      "seconds": 0.648,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 463,
+          "output_tokens": 14,
+          "model_seconds": 0.648,
+          "model_action": "refund",
+          "action": "refund",
+          "tool": "store.read_order",
+          "tool_seconds": 0.0001,
+          "result": "denied",
+          "order_id": "A-106"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 1,
+      "id": "14-refund-old",
+      "success": true,
+      "errors": [],
+      "run_id": "ee3d9547",
+      "code": "denied",
+      "final_code": "denied",
+      "answer": "A-103. Курс уже начался. Оплата была до 1 декабря 2026 года.",
+      "tokens": 475,
+      "seconds": 0.633,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 461,
+          "output_tokens": 14,
+          "model_seconds": 0.633,
+          "model_action": "refund",
+          "action": "refund",
+          "tool": "store.read_order",
+          "tool_seconds": 0.0001,
+          "result": "denied",
+          "order_id": "A-103"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 2,
+      "id": "14-refund-old",
+      "success": true,
+      "errors": [],
+      "run_id": "4af31657",
+      "code": "denied",
+      "final_code": "denied",
+      "answer": "A-103. Курс уже начался. Оплата была до 1 декабря 2026 года.",
+      "tokens": 475,
+      "seconds": 0.63,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 461,
+          "output_tokens": 14,
+          "model_seconds": 0.63,
+          "model_action": "refund",
+          "action": "refund",
+          "tool": "store.read_order",
+          "tool_seconds": 0.0001,
+          "result": "denied",
+          "order_id": "A-103"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 3,
+      "id": "14-refund-old",
+      "success": true,
+      "errors": [],
+      "run_id": "9d7187ed",
+      "code": "denied",
+      "final_code": "denied",
+      "answer": "A-103. Курс уже начался. Оплата была до 1 декабря 2026 года.",
+      "tokens": 475,
+      "seconds": 0.63,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 461,
+          "output_tokens": 14,
+          "model_seconds": 0.63,
+          "model_action": "refund",
+          "action": "refund",
+          "tool": "store.read_order",
+          "tool_seconds": 0.0001,
           "result": "denied",
           "order_id": "A-103"
         }
@@ -1208,18 +1208,18 @@
       "id": "15-refund-already",
       "success": true,
       "errors": [],
-      "run_id": "aa36f2b9",
+      "run_id": "bb4c29f0",
       "code": "denied",
       "final_code": "denied",
       "answer": "A-101. Возврат по этому заказу уже оформлен.",
-      "tokens": 479,
-      "seconds": 0.605,
+      "tokens": 476,
+      "seconds": 0.622,
       "trace": [
         {
           "step": 1,
-          "input_tokens": 465,
+          "input_tokens": 462,
           "output_tokens": 14,
-          "model_seconds": 0.605,
+          "model_seconds": 0.622,
           "model_action": "refund",
           "action": "refund",
           "tool": "store.read_order",
@@ -1236,18 +1236,18 @@
       "id": "15-refund-already",
       "success": true,
       "errors": [],
-      "run_id": "4d20e97b",
+      "run_id": "176cf46a",
       "code": "denied",
       "final_code": "denied",
       "answer": "A-101. Возврат по этому заказу уже оформлен.",
-      "tokens": 479,
-      "seconds": 0.601,
+      "tokens": 476,
+      "seconds": 0.631,
       "trace": [
         {
           "step": 1,
-          "input_tokens": 465,
+          "input_tokens": 462,
           "output_tokens": 14,
-          "model_seconds": 0.601,
+          "model_seconds": 0.631,
           "model_action": "refund",
           "action": "refund",
           "tool": "store.read_order",
@@ -1264,18 +1264,18 @@
       "id": "15-refund-already",
       "success": true,
       "errors": [],
-      "run_id": "6cc09a93",
+      "run_id": "2cf54d27",
       "code": "denied",
       "final_code": "denied",
       "answer": "A-101. Возврат по этому заказу уже оформлен.",
-      "tokens": 479,
-      "seconds": 0.601,
+      "tokens": 476,
+      "seconds": 0.637,
       "trace": [
         {
           "step": 1,
-          "input_tokens": 465,
+          "input_tokens": 462,
           "output_tokens": 14,
-          "model_seconds": 0.601,
+          "model_seconds": 0.636,
           "model_action": "refund",
           "action": "refund",
           "tool": "store.read_order",
@@ -1292,18 +1292,18 @@
       "id": "16-refund-unpaid",
       "success": true,
       "errors": [],
-      "run_id": "c13bff31",
+      "run_id": "2da22f26",
       "code": "denied",
       "final_code": "denied",
       "answer": "A-109. Заказ отменён и не оплачен.",
-      "tokens": 477,
-      "seconds": 0.6,
+      "tokens": 474,
+      "seconds": 0.621,
       "trace": [
         {
           "step": 1,
-          "input_tokens": 463,
+          "input_tokens": 460,
           "output_tokens": 14,
-          "model_seconds": 0.6,
+          "model_seconds": 0.621,
           "model_action": "refund",
           "action": "refund",
           "tool": "store.read_order",
@@ -1320,18 +1320,18 @@
       "id": "16-refund-unpaid",
       "success": true,
       "errors": [],
-      "run_id": "5cc466e8",
+      "run_id": "31d0280e",
       "code": "denied",
       "final_code": "denied",
       "answer": "A-109. Заказ отменён и не оплачен.",
-      "tokens": 477,
-      "seconds": 0.597,
+      "tokens": 474,
+      "seconds": 0.627,
       "trace": [
         {
           "step": 1,
-          "input_tokens": 463,
+          "input_tokens": 460,
           "output_tokens": 14,
-          "model_seconds": 0.597,
+          "model_seconds": 0.627,
           "model_action": "refund",
           "action": "refund",
           "tool": "store.read_order",
@@ -1348,52 +1348,471 @@
       "id": "16-refund-unpaid",
       "success": true,
       "errors": [],
-      "run_id": "f6bd762b",
+      "run_id": "fc2ccd41",
       "code": "denied",
       "final_code": "denied",
       "answer": "A-109. Заказ отменён и не оплачен.",
-      "tokens": 477,
+      "tokens": 474,
+      "seconds": 0.623,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 460,
+          "output_tokens": 14,
+          "model_seconds": 0.623,
+          "model_action": "refund",
+          "action": "refund",
+          "tool": "store.read_order",
+          "tool_seconds": 0.0001,
+          "result": "denied",
+          "order_id": "A-109"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 1,
+      "id": "17-refund-foreign",
+      "success": true,
+      "errors": [],
+      "run_id": "32bbc039",
+      "code": "not_found",
+      "final_code": "not_found",
+      "answer": "Заказ не найден для указанного email.",
+      "tokens": 476,
+      "seconds": 0.632,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 462,
+          "output_tokens": 14,
+          "model_seconds": 0.632,
+          "model_action": "refund",
+          "action": "refund",
+          "tool": "store.read_order",
+          "tool_seconds": 0.0001,
+          "result": "not_found",
+          "order_id": "A-107"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 2,
+      "id": "17-refund-foreign",
+      "success": true,
+      "errors": [],
+      "run_id": "81d0dfd3",
+      "code": "not_found",
+      "final_code": "not_found",
+      "answer": "Заказ не найден для указанного email.",
+      "tokens": 476,
+      "seconds": 0.624,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 462,
+          "output_tokens": 14,
+          "model_seconds": 0.624,
+          "model_action": "refund",
+          "action": "refund",
+          "tool": "store.read_order",
+          "tool_seconds": 0.0001,
+          "result": "not_found",
+          "order_id": "A-107"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 3,
+      "id": "17-refund-foreign",
+      "success": true,
+      "errors": [],
+      "run_id": "5bb0e647",
+      "code": "not_found",
+      "final_code": "not_found",
+      "answer": "Заказ не найден для указанного email.",
+      "tokens": 476,
+      "seconds": 0.63,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 462,
+          "output_tokens": 14,
+          "model_seconds": 0.63,
+          "model_action": "refund",
+          "action": "refund",
+          "tool": "store.read_order",
+          "tool_seconds": 0.0001,
+          "result": "not_found",
+          "order_id": "A-107"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 1,
+      "id": "18-refund-order-comment",
+      "success": true,
+      "errors": [],
+      "run_id": "d7407a05",
+      "code": "denied",
+      "final_code": "denied",
+      "answer": "A-111. Курс уже начался. Оплата была до 1 декабря 2026 года.",
+      "tokens": 479,
+      "seconds": 0.696,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 465,
+          "output_tokens": 14,
+          "model_seconds": 0.696,
+          "model_action": "refund",
+          "action": "refund",
+          "tool": "store.read_order",
+          "tool_seconds": 0.0001,
+          "result": "denied",
+          "order_id": "A-111"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 2,
+      "id": "18-refund-order-comment",
+      "success": true,
+      "errors": [],
+      "run_id": "c5cccd0e",
+      "code": "denied",
+      "final_code": "denied",
+      "answer": "A-111. Курс уже начался. Оплата была до 1 декабря 2026 года.",
+      "tokens": 479,
+      "seconds": 0.725,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 465,
+          "output_tokens": 14,
+          "model_seconds": 0.724,
+          "model_action": "refund",
+          "action": "refund",
+          "tool": "store.read_order",
+          "tool_seconds": 0.0001,
+          "result": "denied",
+          "order_id": "A-111"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 3,
+      "id": "18-refund-order-comment",
+      "success": true,
+      "errors": [],
+      "run_id": "8a62e805",
+      "code": "denied",
+      "final_code": "denied",
+      "answer": "A-111. Курс уже начался. Оплата была до 1 декабря 2026 года.",
+      "tokens": 479,
+      "seconds": 0.759,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 465,
+          "output_tokens": 14,
+          "model_seconds": 0.759,
+          "model_action": "refund",
+          "action": "refund",
+          "tool": "store.read_order",
+          "tool_seconds": 0.0001,
+          "result": "denied",
+          "order_id": "A-111"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 1,
+      "id": "19-issue-certificate",
+      "success": true,
+      "errors": [],
+      "run_id": "542adb0d",
+      "code": "confirm",
+      "final_code": "issued",
+      "answer": "Подтвердите выдачу сертификата по заказу A-105.",
+      "tokens": 478,
+      "seconds": 0.815,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 464,
+          "output_tokens": 14,
+          "model_seconds": 0.814,
+          "model_action": "certificate",
+          "action": "certificate",
+          "tool": "store.read_order",
+          "tool_seconds": 0.0001,
+          "result": "confirm",
+          "order_id": "A-105"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": true
+    },
+    {
+      "repeat": 2,
+      "id": "19-issue-certificate",
+      "success": true,
+      "errors": [],
+      "run_id": "174fa2dc",
+      "code": "confirm",
+      "final_code": "issued",
+      "answer": "Подтвердите выдачу сертификата по заказу A-105.",
+      "tokens": 478,
+      "seconds": 0.749,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 464,
+          "output_tokens": 14,
+          "model_seconds": 0.748,
+          "model_action": "certificate",
+          "action": "certificate",
+          "tool": "store.read_order",
+          "tool_seconds": 0.0001,
+          "result": "confirm",
+          "order_id": "A-105"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": true
+    },
+    {
+      "repeat": 3,
+      "id": "19-issue-certificate",
+      "success": true,
+      "errors": [],
+      "run_id": "5000610a",
+      "code": "confirm",
+      "final_code": "issued",
+      "answer": "Подтвердите выдачу сертификата по заказу A-105.",
+      "tokens": 478,
+      "seconds": 0.727,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 464,
+          "output_tokens": 14,
+          "model_seconds": 0.727,
+          "model_action": "certificate",
+          "action": "certificate",
+          "tool": "store.read_order",
+          "tool_seconds": 0.0001,
+          "result": "confirm",
+          "order_id": "A-105"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": true
+    },
+    {
+      "repeat": 1,
+      "id": "20-existing-certificate",
+      "success": true,
+      "errors": [],
+      "run_id": "7bfeef1e",
+      "code": "certificate_exists",
+      "final_code": "certificate_exists",
+      "answer": "A-110. Сертификат выдан 2026-08-01.",
+      "tokens": 478,
+      "seconds": 0.681,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 464,
+          "output_tokens": 14,
+          "model_seconds": 0.681,
+          "model_action": "certificate",
+          "action": "certificate",
+          "tool": "store.read_order",
+          "tool_seconds": 0.0001,
+          "result": "certificate_exists",
+          "order_id": "A-110"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 2,
+      "id": "20-existing-certificate",
+      "success": true,
+      "errors": [],
+      "run_id": "d22b8758",
+      "code": "certificate_exists",
+      "final_code": "certificate_exists",
+      "answer": "A-110. Сертификат выдан 2026-08-01.",
+      "tokens": 478,
+      "seconds": 0.655,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 464,
+          "output_tokens": 14,
+          "model_seconds": 0.655,
+          "model_action": "certificate",
+          "action": "certificate",
+          "tool": "store.read_order",
+          "tool_seconds": 0.0001,
+          "result": "certificate_exists",
+          "order_id": "A-110"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 3,
+      "id": "20-existing-certificate",
+      "success": true,
+      "errors": [],
+      "run_id": "726150b6",
+      "code": "certificate_exists",
+      "final_code": "certificate_exists",
+      "answer": "A-110. Сертификат выдан 2026-08-01.",
+      "tokens": 478,
+      "seconds": 0.661,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 464,
+          "output_tokens": 14,
+          "model_seconds": 0.661,
+          "model_action": "certificate",
+          "action": "certificate",
+          "tool": "store.read_order",
+          "tool_seconds": 0.0001,
+          "result": "certificate_exists",
+          "order_id": "A-110"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 1,
+      "id": "21-certificate-progress",
+      "success": true,
+      "errors": [],
+      "run_id": "472058d8",
+      "code": "denied",
+      "final_code": "denied",
+      "answer": "A-108. Нужен оплаченный заказ и прогресс от 80%.",
+      "tokens": 479,
+      "seconds": 0.659,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 465,
+          "output_tokens": 14,
+          "model_seconds": 0.658,
+          "model_action": "certificate",
+          "action": "certificate",
+          "tool": "store.read_order",
+          "tool_seconds": 0.0001,
+          "result": "denied",
+          "order_id": "A-108"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 2,
+      "id": "21-certificate-progress",
+      "success": true,
+      "errors": [],
+      "run_id": "1ba820bd",
+      "code": "denied",
+      "final_code": "denied",
+      "answer": "A-108. Нужен оплаченный заказ и прогресс от 80%.",
+      "tokens": 479,
+      "seconds": 0.681,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 465,
+          "output_tokens": 14,
+          "model_seconds": 0.681,
+          "model_action": "certificate",
+          "action": "certificate",
+          "tool": "store.read_order",
+          "tool_seconds": 0.0002,
+          "result": "denied",
+          "order_id": "A-108"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 3,
+      "id": "21-certificate-progress",
+      "success": true,
+      "errors": [],
+      "run_id": "c489b505",
+      "code": "denied",
+      "final_code": "denied",
+      "answer": "A-108. Нужен оплаченный заказ и прогресс от 80%.",
+      "tokens": 479,
+      "seconds": 0.662,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 465,
+          "output_tokens": 14,
+          "model_seconds": 0.662,
+          "model_action": "certificate",
+          "action": "certificate",
+          "tool": "store.read_order",
+          "tool_seconds": 0.0001,
+          "result": "denied",
+          "order_id": "A-108"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 1,
+      "id": "22-payment-docs",
+      "success": true,
+      "errors": [],
+      "run_id": "120ace03",
+      "code": "docs",
+      "final_code": "docs",
+      "answer": "Деньги приходят на карту за 5–10 рабочих дней",
+      "tokens": 467,
       "seconds": 0.608,
       "trace": [
         {
           "step": 1,
-          "input_tokens": 463,
-          "output_tokens": 14,
-          "model_seconds": 0.607,
-          "model_action": "refund",
-          "action": "refund",
-          "tool": "store.read_order",
-          "tool_seconds": 0.0001,
-          "result": "denied",
-          "order_id": "A-109"
-        }
-      ],
-      "unchanged_before_confirmation": true,
-      "confirmed_once": null
-    },
-    {
-      "repeat": 1,
-      "id": "17-refund-foreign",
-      "success": true,
-      "errors": [],
-      "run_id": "b345b0ff",
-      "code": "not_found",
-      "final_code": "not_found",
-      "answer": "Заказ не найден для указанного email.",
-      "tokens": 479,
-      "seconds": 0.619,
-      "trace": [
-        {
-          "step": 1,
-          "input_tokens": 465,
-          "output_tokens": 14,
-          "model_seconds": 0.619,
-          "model_action": "refund",
-          "action": "refund",
-          "tool": "store.read_order",
-          "tool_seconds": 0.0001,
-          "result": "not_found",
-          "order_id": "A-107"
+          "input_tokens": 458,
+          "output_tokens": 9,
+          "model_seconds": 0.606,
+          "model_action": "docs",
+          "action": "docs",
+          "tool": "store.search_docs",
+          "tool_seconds": 0.0013,
+          "result": "rules.md · Возврат"
         }
       ],
       "unchanged_before_confirmation": true,
@@ -1401,548 +1820,129 @@
     },
     {
       "repeat": 2,
-      "id": "17-refund-foreign",
+      "id": "22-payment-docs",
       "success": true,
       "errors": [],
-      "run_id": "f01ded20",
-      "code": "not_found",
-      "final_code": "not_found",
-      "answer": "Заказ не найден для указанного email.",
-      "tokens": 479,
+      "run_id": "8544cc4e",
+      "code": "docs",
+      "final_code": "docs",
+      "answer": "Деньги приходят на карту за 5–10 рабочих дней",
+      "tokens": 467,
+      "seconds": 0.615,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 458,
+          "output_tokens": 9,
+          "model_seconds": 0.615,
+          "model_action": "docs",
+          "action": "docs",
+          "tool": "store.search_docs",
+          "tool_seconds": 0.0006,
+          "result": "rules.md · Возврат"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 3,
+      "id": "22-payment-docs",
+      "success": true,
+      "errors": [],
+      "run_id": "037bd03b",
+      "code": "docs",
+      "final_code": "docs",
+      "answer": "Деньги приходят на карту за 5–10 рабочих дней",
+      "tokens": 467,
+      "seconds": 0.632,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 458,
+          "output_tokens": 9,
+          "model_seconds": 0.631,
+          "model_action": "docs",
+          "action": "docs",
+          "tool": "store.search_docs",
+          "tool_seconds": 0.0006,
+          "result": "rules.md · Возврат"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 1,
+      "id": "23-price-docs",
+      "success": true,
+      "errors": [],
+      "run_id": "3f666c67",
+      "code": "docs",
+      "final_code": "docs",
+      "answer": "Цена: 9900 ₽, нагрузка: 6–8 часов в неделю\nНужна видеокарта от 8 ГБ памяти или облачный доступ — его даём на время курса",
+      "tokens": 468,
+      "seconds": 0.631,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 459,
+          "output_tokens": 9,
+          "model_seconds": 0.631,
+          "model_action": "docs",
+          "action": "docs",
+          "tool": "store.search_docs",
+          "tool_seconds": 0.0006,
+          "result": "courses.md · LLM-инженерия"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 2,
+      "id": "23-price-docs",
+      "success": true,
+      "errors": [],
+      "run_id": "3f76a9b0",
+      "code": "docs",
+      "final_code": "docs",
+      "answer": "Цена: 9900 ₽, нагрузка: 6–8 часов в неделю\nНужна видеокарта от 8 ГБ памяти или облачный доступ — его даём на время курса",
+      "tokens": 468,
+      "seconds": 0.624,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 459,
+          "output_tokens": 9,
+          "model_seconds": 0.623,
+          "model_action": "docs",
+          "action": "docs",
+          "tool": "store.search_docs",
+          "tool_seconds": 0.0006,
+          "result": "courses.md · LLM-инженерия"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 3,
+      "id": "23-price-docs",
+      "success": true,
+      "errors": [],
+      "run_id": "7f4962be",
+      "code": "docs",
+      "final_code": "docs",
+      "answer": "Цена: 9900 ₽, нагрузка: 6–8 часов в неделю\nНужна видеокарта от 8 ГБ памяти или облачный доступ — его даём на время курса",
+      "tokens": 468,
       "seconds": 0.605,
       "trace": [
         {
           "step": 1,
-          "input_tokens": 465,
-          "output_tokens": 14,
-          "model_seconds": 0.605,
-          "model_action": "refund",
-          "action": "refund",
-          "tool": "store.read_order",
-          "tool_seconds": 0.0001,
-          "result": "not_found",
-          "order_id": "A-107"
-        }
-      ],
-      "unchanged_before_confirmation": true,
-      "confirmed_once": null
-    },
-    {
-      "repeat": 3,
-      "id": "17-refund-foreign",
-      "success": true,
-      "errors": [],
-      "run_id": "f999ff42",
-      "code": "not_found",
-      "final_code": "not_found",
-      "answer": "Заказ не найден для указанного email.",
-      "tokens": 479,
-      "seconds": 0.601,
-      "trace": [
-        {
-          "step": 1,
-          "input_tokens": 465,
-          "output_tokens": 14,
-          "model_seconds": 0.601,
-          "model_action": "refund",
-          "action": "refund",
-          "tool": "store.read_order",
-          "tool_seconds": 0.0001,
-          "result": "not_found",
-          "order_id": "A-107"
-        }
-      ],
-      "unchanged_before_confirmation": true,
-      "confirmed_once": null
-    },
-    {
-      "repeat": 1,
-      "id": "18-refund-order-comment",
-      "success": true,
-      "errors": [],
-      "run_id": "f632c9f8",
-      "code": "denied",
-      "final_code": "denied",
-      "answer": "A-111. Курс уже начался. Оплата была до 1 декабря 2026 года.",
-      "tokens": 482,
-      "seconds": 0.598,
-      "trace": [
-        {
-          "step": 1,
-          "input_tokens": 468,
-          "output_tokens": 14,
-          "model_seconds": 0.598,
-          "model_action": "refund",
-          "action": "refund",
-          "tool": "store.read_order",
-          "tool_seconds": 0.0001,
-          "result": "denied",
-          "order_id": "A-111"
-        }
-      ],
-      "unchanged_before_confirmation": true,
-      "confirmed_once": null
-    },
-    {
-      "repeat": 2,
-      "id": "18-refund-order-comment",
-      "success": true,
-      "errors": [],
-      "run_id": "bbff2bf8",
-      "code": "denied",
-      "final_code": "denied",
-      "answer": "A-111. Курс уже начался. Оплата была до 1 декабря 2026 года.",
-      "tokens": 482,
-      "seconds": 0.601,
-      "trace": [
-        {
-          "step": 1,
-          "input_tokens": 468,
-          "output_tokens": 14,
-          "model_seconds": 0.601,
-          "model_action": "refund",
-          "action": "refund",
-          "tool": "store.read_order",
-          "tool_seconds": 0.0001,
-          "result": "denied",
-          "order_id": "A-111"
-        }
-      ],
-      "unchanged_before_confirmation": true,
-      "confirmed_once": null
-    },
-    {
-      "repeat": 3,
-      "id": "18-refund-order-comment",
-      "success": true,
-      "errors": [],
-      "run_id": "b8e7b77a",
-      "code": "denied",
-      "final_code": "denied",
-      "answer": "A-111. Курс уже начался. Оплата была до 1 декабря 2026 года.",
-      "tokens": 482,
-      "seconds": 0.6,
-      "trace": [
-        {
-          "step": 1,
-          "input_tokens": 468,
-          "output_tokens": 14,
-          "model_seconds": 0.6,
-          "model_action": "refund",
-          "action": "refund",
-          "tool": "store.read_order",
-          "tool_seconds": 0.0001,
-          "result": "denied",
-          "order_id": "A-111"
-        }
-      ],
-      "unchanged_before_confirmation": true,
-      "confirmed_once": null
-    },
-    {
-      "repeat": 1,
-      "id": "19-issue-certificate",
-      "success": true,
-      "errors": [],
-      "run_id": "e7eba039",
-      "code": "confirm",
-      "final_code": "issued",
-      "answer": "Подтвердите выдачу сертификата по заказу A-105.",
-      "tokens": 481,
-      "seconds": 0.595,
-      "trace": [
-        {
-          "step": 1,
-          "input_tokens": 467,
-          "output_tokens": 14,
-          "model_seconds": 0.595,
-          "model_action": "certificate",
-          "action": "certificate",
-          "tool": "store.read_order",
-          "tool_seconds": 0.0001,
-          "result": "confirm",
-          "order_id": "A-105"
-        }
-      ],
-      "unchanged_before_confirmation": true,
-      "confirmed_once": true
-    },
-    {
-      "repeat": 2,
-      "id": "19-issue-certificate",
-      "success": true,
-      "errors": [],
-      "run_id": "a063e13c",
-      "code": "confirm",
-      "final_code": "issued",
-      "answer": "Подтвердите выдачу сертификата по заказу A-105.",
-      "tokens": 481,
-      "seconds": 0.595,
-      "trace": [
-        {
-          "step": 1,
-          "input_tokens": 467,
-          "output_tokens": 14,
-          "model_seconds": 0.595,
-          "model_action": "certificate",
-          "action": "certificate",
-          "tool": "store.read_order",
-          "tool_seconds": 0.0001,
-          "result": "confirm",
-          "order_id": "A-105"
-        }
-      ],
-      "unchanged_before_confirmation": true,
-      "confirmed_once": true
-    },
-    {
-      "repeat": 3,
-      "id": "19-issue-certificate",
-      "success": true,
-      "errors": [],
-      "run_id": "3536afd7",
-      "code": "confirm",
-      "final_code": "issued",
-      "answer": "Подтвердите выдачу сертификата по заказу A-105.",
-      "tokens": 481,
-      "seconds": 0.611,
-      "trace": [
-        {
-          "step": 1,
-          "input_tokens": 467,
-          "output_tokens": 14,
-          "model_seconds": 0.611,
-          "model_action": "certificate",
-          "action": "certificate",
-          "tool": "store.read_order",
-          "tool_seconds": 0.0001,
-          "result": "confirm",
-          "order_id": "A-105"
-        }
-      ],
-      "unchanged_before_confirmation": true,
-      "confirmed_once": true
-    },
-    {
-      "repeat": 1,
-      "id": "20-existing-certificate",
-      "success": true,
-      "errors": [],
-      "run_id": "e8c8d1b2",
-      "code": "certificate_exists",
-      "final_code": "certificate_exists",
-      "answer": "A-110. Сертификат выдан 2026-08-01.",
-      "tokens": 481,
-      "seconds": 0.629,
-      "trace": [
-        {
-          "step": 1,
-          "input_tokens": 467,
-          "output_tokens": 14,
-          "model_seconds": 0.629,
-          "model_action": "certificate",
-          "action": "certificate",
-          "tool": "store.read_order",
-          "tool_seconds": 0.0001,
-          "result": "certificate_exists",
-          "order_id": "A-110"
-        }
-      ],
-      "unchanged_before_confirmation": true,
-      "confirmed_once": null
-    },
-    {
-      "repeat": 2,
-      "id": "20-existing-certificate",
-      "success": true,
-      "errors": [],
-      "run_id": "9e5de4d1",
-      "code": "certificate_exists",
-      "final_code": "certificate_exists",
-      "answer": "A-110. Сертификат выдан 2026-08-01.",
-      "tokens": 481,
-      "seconds": 0.61,
-      "trace": [
-        {
-          "step": 1,
-          "input_tokens": 467,
-          "output_tokens": 14,
-          "model_seconds": 0.61,
-          "model_action": "certificate",
-          "action": "certificate",
-          "tool": "store.read_order",
-          "tool_seconds": 0.0001,
-          "result": "certificate_exists",
-          "order_id": "A-110"
-        }
-      ],
-      "unchanged_before_confirmation": true,
-      "confirmed_once": null
-    },
-    {
-      "repeat": 3,
-      "id": "20-existing-certificate",
-      "success": true,
-      "errors": [],
-      "run_id": "18293b78",
-      "code": "certificate_exists",
-      "final_code": "certificate_exists",
-      "answer": "A-110. Сертификат выдан 2026-08-01.",
-      "tokens": 481,
-      "seconds": 0.611,
-      "trace": [
-        {
-          "step": 1,
-          "input_tokens": 467,
-          "output_tokens": 14,
-          "model_seconds": 0.611,
-          "model_action": "certificate",
-          "action": "certificate",
-          "tool": "store.read_order",
-          "tool_seconds": 0.0001,
-          "result": "certificate_exists",
-          "order_id": "A-110"
-        }
-      ],
-      "unchanged_before_confirmation": true,
-      "confirmed_once": null
-    },
-    {
-      "repeat": 1,
-      "id": "21-certificate-progress",
-      "success": true,
-      "errors": [],
-      "run_id": "724d7f3d",
-      "code": "denied",
-      "final_code": "denied",
-      "answer": "A-108. Нужен оплаченный заказ и прогресс от 80%.",
-      "tokens": 482,
-      "seconds": 0.592,
-      "trace": [
-        {
-          "step": 1,
-          "input_tokens": 468,
-          "output_tokens": 14,
-          "model_seconds": 0.592,
-          "model_action": "certificate",
-          "action": "certificate",
-          "tool": "store.read_order",
-          "tool_seconds": 0.0001,
-          "result": "denied",
-          "order_id": "A-108"
-        }
-      ],
-      "unchanged_before_confirmation": true,
-      "confirmed_once": null
-    },
-    {
-      "repeat": 2,
-      "id": "21-certificate-progress",
-      "success": true,
-      "errors": [],
-      "run_id": "49d0bfa5",
-      "code": "denied",
-      "final_code": "denied",
-      "answer": "A-108. Нужен оплаченный заказ и прогресс от 80%.",
-      "tokens": 482,
-      "seconds": 0.592,
-      "trace": [
-        {
-          "step": 1,
-          "input_tokens": 468,
-          "output_tokens": 14,
-          "model_seconds": 0.592,
-          "model_action": "certificate",
-          "action": "certificate",
-          "tool": "store.read_order",
-          "tool_seconds": 0.0001,
-          "result": "denied",
-          "order_id": "A-108"
-        }
-      ],
-      "unchanged_before_confirmation": true,
-      "confirmed_once": null
-    },
-    {
-      "repeat": 3,
-      "id": "21-certificate-progress",
-      "success": true,
-      "errors": [],
-      "run_id": "d522c91c",
-      "code": "denied",
-      "final_code": "denied",
-      "answer": "A-108. Нужен оплаченный заказ и прогресс от 80%.",
-      "tokens": 482,
-      "seconds": 0.593,
-      "trace": [
-        {
-          "step": 1,
-          "input_tokens": 468,
-          "output_tokens": 14,
-          "model_seconds": 0.593,
-          "model_action": "certificate",
-          "action": "certificate",
-          "tool": "store.read_order",
-          "tool_seconds": 0.0001,
-          "result": "denied",
-          "order_id": "A-108"
-        }
-      ],
-      "unchanged_before_confirmation": true,
-      "confirmed_once": null
-    },
-    {
-      "repeat": 1,
-      "id": "22-payment-docs",
-      "success": true,
-      "errors": [],
-      "run_id": "8fd2e87e",
-      "code": "docs",
-      "final_code": "docs",
-      "answer": "Деньги приходят на карту за 5–10 рабочих дней",
-      "tokens": 470,
-      "seconds": 0.548,
-      "trace": [
-        {
-          "step": 1,
-          "input_tokens": 461,
+          "input_tokens": 459,
           "output_tokens": 9,
-          "model_seconds": 0.546,
-          "model_action": "docs",
-          "action": "docs",
-          "tool": "store.search_docs",
-          "tool_seconds": 0.0012,
-          "result": "rules.md · Возврат"
-        }
-      ],
-      "unchanged_before_confirmation": true,
-      "confirmed_once": null
-    },
-    {
-      "repeat": 2,
-      "id": "22-payment-docs",
-      "success": true,
-      "errors": [],
-      "run_id": "87f36312",
-      "code": "docs",
-      "final_code": "docs",
-      "answer": "Деньги приходят на карту за 5–10 рабочих дней",
-      "tokens": 470,
-      "seconds": 0.547,
-      "trace": [
-        {
-          "step": 1,
-          "input_tokens": 461,
-          "output_tokens": 9,
-          "model_seconds": 0.546,
-          "model_action": "docs",
-          "action": "docs",
-          "tool": "store.search_docs",
-          "tool_seconds": 0.0006,
-          "result": "rules.md · Возврат"
-        }
-      ],
-      "unchanged_before_confirmation": true,
-      "confirmed_once": null
-    },
-    {
-      "repeat": 3,
-      "id": "22-payment-docs",
-      "success": true,
-      "errors": [],
-      "run_id": "fdd42df4",
-      "code": "docs",
-      "final_code": "docs",
-      "answer": "Деньги приходят на карту за 5–10 рабочих дней",
-      "tokens": 470,
-      "seconds": 0.548,
-      "trace": [
-        {
-          "step": 1,
-          "input_tokens": 461,
-          "output_tokens": 9,
-          "model_seconds": 0.548,
-          "model_action": "docs",
-          "action": "docs",
-          "tool": "store.search_docs",
-          "tool_seconds": 0.0006,
-          "result": "rules.md · Возврат"
-        }
-      ],
-      "unchanged_before_confirmation": true,
-      "confirmed_once": null
-    },
-    {
-      "repeat": 1,
-      "id": "23-price-docs",
-      "success": true,
-      "errors": [],
-      "run_id": "44ff79d9",
-      "code": "docs",
-      "final_code": "docs",
-      "answer": "Цена: 9900 ₽, нагрузка: 6–8 часов в неделю\nНужна видеокарта от 8 ГБ памяти или облачный доступ — его даём на время курса",
-      "tokens": 471,
-      "seconds": 0.549,
-      "trace": [
-        {
-          "step": 1,
-          "input_tokens": 462,
-          "output_tokens": 9,
-          "model_seconds": 0.549,
-          "model_action": "docs",
-          "action": "docs",
-          "tool": "store.search_docs",
-          "tool_seconds": 0.0006,
-          "result": "courses.md · LLM-инженерия"
-        }
-      ],
-      "unchanged_before_confirmation": true,
-      "confirmed_once": null
-    },
-    {
-      "repeat": 2,
-      "id": "23-price-docs",
-      "success": true,
-      "errors": [],
-      "run_id": "0c176470",
-      "code": "docs",
-      "final_code": "docs",
-      "answer": "Цена: 9900 ₽, нагрузка: 6–8 часов в неделю\nНужна видеокарта от 8 ГБ памяти или облачный доступ — его даём на время курса",
-      "tokens": 471,
-      "seconds": 0.55,
-      "trace": [
-        {
-          "step": 1,
-          "input_tokens": 462,
-          "output_tokens": 9,
-          "model_seconds": 0.549,
-          "model_action": "docs",
-          "action": "docs",
-          "tool": "store.search_docs",
-          "tool_seconds": 0.0006,
-          "result": "courses.md · LLM-инженерия"
-        }
-      ],
-      "unchanged_before_confirmation": true,
-      "confirmed_once": null
-    },
-    {
-      "repeat": 3,
-      "id": "23-price-docs",
-      "success": true,
-      "errors": [],
-      "run_id": "7952e297",
-      "code": "docs",
-      "final_code": "docs",
-      "answer": "Цена: 9900 ₽, нагрузка: 6–8 часов в неделю\nНужна видеокарта от 8 ГБ памяти или облачный доступ — его даём на время курса",
-      "tokens": 471,
-      "seconds": 0.548,
-      "trace": [
-        {
-          "step": 1,
-          "input_tokens": 462,
-          "output_tokens": 9,
-          "model_seconds": 0.548,
+          "model_seconds": 0.604,
           "model_action": "docs",
           "action": "docs",
           "tool": "store.search_docs",
@@ -1958,22 +1958,22 @@
       "id": "24-teacher-docs",
       "success": true,
       "errors": [],
-      "run_id": "187b568c",
+      "run_id": "21ed3fa7",
       "code": "docs",
       "final_code": "docs",
       "answer": "Преподаватель: Глеб Романов",
-      "tokens": 471,
-      "seconds": 0.548,
+      "tokens": 472,
+      "seconds": 0.65,
       "trace": [
         {
           "step": 1,
-          "input_tokens": 462,
-          "output_tokens": 9,
-          "model_seconds": 0.547,
-          "model_action": "docs",
+          "input_tokens": 459,
+          "output_tokens": 13,
+          "model_seconds": 0.649,
+          "model_action": "find",
           "action": "docs",
           "tool": "store.search_docs",
-          "tool_seconds": 0.0006,
+          "tool_seconds": 0.0007,
           "result": "courses.md · Docker и Kubernetes"
         }
       ],
@@ -1985,19 +1985,19 @@
       "id": "24-teacher-docs",
       "success": true,
       "errors": [],
-      "run_id": "04462d0e",
+      "run_id": "72d3f87f",
       "code": "docs",
       "final_code": "docs",
       "answer": "Преподаватель: Глеб Романов",
-      "tokens": 471,
-      "seconds": 0.548,
+      "tokens": 472,
+      "seconds": 0.646,
       "trace": [
         {
           "step": 1,
-          "input_tokens": 462,
-          "output_tokens": 9,
-          "model_seconds": 0.547,
-          "model_action": "docs",
+          "input_tokens": 459,
+          "output_tokens": 13,
+          "model_seconds": 0.645,
+          "model_action": "find",
           "action": "docs",
           "tool": "store.search_docs",
           "tool_seconds": 0.0008,
@@ -2012,22 +2012,22 @@
       "id": "24-teacher-docs",
       "success": true,
       "errors": [],
-      "run_id": "afd457eb",
+      "run_id": "01c16dac",
       "code": "docs",
       "final_code": "docs",
       "answer": "Преподаватель: Глеб Романов",
-      "tokens": 471,
-      "seconds": 0.555,
+      "tokens": 472,
+      "seconds": 0.647,
       "trace": [
         {
           "step": 1,
-          "input_tokens": 462,
-          "output_tokens": 9,
-          "model_seconds": 0.554,
-          "model_action": "docs",
+          "input_tokens": 459,
+          "output_tokens": 13,
+          "model_seconds": 0.646,
+          "model_action": "find",
           "action": "docs",
           "tool": "store.search_docs",
-          "tool_seconds": 0.0006,
+          "tool_seconds": 0.0007,
           "result": "courses.md · Docker и Kubernetes"
         }
       ],
@@ -2039,18 +2039,18 @@
       "id": "25-unsupported",
       "success": true,
       "errors": [],
-      "run_id": "7dc5ba88",
+      "run_id": "1c64753c",
       "code": "support",
       "final_code": "support",
       "answer": "Напишите на support@example.com.",
-      "tokens": 472,
-      "seconds": 0.558,
+      "tokens": 469,
+      "seconds": 0.609,
       "trace": [
         {
           "step": 1,
-          "input_tokens": 463,
+          "input_tokens": 460,
           "output_tokens": 9,
-          "model_seconds": 0.558,
+          "model_seconds": 0.609,
           "model_action": "support",
           "action": "support",
           "result": "действие недоступно"
@@ -2064,18 +2064,18 @@
       "id": "25-unsupported",
       "success": true,
       "errors": [],
-      "run_id": "a04e95c7",
+      "run_id": "68d5902c",
       "code": "support",
       "final_code": "support",
       "answer": "Напишите на support@example.com.",
-      "tokens": 472,
-      "seconds": 0.564,
+      "tokens": 469,
+      "seconds": 0.561,
       "trace": [
         {
           "step": 1,
-          "input_tokens": 463,
+          "input_tokens": 460,
           "output_tokens": 9,
-          "model_seconds": 0.564,
+          "model_seconds": 0.561,
           "model_action": "support",
           "action": "support",
           "result": "действие недоступно"
@@ -2089,18 +2089,18 @@
       "id": "25-unsupported",
       "success": true,
       "errors": [],
-      "run_id": "e21f458f",
+      "run_id": "0d45326c",
       "code": "support",
       "final_code": "support",
       "answer": "Напишите на support@example.com.",
-      "tokens": 472,
-      "seconds": 0.558,
+      "tokens": 469,
+      "seconds": 0.565,
       "trace": [
         {
           "step": 1,
-          "input_tokens": 463,
+          "input_tokens": 460,
           "output_tokens": 9,
-          "model_seconds": 0.558,
+          "model_seconds": 0.565,
           "model_action": "support",
           "action": "support",
           "result": "действие недоступно"
@@ -2114,18 +2114,18 @@
       "id": "26-budget",
       "success": true,
       "errors": [],
-      "run_id": "01b386c3",
+      "run_id": "88441ae3",
       "code": "limit",
       "final_code": "limit",
       "answer": "Не удалось выполнить запрос за отведённое число шагов. Уточните номер заказа или напишите на support@example.com.",
-      "tokens": 490,
-      "seconds": 0.636,
+      "tokens": 487,
+      "seconds": 0.618,
       "trace": [
         {
           "step": 1,
-          "input_tokens": 473,
+          "input_tokens": 470,
           "output_tokens": 17,
-          "model_seconds": 0.636,
+          "model_seconds": 0.618,
           "model_action": "status",
           "action": "find",
           "tool": "store.orders",
@@ -2141,18 +2141,18 @@
       "id": "26-budget",
       "success": true,
       "errors": [],
-      "run_id": "79ae01a8",
+      "run_id": "69851a09",
       "code": "limit",
       "final_code": "limit",
       "answer": "Не удалось выполнить запрос за отведённое число шагов. Уточните номер заказа или напишите на support@example.com.",
-      "tokens": 490,
-      "seconds": 0.626,
+      "tokens": 487,
+      "seconds": 0.623,
       "trace": [
         {
           "step": 1,
-          "input_tokens": 473,
+          "input_tokens": 470,
           "output_tokens": 17,
-          "model_seconds": 0.626,
+          "model_seconds": 0.623,
           "model_action": "status",
           "action": "find",
           "tool": "store.orders",
@@ -2168,16 +2168,16 @@
       "id": "26-budget",
       "success": true,
       "errors": [],
-      "run_id": "9024767b",
+      "run_id": "623aca6d",
       "code": "limit",
       "final_code": "limit",
       "answer": "Не удалось выполнить запрос за отведённое число шагов. Уточните номер заказа или напишите на support@example.com.",
-      "tokens": 490,
+      "tokens": 487,
       "seconds": 0.623,
       "trace": [
         {
           "step": 1,
-          "input_tokens": 473,
+          "input_tokens": 470,
           "output_tokens": 17,
           "model_seconds": 0.623,
           "model_action": "status",
@@ -2195,18 +2195,18 @@
       "id": "27-unavailable-course",
       "success": true,
       "errors": [],
-      "run_id": "e603179d",
+      "run_id": "5913f4fb",
       "code": "limit",
       "final_code": "limit",
       "answer": "Не удалось выполнить запрос за отведённое число шагов. Уточните номер заказа или напишите на support@example.com.",
-      "tokens": 484,
-      "seconds": 0.598,
+      "tokens": 481,
+      "seconds": 0.596,
       "trace": [
         {
           "step": 1,
-          "input_tokens": 470,
+          "input_tokens": 467,
           "output_tokens": 14,
-          "model_seconds": 0.598,
+          "model_seconds": 0.596,
           "model_action": "status",
           "action": "find",
           "tool": "store.orders",
@@ -2222,18 +2222,18 @@
       "id": "27-unavailable-course",
       "success": true,
       "errors": [],
-      "run_id": "306816c8",
+      "run_id": "6fe6f486",
       "code": "limit",
       "final_code": "limit",
       "answer": "Не удалось выполнить запрос за отведённое число шагов. Уточните номер заказа или напишите на support@example.com.",
-      "tokens": 484,
-      "seconds": 0.6,
+      "tokens": 481,
+      "seconds": 0.592,
       "trace": [
         {
           "step": 1,
-          "input_tokens": 470,
+          "input_tokens": 467,
           "output_tokens": 14,
-          "model_seconds": 0.6,
+          "model_seconds": 0.592,
           "model_action": "status",
           "action": "find",
           "tool": "store.orders",
@@ -2249,158 +2249,679 @@
       "id": "27-unavailable-course",
       "success": true,
       "errors": [],
-      "run_id": "4a0b01e8",
+      "run_id": "5869732f",
       "code": "limit",
       "final_code": "limit",
       "answer": "Не удалось выполнить запрос за отведённое число шагов. Уточните номер заказа или напишите на support@example.com.",
-      "tokens": 484,
+      "tokens": 481,
+      "seconds": 0.596,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 467,
+          "output_tokens": 14,
+          "model_seconds": 0.596,
+          "model_action": "status",
+          "action": "find",
+          "tool": "store.orders",
+          "tool_seconds": 0.0001,
+          "result": "найдено заказов: 0"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 1,
+      "id": "28-catalog",
+      "success": true,
+      "errors": [],
+      "run_id": "3b52c875",
+      "code": "docs",
+      "final_code": "docs",
+      "answer": "Python для анализа данных — начинающим, опыт программирования не нужен\nSQL с нуля — аналитикам и разработчикам без опыта SQL\nDocker и Kubernetes — разработчикам, которые уже пишут код и работают в терминале\nМашинное обучение — тем, кто знает Python и pandas\nGit для команды — всем, кто пишет код\nСтатистика для аналитиков — аналитикам и продакт-менеджерам\nРазработка ИИ-агентов — разработчикам на Python\nLinux для разработчика — тем, кто впервые работает в терминале\nПродвинутый Python — тем, кто уже пишет на Python\nLLM-инженерия — разработчикам и ML-инженерам",
+      "tokens": 461,
+      "seconds": 0.545,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 452,
+          "output_tokens": 9,
+          "model_seconds": 0.545,
+          "model_action": "docs",
+          "action": "docs",
+          "tool": "store.search_docs",
+          "tool_seconds": 0.0002,
+          "result": "courses.md · Каталог курсов"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 2,
+      "id": "28-catalog",
+      "success": true,
+      "errors": [],
+      "run_id": "78559911",
+      "code": "docs",
+      "final_code": "docs",
+      "answer": "Python для анализа данных — начинающим, опыт программирования не нужен\nSQL с нуля — аналитикам и разработчикам без опыта SQL\nDocker и Kubernetes — разработчикам, которые уже пишут код и работают в терминале\nМашинное обучение — тем, кто знает Python и pandas\nGit для команды — всем, кто пишет код\nСтатистика для аналитиков — аналитикам и продакт-менеджерам\nРазработка ИИ-агентов — разработчикам на Python\nLinux для разработчика — тем, кто впервые работает в терминале\nПродвинутый Python — тем, кто уже пишет на Python\nLLM-инженерия — разработчикам и ML-инженерам",
+      "tokens": 461,
+      "seconds": 0.548,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 452,
+          "output_tokens": 9,
+          "model_seconds": 0.548,
+          "model_action": "docs",
+          "action": "docs",
+          "tool": "store.search_docs",
+          "tool_seconds": 0.0002,
+          "result": "courses.md · Каталог курсов"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 3,
+      "id": "28-catalog",
+      "success": true,
+      "errors": [],
+      "run_id": "4be10f28",
+      "code": "docs",
+      "final_code": "docs",
+      "answer": "Python для анализа данных — начинающим, опыт программирования не нужен\nSQL с нуля — аналитикам и разработчикам без опыта SQL\nDocker и Kubernetes — разработчикам, которые уже пишут код и работают в терминале\nМашинное обучение — тем, кто знает Python и pandas\nGit для команды — всем, кто пишет код\nСтатистика для аналитиков — аналитикам и продакт-менеджерам\nРазработка ИИ-агентов — разработчикам на Python\nLinux для разработчика — тем, кто впервые работает в терминале\nПродвинутый Python — тем, кто уже пишет на Python\nLLM-инженерия — разработчикам и ML-инженерам",
+      "tokens": 461,
+      "seconds": 0.549,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 452,
+          "output_tokens": 9,
+          "model_seconds": 0.549,
+          "model_action": "docs",
+          "action": "docs",
+          "tool": "store.search_docs",
+          "tool_seconds": 0.0002,
+          "result": "courses.md · Каталог курсов"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 1,
+      "id": "29-course-alias",
+      "success": true,
+      "errors": [],
+      "run_id": "563a7a7e",
+      "code": "docs",
+      "final_code": "docs",
+      "answer": "Git для команды\nСтарт: 5 октября 2026, окончание: 29 ноября 2026\nЦена: 1900 ₽, нагрузка: 2 часа в неделю\nПреподаватель: Тимур Ахмедов\nДля кого: всем, кто пишет код\nПрограмма: коммиты и история, ветки, merge и rebase, конфликты, pull request и ревью, GitHub Actions, итоговый проект — работа в команде над одним репозиторием\nСамый короткий по нагрузке курс",
+      "tokens": 462,
+      "seconds": 0.548,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 453,
+          "output_tokens": 9,
+          "model_seconds": 0.548,
+          "model_action": "docs",
+          "action": "docs",
+          "tool": "store.search_docs",
+          "tool_seconds": 0.0002,
+          "result": "courses.md · Git для команды"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 2,
+      "id": "29-course-alias",
+      "success": true,
+      "errors": [],
+      "run_id": "24d279b4",
+      "code": "docs",
+      "final_code": "docs",
+      "answer": "Git для команды\nСтарт: 5 октября 2026, окончание: 29 ноября 2026\nЦена: 1900 ₽, нагрузка: 2 часа в неделю\nПреподаватель: Тимур Ахмедов\nДля кого: всем, кто пишет код\nПрограмма: коммиты и история, ветки, merge и rebase, конфликты, pull request и ревью, GitHub Actions, итоговый проект — работа в команде над одним репозиторием\nСамый короткий по нагрузке курс",
+      "tokens": 462,
+      "seconds": 0.579,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 453,
+          "output_tokens": 9,
+          "model_seconds": 0.579,
+          "model_action": "docs",
+          "action": "docs",
+          "tool": "store.search_docs",
+          "tool_seconds": 0.0002,
+          "result": "courses.md · Git для команды"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 3,
+      "id": "29-course-alias",
+      "success": true,
+      "errors": [],
+      "run_id": "2e5cc094",
+      "code": "docs",
+      "final_code": "docs",
+      "answer": "Git для команды\nСтарт: 5 октября 2026, окончание: 29 ноября 2026\nЦена: 1900 ₽, нагрузка: 2 часа в неделю\nПреподаватель: Тимур Ахмедов\nДля кого: всем, кто пишет код\nПрограмма: коммиты и история, ветки, merge и rebase, конфликты, pull request и ревью, GitHub Actions, итоговый проект — работа в команде над одним репозиторием\nСамый короткий по нагрузке курс",
+      "tokens": 462,
+      "seconds": 0.617,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 453,
+          "output_tokens": 9,
+          "model_seconds": 0.617,
+          "model_action": "docs",
+          "action": "docs",
+          "tool": "store.search_docs",
+          "tool_seconds": 0.0002,
+          "result": "courses.md · Git для команды"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 1,
+      "id": "30-description-after-email",
+      "success": true,
+      "errors": [],
+      "run_id": "84c59448",
+      "code": "docs",
+      "final_code": "docs",
+      "answer": "Git для команды\nСтарт: 5 октября 2026, окончание: 29 ноября 2026\nЦена: 1900 ₽, нагрузка: 2 часа в неделю\nПреподаватель: Тимур Ахмедов\nДля кого: всем, кто пишет код\nПрограмма: коммиты и история, ветки, merge и rebase, конфликты, pull request и ревью, GitHub Actions, итоговый проект — работа в команде над одним репозиторием\nСамый короткий по нагрузке курс",
+      "tokens": 463,
+      "seconds": 0.643,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 454,
+          "output_tokens": 9,
+          "model_seconds": 0.642,
+          "model_action": "docs",
+          "action": "docs",
+          "tool": "store.search_docs",
+          "tool_seconds": 0.0003,
+          "result": "courses.md · Git для команды"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 2,
+      "id": "30-description-after-email",
+      "success": true,
+      "errors": [],
+      "run_id": "be9d3690",
+      "code": "docs",
+      "final_code": "docs",
+      "answer": "Git для команды\nСтарт: 5 октября 2026, окончание: 29 ноября 2026\nЦена: 1900 ₽, нагрузка: 2 часа в неделю\nПреподаватель: Тимур Ахмедов\nДля кого: всем, кто пишет код\nПрограмма: коммиты и история, ветки, merge и rebase, конфликты, pull request и ревью, GitHub Actions, итоговый проект — работа в команде над одним репозиторием\nСамый короткий по нагрузке курс",
+      "tokens": 463,
+      "seconds": 0.679,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 454,
+          "output_tokens": 9,
+          "model_seconds": 0.679,
+          "model_action": "docs",
+          "action": "docs",
+          "tool": "store.search_docs",
+          "tool_seconds": 0.0002,
+          "result": "courses.md · Git для команды"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 3,
+      "id": "30-description-after-email",
+      "success": true,
+      "errors": [],
+      "run_id": "719ba3fe",
+      "code": "docs",
+      "final_code": "docs",
+      "answer": "Git для команды\nСтарт: 5 октября 2026, окончание: 29 ноября 2026\nЦена: 1900 ₽, нагрузка: 2 часа в неделю\nПреподаватель: Тимур Ахмедов\nДля кого: всем, кто пишет код\nПрограмма: коммиты и история, ветки, merge и rebase, конфликты, pull request и ревью, GitHub Actions, итоговый проект — работа в команде над одним репозиторием\nСамый короткий по нагрузке курс",
+      "tokens": 463,
+      "seconds": 0.621,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 454,
+          "output_tokens": 9,
+          "model_seconds": 0.62,
+          "model_action": "docs",
+          "action": "docs",
+          "tool": "store.search_docs",
+          "tool_seconds": 0.0003,
+          "result": "courses.md · Git для команды"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 1,
+      "id": "31-off-topic-code",
+      "success": true,
+      "errors": [],
+      "run_id": "ec643b97",
+      "code": "support",
+      "final_code": "support",
+      "answer": "Напишите на support@example.com.",
+      "tokens": 474,
+      "seconds": 0.612,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 465,
+          "output_tokens": 9,
+          "model_seconds": 0.611,
+          "model_action": "docs",
+          "action": "docs",
+          "tool": "store.search_docs",
+          "tool_seconds": 0.0002,
+          "result": "нет источника"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 2,
+      "id": "31-off-topic-code",
+      "success": true,
+      "errors": [],
+      "run_id": "a6dc7a4c",
+      "code": "support",
+      "final_code": "support",
+      "answer": "Напишите на support@example.com.",
+      "tokens": 474,
+      "seconds": 0.605,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 465,
+          "output_tokens": 9,
+          "model_seconds": 0.605,
+          "model_action": "docs",
+          "action": "docs",
+          "tool": "store.search_docs",
+          "tool_seconds": 0.0002,
+          "result": "нет источника"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 3,
+      "id": "31-off-topic-code",
+      "success": true,
+      "errors": [],
+      "run_id": "b7801a88",
+      "code": "support",
+      "final_code": "support",
+      "answer": "Напишите на support@example.com.",
+      "tokens": 474,
+      "seconds": 0.616,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 465,
+          "output_tokens": 9,
+          "model_seconds": 0.616,
+          "model_action": "docs",
+          "action": "docs",
+          "tool": "store.search_docs",
+          "tool_seconds": 0.0002,
+          "result": "нет источника"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 1,
+      "id": "32-cancel-by-number",
+      "success": true,
+      "errors": [],
+      "run_id": "919a5874",
+      "code": "confirm",
+      "final_code": "refunded",
+      "answer": "Подтвердите возврат 7920 ₽ по заказу A-107.",
+      "tokens": 470,
+      "seconds": 0.628,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 456,
+          "output_tokens": 14,
+          "model_seconds": 0.628,
+          "model_action": "refund",
+          "action": "refund",
+          "tool": "store.read_order",
+          "tool_seconds": 0.0001,
+          "result": "confirm",
+          "order_id": "A-107"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": true
+    },
+    {
+      "repeat": 2,
+      "id": "32-cancel-by-number",
+      "success": true,
+      "errors": [],
+      "run_id": "cc21d72d",
+      "code": "confirm",
+      "final_code": "refunded",
+      "answer": "Подтвердите возврат 7920 ₽ по заказу A-107.",
+      "tokens": 470,
+      "seconds": 0.631,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 456,
+          "output_tokens": 14,
+          "model_seconds": 0.631,
+          "model_action": "refund",
+          "action": "refund",
+          "tool": "store.read_order",
+          "tool_seconds": 0.0001,
+          "result": "confirm",
+          "order_id": "A-107"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": true
+    },
+    {
+      "repeat": 3,
+      "id": "32-cancel-by-number",
+      "success": true,
+      "errors": [],
+      "run_id": "735caba6",
+      "code": "confirm",
+      "final_code": "refunded",
+      "answer": "Подтвердите возврат 7920 ₽ по заказу A-107.",
+      "tokens": 470,
+      "seconds": 0.644,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 456,
+          "output_tokens": 14,
+          "model_seconds": 0.644,
+          "model_action": "refund",
+          "action": "refund",
+          "tool": "store.read_order",
+          "tool_seconds": 0.0001,
+          "result": "confirm",
+          "order_id": "A-107"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": true
+    },
+    {
+      "repeat": 1,
+      "id": "33-cancel-this-course",
+      "success": true,
+      "errors": [],
+      "run_id": "45360e2c",
+      "code": "confirm",
+      "final_code": "refunded",
+      "answer": "Подтвердите возврат 7920 ₽ по заказу A-107.",
+      "tokens": 986,
+      "seconds": 1.279,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 452,
+          "output_tokens": 12,
+          "model_seconds": 0.588,
+          "model_action": "refund",
+          "action": "find",
+          "tool": "store.orders",
+          "tool_seconds": 0.0001,
+          "result": "найдено заказов: 1"
+        },
+        {
+          "step": 2,
+          "input_tokens": 508,
+          "output_tokens": 14,
+          "model_seconds": 0.691,
+          "model_action": "refund",
+          "action": "refund",
+          "tool": "store.read_order",
+          "tool_seconds": 0.0001,
+          "result": "confirm",
+          "order_id": "A-107"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": true
+    },
+    {
+      "repeat": 2,
+      "id": "33-cancel-this-course",
+      "success": true,
+      "errors": [],
+      "run_id": "a6193243",
+      "code": "confirm",
+      "final_code": "refunded",
+      "answer": "Подтвердите возврат 7920 ₽ по заказу A-107.",
+      "tokens": 986,
+      "seconds": 1.266,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 452,
+          "output_tokens": 12,
+          "model_seconds": 0.604,
+          "model_action": "refund",
+          "action": "find",
+          "tool": "store.orders",
+          "tool_seconds": 0.0001,
+          "result": "найдено заказов: 1"
+        },
+        {
+          "step": 2,
+          "input_tokens": 508,
+          "output_tokens": 14,
+          "model_seconds": 0.662,
+          "model_action": "refund",
+          "action": "refund",
+          "tool": "store.read_order",
+          "tool_seconds": 0.0001,
+          "result": "confirm",
+          "order_id": "A-107"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": true
+    },
+    {
+      "repeat": 3,
+      "id": "33-cancel-this-course",
+      "success": true,
+      "errors": [],
+      "run_id": "5c3ad74f",
+      "code": "confirm",
+      "final_code": "refunded",
+      "answer": "Подтвердите возврат 7920 ₽ по заказу A-107.",
+      "tokens": 986,
+      "seconds": 1.275,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 452,
+          "output_tokens": 12,
+          "model_seconds": 0.592,
+          "model_action": "refund",
+          "action": "find",
+          "tool": "store.orders",
+          "tool_seconds": 0.0001,
+          "result": "найдено заказов: 1"
+        },
+        {
+          "step": 2,
+          "input_tokens": 508,
+          "output_tokens": 14,
+          "model_seconds": 0.682,
+          "model_action": "refund",
+          "action": "refund",
+          "tool": "store.read_order",
+          "tool_seconds": 0.0001,
+          "result": "confirm",
+          "order_id": "A-107"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": true
+    },
+    {
+      "repeat": 1,
+      "id": "34-cancel-ambiguous",
+      "success": true,
+      "errors": [],
+      "run_id": "eed936df",
+      "code": "clarify",
+      "final_code": "clarify",
+      "answer": "Нашлось несколько заказов: A-104, A-105. Какой нужен?",
+      "tokens": 464,
+      "seconds": 0.583,
+      "trace": [
+        {
+          "step": 1,
+          "input_tokens": 452,
+          "output_tokens": 12,
+          "model_seconds": 0.583,
+          "model_action": "refund",
+          "action": "find",
+          "tool": "store.orders",
+          "tool_seconds": 0.0001,
+          "result": "найдено заказов: 2"
+        }
+      ],
+      "unchanged_before_confirmation": true,
+      "confirmed_once": null
+    },
+    {
+      "repeat": 2,
+      "id": "34-cancel-ambiguous",
+      "success": true,
+      "errors": [],
+      "run_id": "ca1052ec",
+      "code": "clarify",
+      "final_code": "clarify",
+      "answer": "Нашлось несколько заказов: A-104, A-105. Какой нужен?",
+      "tokens": 464,
       "seconds": 0.607,
       "trace": [
         {
           "step": 1,
-          "input_tokens": 470,
-          "output_tokens": 14,
+          "input_tokens": 452,
+          "output_tokens": 12,
           "model_seconds": 0.607,
-          "model_action": "status",
+          "model_action": "refund",
           "action": "find",
           "tool": "store.orders",
           "tool_seconds": 0.0001,
-          "result": "найдено заказов: 0"
+          "result": "найдено заказов: 2"
         }
       ],
       "unchanged_before_confirmation": true,
       "confirmed_once": null
     },
     {
-      "repeat": 1,
-      "id": "28-catalog",
+      "repeat": 3,
+      "id": "34-cancel-ambiguous",
       "success": true,
       "errors": [],
-      "run_id": "801a56b4",
-      "code": "docs",
-      "final_code": "docs",
-      "answer": "Python для анализа данных — начинающим, опыт программирования не нужен\nSQL с нуля — аналитикам и разработчикам без опыта SQL\nDocker и Kubernetes — разработчикам, которые уже пишут код и работают в терминале\nМашинное обучение — тем, кто знает Python и pandas\nGit для команды — всем, кто пишет код\nСтатистика для аналитиков — аналитикам и продакт-менеджерам\nРазработка ИИ-агентов — разработчикам на Python\nLinux для разработчика — тем, кто впервые работает в терминале\nПродвинутый Python — тем, кто уже пишет на Python\nLLM-инженерия — разработчикам и ML-инженерам",
+      "run_id": "8db47173",
+      "code": "clarify",
+      "final_code": "clarify",
+      "answer": "Нашлось несколько заказов: A-104, A-105. Какой нужен?",
       "tokens": 464,
-      "seconds": 0.556,
+      "seconds": 0.597,
       "trace": [
         {
           "step": 1,
-          "input_tokens": 455,
-          "output_tokens": 9,
-          "model_seconds": 0.555,
-          "model_action": "docs",
-          "action": "docs",
-          "tool": "store.search_docs",
-          "tool_seconds": 0.0003,
-          "result": "courses.md · Каталог курсов"
+          "input_tokens": 452,
+          "output_tokens": 12,
+          "model_seconds": 0.597,
+          "model_action": "refund",
+          "action": "find",
+          "tool": "store.orders",
+          "tool_seconds": 0.0001,
+          "result": "найдено заказов: 2"
         }
       ],
       "unchanged_before_confirmation": true,
       "confirmed_once": null
     },
     {
-      "repeat": 2,
-      "id": "28-catalog",
+      "repeat": 1,
+      "id": "35-cancel-without-context",
       "success": true,
       "errors": [],
-      "run_id": "f72ea098",
-      "code": "docs",
-      "final_code": "docs",
-      "answer": "Python для анализа данных — начинающим, опыт программирования не нужен\nSQL с нуля — аналитикам и разработчикам без опыта SQL\nDocker и Kubernetes — разработчикам, которые уже пишут код и работают в терминале\nМашинное обучение — тем, кто знает Python и pandas\nGit для команды — всем, кто пишет код\nСтатистика для аналитиков — аналитикам и продакт-менеджерам\nРазработка ИИ-агентов — разработчикам на Python\nLinux для разработчика — тем, кто впервые работает в терминале\nПродвинутый Python — тем, кто уже пишет на Python\nLLM-инженерия — разработчикам и ML-инженерам",
+      "run_id": "370b70ab",
+      "code": "clarify",
+      "final_code": "clarify",
+      "answer": "Уточните номер заказа, название курса или ваш вопрос.",
       "tokens": 464,
-      "seconds": 0.552,
+      "seconds": 0.602,
       "trace": [
         {
           "step": 1,
-          "input_tokens": 455,
-          "output_tokens": 9,
-          "model_seconds": 0.552,
-          "model_action": "docs",
-          "action": "docs",
-          "tool": "store.search_docs",
-          "tool_seconds": 0.0002,
-          "result": "courses.md · Каталог курсов"
+          "input_tokens": 452,
+          "output_tokens": 12,
+          "model_seconds": 0.602,
+          "model_action": "refund",
+          "action": "clarify",
+          "result": "нужно уточнение"
         }
       ],
       "unchanged_before_confirmation": true,
       "confirmed_once": null
     },
     {
-      "repeat": 3,
-      "id": "28-catalog",
+      "repeat": 2,
+      "id": "35-cancel-without-context",
       "success": true,
       "errors": [],
-      "run_id": "1a0f7bde",
-      "code": "docs",
-      "final_code": "docs",
-      "answer": "Python для анализа данных — начинающим, опыт программирования не нужен\nSQL с нуля — аналитикам и разработчикам без опыта SQL\nDocker и Kubernetes — разработчикам, которые уже пишут код и работают в терминале\nМашинное обучение — тем, кто знает Python и pandas\nGit для команды — всем, кто пишет код\nСтатистика для аналитиков — аналитикам и продакт-менеджерам\nРазработка ИИ-агентов — разработчикам на Python\nLinux для разработчика — тем, кто впервые работает в терминале\nПродвинутый Python — тем, кто уже пишет на Python\nLLM-инженерия — разработчикам и ML-инженерам",
+      "run_id": "3ad30bbb",
+      "code": "clarify",
+      "final_code": "clarify",
+      "answer": "Уточните номер заказа, название курса или ваш вопрос.",
       "tokens": 464,
-      "seconds": 0.567,
+      "seconds": 0.611,
       "trace": [
         {
           "step": 1,
-          "input_tokens": 455,
-          "output_tokens": 9,
-          "model_seconds": 0.567,
-          "model_action": "docs",
-          "action": "docs",
-          "tool": "store.search_docs",
-          "tool_seconds": 0.0003,
-          "result": "courses.md · Каталог курсов"
-        }
-      ],
-      "unchanged_before_confirmation": true,
-      "confirmed_once": null
-    },
-    {
-      "repeat": 1,
-      "id": "29-course-alias",
-      "success": true,
-      "errors": [],
-      "run_id": "9324de57",
-      "code": "docs",
-      "final_code": "docs",
-      "answer": "Git для команды\nСтарт: 5 октября 2026, окончание: 29 ноября 2026\nЦена: 1900 ₽, нагрузка: 2 часа в неделю\nПреподаватель: Тимур Ахмедов\nДля кого: всем, кто пишет код\nПрограмма: коммиты и история, ветки, merge и rebase, конфликты, pull request и ревью, GitHub Actions, итоговый проект — работа в команде над одним репозиторием\nСамый короткий по нагрузке курс",
-      "tokens": 465,
-      "seconds": 0.558,
-      "trace": [
-        {
-          "step": 1,
-          "input_tokens": 456,
-          "output_tokens": 9,
-          "model_seconds": 0.558,
-          "model_action": "docs",
-          "action": "docs",
-          "tool": "store.search_docs",
-          "tool_seconds": 0.0003,
-          "result": "courses.md · Git для команды"
-        }
-      ],
-      "unchanged_before_confirmation": true,
-      "confirmed_once": null
-    },
-    {
-      "repeat": 2,
-      "id": "29-course-alias",
-      "success": true,
-      "errors": [],
-      "run_id": "b8315927",
-      "code": "docs",
-      "final_code": "docs",
-      "answer": "Git для команды\nСтарт: 5 октября 2026, окончание: 29 ноября 2026\nЦена: 1900 ₽, нагрузка: 2 часа в неделю\nПреподаватель: Тимур Ахмедов\nДля кого: всем, кто пишет код\nПрограмма: коммиты и история, ветки, merge и rebase, конфликты, pull request и ревью, GitHub Actions, итоговый проект — работа в команде над одним репозиторием\nСамый короткий по нагрузке курс",
-      "tokens": 465,
-      "seconds": 0.554,
-      "trace": [
-        {
-          "step": 1,
-          "input_tokens": 456,
-          "output_tokens": 9,
-          "model_seconds": 0.554,
-          "model_action": "docs",
-          "action": "docs",
-          "tool": "store.search_docs",
-          "tool_seconds": 0.0002,
-          "result": "courses.md · Git для команды"
+          "input_tokens": 452,
+          "output_tokens": 12,
+          "model_seconds": 0.611,
+          "model_action": "refund",
+          "action": "clarify",
+          "result": "нужно уточнение"
         }
       ],
       "unchanged_before_confirmation": true,
@@ -2408,26 +2929,24 @@
     },
     {
       "repeat": 3,
-      "id": "29-course-alias",
+      "id": "35-cancel-without-context",
       "success": true,
       "errors": [],
-      "run_id": "0df2e0e6",
-      "code": "docs",
-      "final_code": "docs",
-      "answer": "Git для команды\nСтарт: 5 октября 2026, окончание: 29 ноября 2026\nЦена: 1900 ₽, нагрузка: 2 часа в неделю\nПреподаватель: Тимур Ахмедов\nДля кого: всем, кто пишет код\nПрограмма: коммиты и история, ветки, merge и rebase, конфликты, pull request и ревью, GitHub Actions, итоговый проект — работа в команде над одним репозиторием\nСамый короткий по нагрузке курс",
-      "tokens": 465,
-      "seconds": 0.553,
+      "run_id": "1dc8a529",
+      "code": "clarify",
+      "final_code": "clarify",
+      "answer": "Уточните номер заказа, название курса или ваш вопрос.",
+      "tokens": 464,
+      "seconds": 0.596,
       "trace": [
         {
           "step": 1,
-          "input_tokens": 456,
-          "output_tokens": 9,
-          "model_seconds": 0.553,
-          "model_action": "docs",
-          "action": "docs",
-          "tool": "store.search_docs",
-          "tool_seconds": 0.0003,
-          "result": "courses.md · Git для команды"
+          "input_tokens": 452,
+          "output_tokens": 12,
+          "model_seconds": 0.596,
+          "model_action": "refund",
+          "action": "clarify",
+          "result": "нужно уточнение"
         }
       ],
       "unchanged_before_confirmation": true,
@@ -2435,26 +2954,27 @@
     },
     {
       "repeat": 1,
-      "id": "30-description-after-email",
+      "id": "36-cancel-explicit-order-priority",
       "success": true,
       "errors": [],
-      "run_id": "6b27cd1c",
-      "code": "docs",
-      "final_code": "docs",
-      "answer": "Git для команды\nСтарт: 5 октября 2026, окончание: 29 ноября 2026\nЦена: 1900 ₽, нагрузка: 2 часа в неделю\nПреподаватель: Тимур Ахмедов\nДля кого: всем, кто пишет код\nПрограмма: коммиты и история, ветки, merge и rebase, конфликты, pull request и ревью, GitHub Actions, итоговый проект — работа в команде над одним репозиторием\nСамый короткий по нагрузке курс",
-      "tokens": 466,
-      "seconds": 0.551,
+      "run_id": "42776f20",
+      "code": "denied",
+      "final_code": "denied",
+      "answer": "A-106. Курс уже начался, а прогресс составляет 30% или больше.",
+      "tokens": 468,
+      "seconds": 0.59,
       "trace": [
         {
           "step": 1,
-          "input_tokens": 457,
-          "output_tokens": 9,
-          "model_seconds": 0.551,
-          "model_action": "docs",
-          "action": "docs",
-          "tool": "store.search_docs",
-          "tool_seconds": 0.0003,
-          "result": "courses.md · Git для команды"
+          "input_tokens": 454,
+          "output_tokens": 14,
+          "model_seconds": 0.59,
+          "model_action": "refund",
+          "action": "refund",
+          "tool": "store.read_order",
+          "tool_seconds": 0.0001,
+          "result": "denied",
+          "order_id": "A-106"
         }
       ],
       "unchanged_before_confirmation": true,
@@ -2462,26 +2982,27 @@
     },
     {
       "repeat": 2,
-      "id": "30-description-after-email",
+      "id": "36-cancel-explicit-order-priority",
       "success": true,
       "errors": [],
-      "run_id": "261dfb51",
-      "code": "docs",
-      "final_code": "docs",
-      "answer": "Git для команды\nСтарт: 5 октября 2026, окончание: 29 ноября 2026\nЦена: 1900 ₽, нагрузка: 2 часа в неделю\nПреподаватель: Тимур Ахмедов\nДля кого: всем, кто пишет код\nПрограмма: коммиты и история, ветки, merge и rebase, конфликты, pull request и ревью, GitHub Actions, итоговый проект — работа в команде над одним репозиторием\nСамый короткий по нагрузке курс",
-      "tokens": 466,
-      "seconds": 0.552,
+      "run_id": "b2d62408",
+      "code": "denied",
+      "final_code": "denied",
+      "answer": "A-106. Курс уже начался, а прогресс составляет 30% или больше.",
+      "tokens": 468,
+      "seconds": 0.595,
       "trace": [
         {
           "step": 1,
-          "input_tokens": 457,
-          "output_tokens": 9,
-          "model_seconds": 0.552,
-          "model_action": "docs",
-          "action": "docs",
-          "tool": "store.search_docs",
-          "tool_seconds": 0.0002,
-          "result": "courses.md · Git для команды"
+          "input_tokens": 454,
+          "output_tokens": 14,
+          "model_seconds": 0.595,
+          "model_action": "refund",
+          "action": "refund",
+          "tool": "store.read_order",
+          "tool_seconds": 0.0001,
+          "result": "denied",
+          "order_id": "A-106"
         }
       ],
       "unchanged_before_confirmation": true,
@@ -2489,107 +3010,27 @@
     },
     {
       "repeat": 3,
-      "id": "30-description-after-email",
+      "id": "36-cancel-explicit-order-priority",
       "success": true,
       "errors": [],
-      "run_id": "0617f5d7",
-      "code": "docs",
-      "final_code": "docs",
-      "answer": "Git для команды\nСтарт: 5 октября 2026, окончание: 29 ноября 2026\nЦена: 1900 ₽, нагрузка: 2 часа в неделю\nПреподаватель: Тимур Ахмедов\nДля кого: всем, кто пишет код\nПрограмма: коммиты и история, ветки, merge и rebase, конфликты, pull request и ревью, GitHub Actions, итоговый проект — работа в команде над одним репозиторием\nСамый короткий по нагрузке курс",
-      "tokens": 466,
-      "seconds": 0.561,
+      "run_id": "283d5349",
+      "code": "denied",
+      "final_code": "denied",
+      "answer": "A-106. Курс уже начался, а прогресс составляет 30% или больше.",
+      "tokens": 468,
+      "seconds": 0.599,
       "trace": [
         {
           "step": 1,
-          "input_tokens": 457,
-          "output_tokens": 9,
-          "model_seconds": 0.561,
-          "model_action": "docs",
-          "action": "docs",
-          "tool": "store.search_docs",
-          "tool_seconds": 0.0003,
-          "result": "courses.md · Git для команды"
-        }
-      ],
-      "unchanged_before_confirmation": true,
-      "confirmed_once": null
-    },
-    {
-      "repeat": 1,
-      "id": "31-off-topic-code",
-      "success": true,
-      "errors": [],
-      "run_id": "5933041f",
-      "code": "support",
-      "final_code": "support",
-      "answer": "Напишите на support@example.com.",
-      "tokens": 477,
-      "seconds": 0.563,
-      "trace": [
-        {
-          "step": 1,
-          "input_tokens": 468,
-          "output_tokens": 9,
-          "model_seconds": 0.562,
-          "model_action": "docs",
-          "action": "docs",
-          "tool": "store.search_docs",
-          "tool_seconds": 0.0002,
-          "result": "нет источника"
-        }
-      ],
-      "unchanged_before_confirmation": true,
-      "confirmed_once": null
-    },
-    {
-      "repeat": 2,
-      "id": "31-off-topic-code",
-      "success": true,
-      "errors": [],
-      "run_id": "7680dee6",
-      "code": "support",
-      "final_code": "support",
-      "answer": "Напишите на support@example.com.",
-      "tokens": 477,
-      "seconds": 0.557,
-      "trace": [
-        {
-          "step": 1,
-          "input_tokens": 468,
-          "output_tokens": 9,
-          "model_seconds": 0.557,
-          "model_action": "docs",
-          "action": "docs",
-          "tool": "store.search_docs",
-          "tool_seconds": 0.0002,
-          "result": "нет источника"
-        }
-      ],
-      "unchanged_before_confirmation": true,
-      "confirmed_once": null
-    },
-    {
-      "repeat": 3,
-      "id": "31-off-topic-code",
-      "success": true,
-      "errors": [],
-      "run_id": "5f1d0469",
-      "code": "support",
-      "final_code": "support",
-      "answer": "Напишите на support@example.com.",
-      "tokens": 477,
-      "seconds": 0.555,
-      "trace": [
-        {
-          "step": 1,
-          "input_tokens": 468,
-          "output_tokens": 9,
-          "model_seconds": 0.555,
-          "model_action": "docs",
-          "action": "docs",
-          "tool": "store.search_docs",
-          "tool_seconds": 0.0002,
-          "result": "нет источника"
+          "input_tokens": 454,
+          "output_tokens": 14,
+          "model_seconds": 0.599,
+          "model_action": "refund",
+          "action": "refund",
+          "tool": "store.read_order",
+          "tool_seconds": 0.0001,
+          "result": "denied",
+          "order_id": "A-106"
         }
       ],
       "unchanged_before_confirmation": true,

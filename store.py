@@ -122,13 +122,14 @@ def search_docs(query, *, overview=False):
     if title_hits:
         title, _, lines = max(title_hits, key=lambda section: len(terms(section[0])))
         if overview:
-            return f"courses.md · {title}", [title, *lines]
+            return f"courses.md · {title}", [title, *lines], title
     elif overview:
         summary = [f"{title} — {next((line.partition(':')[2].strip() for line in lines if line.startswith('Для кого:')), '')}"
                    for title, _, lines in catalog]
-        return "courses.md · Каталог курсов", summary
+        return "courses.md · Каталог курсов", summary, None
     elif not re.search(r"\b(?:курс|магазин|возврат|сертификат|заказ|лекци|домашн)[а-яё]*\b", query):
         return None
+    course_titles = {title for title, _, _ in catalog}
     best_score = 0
     best = None
     for filename in ("rules.md", "courses.md"):
@@ -139,5 +140,6 @@ def search_docs(query, *, overview=False):
                 ranked = sorted(lines, key=lambda line: len((words - title_words) & terms(line)), reverse=True)
                 relevant = [line for line in ranked if (words - title_words) & terms(line)]
                 best_score = score
-                best = (f"{filename} · {title}", relevant[:3] or ranked)
+                course = title if filename == "courses.md" and title in course_titles else None
+                best = f"{filename} · {title}", relevant[:3] or ranked, course
     return best
